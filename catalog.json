@@ -1,0 +1,55 @@
+{
+  "collections": [
+    {
+      "metadata": {
+        "description": "Built spaces and their structural details.",
+        "title": "Architecture · 建筑"
+      },
+      "path": "architecture"
+    },
+    {
+      "metadata": {
+        "description": "Light, weather, sky, particles and environmental motion.",
+        "title": "Atmosphere · 氛围"
+      },
+      "path": "atmosphere"
+    },
+    {
+      "metadata": {
+        "description": "Visual character works and their components.",
+        "title": "Characters · 人物"
+      },
+      "path": "characters"
+    },
+    {
+      "metadata": {
+        "description": "Independent arrangements, spaces and studies.",
+        "title": "Compositions · 场景"
+      },
+      "path": "compositions"
+    },
+    {
+      "metadata": {
+        "description": "Connections, circulation and civic structures.",
+        "title": "Infrastructure · 基础设施"
+      },
+      "path": "infrastructure"
+    },
+    {
+      "metadata": {
+        "description": "Land, water, plants and organic forms.",
+        "title": "Nature · 自然"
+      },
+      "path": "nature"
+    },
+    {
+      "metadata": {
+        "description": "Everyday things, furnishings and crafted pieces.",
+        "title": "Objects · 物件"
+      },
+      "path": "objects"
+    }
+  ],
+  "version": 1,
+  "works": []
+}

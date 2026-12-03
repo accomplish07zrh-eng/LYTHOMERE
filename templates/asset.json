@@ -1,0 +1,17 @@
+{
+  "id": "example-work",
+  "title": "Example work",
+  "summary": "A short description of the work.",
+  "tags": [
+    "example"
+  ],
+  "files": {
+    "source": "source.js"
+  },
+  "rights": {
+    "status": "unspecified"
+  },
+  "provenance": {
+    "note": "Record the origin of the work here."
+  }
+}

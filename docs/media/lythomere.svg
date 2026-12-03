@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 380" role="img" aria-labelledby="title desc">
+<title id="title">LYTHOMERE</title><desc id="desc">Quiet architectural silhouettes, a bridge and distant hills in muted mist.</desc>
+<defs>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#e6ecea"/><stop offset=".58" stop-color="#d6e0dc"/><stop offset="1" stop-color="#a9bfbd"/></linearGradient>
+  <linearGradient id="water" x2="0" y2="1"><stop stop-color="#9fb8b8"/><stop offset="1" stop-color="#e0e7df"/></linearGradient>
+  <linearGradient id="mist" x2="0" y2="1"><stop stop-color="#e7ede8" stop-opacity="0"/><stop offset="1" stop-color="#e7ede8" stop-opacity=".83"/></linearGradient>
+  <radialGradient id="sun"><stop stop-color="#fff7df"/><stop offset="1" stop-color="#f8e8c9" stop-opacity=".5"/></radialGradient>
+</defs>
+<rect width="1120" height="380" rx="18" fill="url(#sky)"/>
+<circle cx="884" cy="92" r="48" fill="url(#sun)"/>
+<path d="M0 203Q99 156 178 199T353 172Q422 138 499 192T681 173Q771 122 850 177T1120 168V380H0Z" fill="#a9c0b8" opacity=".36"/>
+<path d="M0 250Q104 202 191 240T382 221Q491 180 606 235T826 208Q1000 159 1120 223V380H0Z" fill="#829f9d" opacity=".43"/>
+<path d="M0 301Q188 270 361 307T698 295T1120 291V380H0Z" fill="url(#water)"/>
+<g fill="#6f9290" opacity=".68"><path d="M0 286L0 260 124 240 278 260 350 307 109 328Z"/><path d="M738 302L839 252 1120 245V339L1011 343Z"/></g>
+<g stroke="#677e80" stroke-width="2" stroke-linejoin="round">
+  <path d="M46 256V224L78 204 109 224V260Z" fill="#c5cfbf"/><path d="M42 225L78 199 114 225Z" fill="#819394"/><path d="M60 235H72V247H60Z M85 235H96V247H85Z" fill="#f1d5a3" stroke="none"/>
+  <path d="M126 267V213L164 191 203 213V267Z" fill="#d2d6c4"/><path d="M120 214L164 185 209 214Z" fill="#7d9397"/><path d="M143 226H154V238H143Z M174 226H185V238H174Z M143 245H154V257H143Z" fill="#f3d9a8" stroke="none"/>
+  <path d="M220 280V240L245 223 274 240V281Z" fill="#bbcbbf"/><path d="M215 241L245 218 279 241Z" fill="#7c9292"/>
+  <path d="M918 270V224L949 204 980 224V270Z" fill="#d7d7c5"/><path d="M913 225L949 199 985 225Z" fill="#829494"/><path d="M932 237H944V249H932Z M955 237H967V249H955Z" fill="#f2d9a8" stroke="none"/>
+  <path d="M1003 276V211L1041 187 1081 211V276Z" fill="#c5d0c6"/><path d="M997 212L1041 181 1088 212Z" fill="#768e91"/><path d="M1019 225H1030V237H1019Z M1051 225H1063V237H1051Z M1019 245H1030V257H1019Z" fill="#f3d9a8" stroke="none"/>
+</g>
+<g fill="#738f88"><circle cx="23" cy="256" r="17"/><circle cx="298" cy="272" r="20"/><circle cx="873" cy="274" r="24"/><circle cx="1101" cy="257" r="23"/></g>
+<g stroke="#7a9290" fill="none"><path d="M270 284L851 284" stroke-width="10"/><path d="M270 276L851 276" stroke-width="3"/><path d="M318 289V326M453 289V323M588 289V323M723 289V326M818 289V326" stroke-width="7"/></g>
+<g transform="translate(489 257)"><rect width="134" height="17" rx="4" fill="#eee5d0" stroke="#819594"/><path d="M4 12H130" stroke="#ad847a" stroke-width="3"/><path d="M10 4H24M32 4H46M54 4H68M76 4H90M98 4H112M120 4H127" stroke="#73959d" stroke-width="6"/></g>
+<path d="M0 312Q180 288 340 332T680 326T1120 310V380H0Z" fill="url(#mist)"/>
+<g text-anchor="middle" fill="#304e52">
+<text x="560" y="99" font-family="Georgia,serif" font-size="13" letter-spacing="7">A COLLECTION OF QUIET WORLDS</text>
+<text x="560" y="163" font-family="Georgia,serif" font-weight="400" font-size="59" letter-spacing="10">LYTHOMERE</text>
+<path d="M514 185H606" stroke="#799490" stroke-width="1"/>
+<text x="560" y="213" font-family="Georgia,serif" font-size="17" font-style="italic" letter-spacing="1">Little worlds, quietly alive.</text>
+</g>
+<g fill="#f8faf6" opacity=".68"><circle cx="104" cy="74" r="2"/><circle cx="290" cy="188" r="1.6"/><circle cx="755" cy="76" r="1.7"/><circle cx="965" cy="136" r="2.1"/><circle cx="393" cy="251" r="1.5"/><circle cx="865" cy="222" r="1.7"/><circle cx="71" cy="167" r="2.2"/></g>
+</svg>
