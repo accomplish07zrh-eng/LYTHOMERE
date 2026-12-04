@@ -24,6 +24,7 @@ class CatalogueTests(unittest.TestCase):
         self.add_work("new-medium/sub-shelf", "first", files={"unexpected-role": "source.js"})
         data = collect(self.root)
         self.assertEqual(data["works"][0]["collection"], "new-medium/sub-shelf")
+        self.assertEqual([s["path"] for s in data["collections"]], ["new-medium", "new-medium/sub-shelf"])
         self.assertIn("New Medium / Sub Shelf", render(data)["CATALOG.md"])
         self.assertEqual(render(data), render(collect(self.root)))
 

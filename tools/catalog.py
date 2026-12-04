@@ -80,7 +80,7 @@ def collect(root):
                 raise ValueError(f"{path}: {field} must be an object")
         shelf = rel.parent.as_posix()
         for parent in rel.parents:
-            if parent != PurePosixPath("."):
+            if parent.parts:
                 shelves.setdefault(parent.as_posix(), {})
         works.append({"path": work.relative_to(root).as_posix(),
                       "collection": shelf, "manifest": data})
