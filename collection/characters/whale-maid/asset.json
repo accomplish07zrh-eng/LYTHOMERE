@@ -1,0 +1,48 @@
+{
+  "id": "whale-maid",
+  "title": "初来者 · 鲸鱼娘",
+  "summary": "一位佩戴耳鳍蓝结、着鲸纹围裙的居民。八幅斜俯视转面、可编辑画层、加权网格和角色动作可独立使用。",
+  "tags": [
+    "character",
+    "painted-animation",
+    "turnaround",
+    "mesh-rig"
+  ],
+  "files": {
+    "design": "source/design.webp",
+    "source": "source/build.py",
+    "rig": "runtime/rig.json",
+    "animation": "runtime/motions.json",
+    "pose": "pose.js",
+    "texture": "runtime/paint.webp",
+    "mesh": "runtime/mesh.bin",
+    "binding": "preview/binding.jpg",
+    "motionPreview": "preview/motion.webp",
+    "notes": "README.md",
+    "greeting": "preview/greeting.webp",
+    "qualityCheck": "source/check.py",
+    "editable": "source/editable/front.ora"
+  },
+  "preview": "preview/turnaround.jpg",
+  "rights": {
+    "status": "project-publication-only",
+    "note": "项目方提供原图并指定将核验通过的角色作品公开归档到 LYTHOMERE。未提供原画作者署名或对公众的再授权条款。未经权利人授权，不授予独立转载、商业使用或再许可权。"
+  },
+  "provenance": {
+    "source": "项目方随《初来者》交付的鲸鱼娘人物设定图。",
+    "technique": "Three source elevations and expression drawings separated from the supplied design. Five independent image-edit turn keys via the project-specified gpt-image-2.5-flare endpoint. Painted layer masks, reconstructed overlaps and manual registrations in source/.",
+    "authorCredit": "原画作者姓名未随图提供。"
+  },
+  "units": "metres",
+  "editablePaintings": {
+    "front": "source/editable/front.ora",
+    "fr": "source/editable/fr.ora",
+    "pr": "source/editable/pr.ora",
+    "br": "source/editable/br.ora",
+    "back": "source/editable/back.ora",
+    "bl": "source/editable/bl.ora",
+    "side": "source/editable/side.ora",
+    "fl": "source/editable/fl.ora"
+  },
+  "rigFormat": "lythomere.painted-rig/1"
+}

@@ -1,2 +1,8 @@
 CATALOG.md text eol=lf
 catalog.json text eol=lf
+
+# The offline game embeds the published character payload byte for byte.
+collection/characters/**/runtime/*.json text eol=lf
+*.ora binary
+*.webp binary
+*.bin binary

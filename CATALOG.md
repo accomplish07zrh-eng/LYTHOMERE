@@ -34,6 +34,18 @@ Light, weather, sky, particles and environmental motion.
 
 [Preview](collection/atmosphere/brumere-surface-finishes/preview.jpg) · [Manifest](collection/atmosphere/brumere-surface-finishes/asset.json)
 
+## Characters · 人物
+
+可独立演出、具有自身形体和动作语言的角色。
+
+### [初来者 · 鲸鱼娘](collection/characters/whale-maid)
+
+一位佩戴耳鳍蓝结、着鲸纹围裙的居民。八幅斜俯视转面、可编辑画层、加权网格和角色动作可独立使用。
+
+*character · painted-animation · turnaround · mesh-rig*
+
+[Preview](collection/characters/whale-maid/preview/turnaround.jpg) · [Manifest](collection/characters/whale-maid/asset.json)
+
 ## Infrastructure · 基础设施
 
 Connections, circulation and civic structures.
