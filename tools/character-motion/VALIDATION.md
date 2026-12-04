@@ -34,7 +34,7 @@
 
 ## Kaggle 免费任务与清理状态
 
-使用官方 Kaggle CLI `2.2.5` 和既有 OAuth。Notebook 和输出均为私有，只读取公开示例图和模型。2026 年 12 月 4 日 22:40–22:41（UTC+08:00）的逐版本查询证据如下。
+使用官方 Kaggle CLI `2.2.5` 和既有 OAuth。Notebook 和输出均为私有，只读取公开示例图和模型。2026 年 12 月 4 日 22:49（UTC+08:00）再次通过官方 SDK 与同一 OAuth 确认两项任务仍在排队。抠图任务在 22:41 确认为完成。
 
 | 私有任务 | 最后状态 | 会话及产物 |
 | --- | --- | --- |
@@ -42,7 +42,7 @@
 | RIFE CPU | v1 `QUEUED` | 未观察到运行中机器，无云端补帧。 |
 | U²-Net CPU | v1 `COMPLETE` | 执行已结束，已取回并验证报告。ONNX Runtime `1.32.0`、320×320 蒙版、Alpha 约 0–1，含小文件下载用时 1.43 秒。 |
 
-两项排队任务仍保留在私有队列。所用 CLI 没有按版本取消入口。官方 SDK 的取消调用需要会话 ID，状态和日志查询未返回可用于取消的会话 ID，未删除 Notebook。免费 GPU 周配额复查仍剩余 17.27 / 30 小时。Colab 返回 Pro 账户和可用设备规格，接口无法确认零额外计费入口，本次未创建 Colab 运行时。公开依据见 [Kaggle CLI Notebook 配置](https://github.com/Kaggle/kaggle-cli/blob/main/docs/kernels_metadata.md) 和 [Colab 资源说明](https://research.google.com/colaboratory/faq.html)。
+两项排队任务仍保留在私有队列。所用 CLI 没有按版本取消入口。官方 SDK 的取消调用需要会话 ID。状态、产物列表和日志查询均未返回该 ID，私有 Notebook 及其排队记录仍保留。免费 GPU 周配额复查仍剩余 17.27 / 30 小时。Colab 返回 Pro 账户和可用设备规格，接口无法确认零额外计费入口，本次未创建 Colab 运行时。公开依据见 [Kaggle CLI Notebook 配置](https://github.com/Kaggle/kaggle-cli/blob/main/docs/kernels_metadata.md) 和 [Colab 资源说明](https://research.google.com/colaboratory/faq.html)。
 
 ## 工具实际验证
 
