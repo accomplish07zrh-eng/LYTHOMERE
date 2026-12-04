@@ -63,13 +63,13 @@ python motion.py ai-matte .work/take/source.json .work/models/isnetis.onnx .work
 
 ### 透明补帧与首尾图生成
 
-`rife_inbetweens.py` 使用 RIFE 4.26 从现有姿态生成中间帧，保留锚点原帧的时间与像素。模型依据 RGB 推断像素如何移动，同一位移也应用到透明度和预乘的线性 RGB，输出直通 Alpha PNG。支援 CPU 和 CUDA，GPU 并非必要。将受信任的 Practical-RIFE 源和作者发布的检查点放在工具工作缓存，再执行以下命令。带透明度的绘画帧或已完成蒙版处理的帧适合这个入口。最后一帧保留整段停留时间。相邻关键姿态节奏由源素材决定。`--hold 7 8` 保留指定关键帧到下一原帧的停留，适合保持眨眼切换。`interpolation.json` 标记了输入关键帧、保留区间和模型生成帧，便于复查。
+`rife_inbetweens.py` 使用 RIFE 4.26 从现有姿态生成中间帧，保留锚点原帧的时间与像素。模型依据 RGB 推断像素如何移动，同一位移也应用到透明度和预乘的线性 RGB，输出直通 Alpha PNG。支援 CPU 和 CUDA，GPU 并非必要。将受信任的 Practical-RIFE 源和作者发布的检查点放在工具工作缓存，再执行以下命令。带透明度的绘画帧或已完成蒙版处理的帧适合这个入口。最后一帧保留原有停留时间。相邻关键姿态节奏由源素材决定。`--hold 7 8` 保留指定关键帧到下一原帧的停留，适合保持眨眼切换。`interpolation.json` 标记了输入关键帧、保留区间和模型生成帧，便于复查。
 
 ```powershell
 python rife_inbetweens.py .work/sparse/source.json .work/inbetween --upstream .work/models/Practical-RIFE --weights .work/models/RIFEv4.26_0921 --factor 3
 ```
 
-Wan VACE 的试验入口为 `wan_vace.py`，依赖 CUDA 版 PyTorch 和 `requirements-vace.txt`。提供 `--first`、可选的 `--last`、`--prompt`，并用 `--cache` 指定本机或私有运行时缓存。`--encoder-cpu` 先在 CPU 计算文字嵌入，再把小型嵌入张量交给 GPU。`--offline` 使用已下载的固定版本。也可用 `--checkpoint` 指向独立下载并已核对版本的同一 Diffusers 快照目录。`--demo-public` 只获取 Diffusers 的公开示例图。实测设备、占用和结果见验证记录。
+Wan VACE 的试验入口为 `wan_vace.py`，依赖 CUDA 版 PyTorch 和 `requirements-vace.txt`。提供 `--first`、可选的 `--last`、`--prompt`，并用 `--cache` 指定本机或私有运行时缓存。`--encoder-cpu` 先在 CPU 计算文字嵌入，再把小型嵌入张量交给 GPU。`--offline` 使用已下载的固定版本。也可用 `--checkpoint` 指向独立下载并已核对版本的同一 Diffusers 快照目录。`--demo-public` 只获取 Diffusers 的公开示例图。实测设备、占用和结果见验证记录。 本机 Windows 若在线程并行加载文本权重时退出，可像本次实测一样，在同一 PowerShell 窗口先设置 `$env:HF_DEACTIVATE_ASYNC_LOAD = '1'`。
 
 ```powershell
 python -m pip install -r requirements-vace.txt
