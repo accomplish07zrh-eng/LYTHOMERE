@@ -35,6 +35,8 @@ Architecture, objects, nature, light and motion meet here. Each work is an indep
 
 The [collection catalogue](CATALOG.md) grows from the works themselves. New shelves and new media can appear without changing the identity of the library.
 
+[雾汀镇的馆藏 · Brumère](docs/BRUMERE.md) brings together the buildings, railway carriages, river gardens and other works made for the [river town](https://github.com/accomplish07zrh-eng/brumere-river-town).
+
 Assets may contain editable sources, ready-to-use exports, material definitions, animation, previews or notes. Three.js is a welcome medium, not a boundary on what may be collected.
 
 ### Studio

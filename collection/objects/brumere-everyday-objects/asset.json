@@ -1,0 +1,30 @@
+{
+  "id": "brumere-everyday-objects",
+  "title": "雾汀镇的街边器物与小艇",
+  "summary": "从河边系泊的小艇到桌上的杯碟，以及组装这些物件的几何工具。",
+  "tags": [
+    "street-furniture",
+    "boats",
+    "threejs"
+  ],
+  "files": {
+    "source": "objects.js",
+    "model": "model.js",
+    "skiffs": "skiffs.js",
+    "trades": "trades.js"
+  },
+  "preview": "preview.jpg",
+  "rights": {
+    "status": "unspecified"
+  },
+  "provenance": {
+    "source": "Brumère · 雾汀镇",
+    "note": "项目内创作的可编辑 Three.js 源文件。预览取自雾汀镇实际运行画面。",
+    "repository": "https://github.com/accomplish07zrh-eng/brumere-river-town"
+  },
+  "units": "metres",
+  "upAxis": "+Y",
+  "dependencies": {
+    "three": "0.180.0"
+  }
+}

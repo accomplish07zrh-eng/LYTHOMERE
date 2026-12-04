@@ -1,6 +1,10 @@
 {
   "collections": [
     {
+      "metadata": {},
+      "path": "."
+    },
+    {
       "metadata": {
         "description": "Built spaces and their structural details.",
         "title": "Architecture · 建筑"
@@ -51,5 +55,300 @@
     }
   ],
   "version": 1,
-  "works": []
+  "works": [
+    {
+      "collection": "architecture",
+      "manifest": {
+        "dependencies": {
+          "sceneAdapters": [
+            "#brumere/scene/geography.js",
+            "#brumere/scene/valley.js"
+          ],
+          "three": "0.180.0"
+        },
+        "files": {
+          "architectural-notes": "civic/lighting-and-cut.md",
+          "civic-fixtures": "civic/fixtures.js",
+          "civic-florist": "civic/florist.js",
+          "civic-gallery-exhibits": "civic/gallery-exhibits.js",
+          "civic-gallery-plan": "civic/gallery-plan.js",
+          "civic-gallery-shell": "civic/gallery-shell.js",
+          "civic-gaugehouse": "civic/gaugehouse.js",
+          "civic-hillgallery": "civic/hillgallery.js",
+          "civic-inn": "civic/inn.js",
+          "civic-lamplight": "civic/lamplight.js",
+          "civic-market": "civic/market.js",
+          "civic-market-goods": "civic/market-goods.js",
+          "civic-parts": "civic/parts.js",
+          "civic-readingroom": "civic/readingroom.js",
+          "civic-sailworks": "civic/sailworks.js",
+          "civic-tearoom": "civic/tearoom.js",
+          "civic-wheelshop": "civic/wheelshop.js",
+          "dye-house": "dye-house.js",
+          "gauge-steps": "gauge-steps.js",
+          "source": "civic-buildings.js",
+          "station-quarter": "station-quarter.js",
+          "washhouse": "washhouse.js"
+        },
+        "id": "brumere-civic-buildings",
+        "preview": "preview.jpg",
+        "provenance": {
+          "note": "项目内创作的可编辑 Three.js 源文件。预览取自雾汀镇实际运行画面。",
+          "repository": "https://github.com/accomplish07zrh-eng/brumere-river-town",
+          "source": "Brumère · 雾汀镇"
+        },
+        "rights": {
+          "status": "unspecified"
+        },
+        "summary": "市集、旅店、花房、车站、水文室和版画艺廊的可编辑构件、门槛与灯位。",
+        "tags": [
+          "architecture",
+          "public-space",
+          "threejs"
+        ],
+        "title": "雾汀镇的市集与公共建筑",
+        "units": "metres",
+        "upAxis": "+Y"
+      },
+      "path": "collection/architecture/brumere-civic-buildings"
+    },
+    {
+      "collection": "architecture",
+      "manifest": {
+        "dependencies": {
+          "sceneAdapters": [
+            "#brumere/scene/geography.js",
+            "#brumere/scene/shop-light-field.js",
+            "#brumere/scene/valley.js"
+          ],
+          "three": "0.180.0"
+        },
+        "files": {
+          "binding-loft": "binding-loft.js",
+          "drawing-room": "drawing-room.js",
+          "frontages": "frontages.js",
+          "hill-homes": "hill-homes.js",
+          "interiors": "interiors.js",
+          "orchard-homes": "orchard-homes.js",
+          "roofscapes": "roofscapes.js",
+          "shopwindows": "shopwindows.js",
+          "source": "buildings.js",
+          "station-homes": "station-homes.js",
+          "town-joinery": "town-joinery.js"
+        },
+        "id": "brumere-houses-and-shops",
+        "preview": "preview.jpg",
+        "provenance": {
+          "note": "项目内创作的可编辑 Three.js 源文件。预览取自雾汀镇实际运行画面。",
+          "repository": "https://github.com/accomplish07zrh-eng/brumere-river-town",
+          "source": "Brumère · 雾汀镇"
+        },
+        "rights": {
+          "status": "unspecified"
+        },
+        "summary": "沿河店面、装订书铺、果园住宅、校表匠的凸窗和与外墙对应的室内陈设。",
+        "tags": [
+          "architecture",
+          "interiors",
+          "threejs"
+        ],
+        "title": "雾汀镇的住宅与店铺",
+        "units": "metres",
+        "upAxis": "+Y"
+      },
+      "path": "collection/architecture/brumere-houses-and-shops"
+    },
+    {
+      "collection": "atmosphere",
+      "manifest": {
+        "dependencies": {
+          "sceneAdapters": [
+            "#brumere/scene/coach-light.js",
+            "#brumere/scene/geography.js",
+            "#brumere/scene/penumbra.js",
+            "#brumere/scene/room-lighting.js",
+            "#brumere/scene/world-domain.js"
+          ],
+          "three": "0.180.0"
+        },
+        "files": {
+          "source": "surfaces.js",
+          "surface-optics": "surface-optics.js",
+          "surface-textures": "surface-textures.js"
+        },
+        "id": "brumere-surface-finishes",
+        "preview": "preview.jpg",
+        "provenance": {
+          "note": "项目内创作的可编辑 Three.js 源文件。预览取自雾汀镇实际运行画面。",
+          "repository": "https://github.com/accomplish07zrh-eng/brumere-river-town",
+          "source": "Brumère · 雾汀镇"
+        },
+        "rights": {
+          "status": "unspecified"
+        },
+        "summary": "木纹、砖缝、屋瓦、玻璃与金属表面，以及它们对湿润、积雪和灯光的响应。",
+        "tags": [
+          "materials",
+          "procedural-textures",
+          "threejs"
+        ],
+        "title": "雾汀镇的表面材质",
+        "units": "metres",
+        "upAxis": "+Y"
+      },
+      "path": "collection/atmosphere/brumere-surface-finishes"
+    },
+    {
+      "collection": "infrastructure",
+      "manifest": {
+        "dependencies": {
+          "sceneAdapters": [
+            "#brumere/scene/geography.js",
+            "#brumere/scene/valley.js"
+          ],
+          "three": "0.180.0"
+        },
+        "files": {
+          "coach-fittings": "coach-fittings.js",
+          "coach-metalwork": "coach-metalwork.js",
+          "platform-canopy": "platform-canopy.js",
+          "rail-crossing": "rail-crossing.js",
+          "railway": "railway.js",
+          "source": "carriage.js",
+          "waterfront": "waterfront.js"
+        },
+        "id": "brumere-river-line",
+        "preview": "preview.jpg",
+        "provenance": {
+          "note": "项目内创作的可编辑 Three.js 源文件。预览取自雾汀镇实际运行画面。",
+          "repository": "https://github.com/accomplish07zrh-eng/brumere-river-town",
+          "source": "Brumère · 雾汀镇"
+        },
+        "rights": {
+          "status": "unspecified"
+        },
+        "summary": "客车外壳、座椅、窗帘、顶灯安装点、月台天窗、桥梁与沿岸设施。",
+        "tags": [
+          "railway",
+          "carriages",
+          "bridges",
+          "threejs"
+        ],
+        "title": "雾汀河谷线的列车与站桥",
+        "units": "metres",
+        "upAxis": "+Y"
+      },
+      "path": "collection/infrastructure/brumere-river-line"
+    },
+    {
+      "collection": "nature",
+      "manifest": {
+        "dependencies": {
+          "sceneAdapters": [
+            "#brumere/scene/geography.js",
+            "#brumere/scene/valley.js"
+          ],
+          "three": "0.180.0"
+        },
+        "files": {
+          "hillside-yards": "hillside-yards.js",
+          "leaf-sprays": "leaf-sprays.js",
+          "orchard-spring": "orchard-spring.js",
+          "quay-trees": "quay-trees.js",
+          "riparian-plants": "riparian-plants.js",
+          "source": "willow-bank.js",
+          "terrace-planting": "terrace-planting.js"
+        },
+        "id": "brumere-river-gardens",
+        "preview": "preview.jpg",
+        "provenance": {
+          "note": "项目内创作的可编辑 Three.js 源文件。预览取自雾汀镇实际运行画面。",
+          "repository": "https://github.com/accomplish07zrh-eng/brumere-river-town",
+          "source": "Brumère · 雾汀镇"
+        },
+        "rights": {
+          "status": "unspecified"
+        },
+        "summary": "岸柳、砾石浅滩、滨水植物、坡地树冠与果园泉池。",
+        "tags": [
+          "riverbank",
+          "plants",
+          "gardens",
+          "threejs"
+        ],
+        "title": "雾汀河岸与坡地花园",
+        "units": "metres",
+        "upAxis": "+Y"
+      },
+      "path": "collection/nature/brumere-river-gardens"
+    },
+    {
+      "collection": "objects",
+      "manifest": {
+        "dependencies": {
+          "three": "0.180.0"
+        },
+        "files": {
+          "model": "model.js",
+          "skiffs": "skiffs.js",
+          "source": "objects.js",
+          "trades": "trades.js"
+        },
+        "id": "brumere-everyday-objects",
+        "preview": "preview.jpg",
+        "provenance": {
+          "note": "项目内创作的可编辑 Three.js 源文件。预览取自雾汀镇实际运行画面。",
+          "repository": "https://github.com/accomplish07zrh-eng/brumere-river-town",
+          "source": "Brumère · 雾汀镇"
+        },
+        "rights": {
+          "status": "unspecified"
+        },
+        "summary": "从河边系泊的小艇到桌上的杯碟，以及组装这些物件的几何工具。",
+        "tags": [
+          "street-furniture",
+          "boats",
+          "threejs"
+        ],
+        "title": "雾汀镇的街边器物与小艇",
+        "units": "metres",
+        "upAxis": "+Y"
+      },
+      "path": "collection/objects/brumere-everyday-objects"
+    },
+    {
+      "collection": "objects",
+      "manifest": {
+        "dependencies": {
+          "sceneAdapters": [
+            "#brumere/scene/geography.js"
+          ],
+          "three": "0.180.0"
+        },
+        "files": {
+          "source": "orbital-fountain.js"
+        },
+        "id": "brumere-orbital-fountain",
+        "preview": "preview.jpg",
+        "provenance": {
+          "note": "项目内创作的可编辑 Three.js 源文件。预览取自雾汀镇实际运行画面。",
+          "repository": "https://github.com/accomplish07zrh-eng/brumere-river-town",
+          "source": "Brumère · 雾汀镇"
+        },
+        "rights": {
+          "status": "unspecified"
+        },
+        "summary": "广场浅池中的青铜环带、乳白玻璃、星芒与水流，造型源自团队图标。",
+        "tags": [
+          "sculpture",
+          "fountain",
+          "threejs"
+        ],
+        "title": "雾汀镇的环带泉雕",
+        "units": "metres",
+        "upAxis": "+Y"
+      },
+      "path": "collection/objects/brumere-orbital-fountain"
+    }
+  ]
 }

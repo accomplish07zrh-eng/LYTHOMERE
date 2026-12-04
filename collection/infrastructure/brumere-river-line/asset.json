@@ -1,0 +1,38 @@
+{
+  "id": "brumere-river-line",
+  "title": "雾汀河谷线的列车与站桥",
+  "summary": "客车外壳、座椅、窗帘、顶灯安装点、月台天窗、桥梁与沿岸设施。",
+  "tags": [
+    "railway",
+    "carriages",
+    "bridges",
+    "threejs"
+  ],
+  "files": {
+    "source": "carriage.js",
+    "coach-fittings": "coach-fittings.js",
+    "coach-metalwork": "coach-metalwork.js",
+    "platform-canopy": "platform-canopy.js",
+    "rail-crossing": "rail-crossing.js",
+    "railway": "railway.js",
+    "waterfront": "waterfront.js"
+  },
+  "preview": "preview.jpg",
+  "rights": {
+    "status": "unspecified"
+  },
+  "provenance": {
+    "source": "Brumère · 雾汀镇",
+    "note": "项目内创作的可编辑 Three.js 源文件。预览取自雾汀镇实际运行画面。",
+    "repository": "https://github.com/accomplish07zrh-eng/brumere-river-town"
+  },
+  "units": "metres",
+  "upAxis": "+Y",
+  "dependencies": {
+    "three": "0.180.0",
+    "sceneAdapters": [
+      "#brumere/scene/geography.js",
+      "#brumere/scene/valley.js"
+    ]
+  }
+}

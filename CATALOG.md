@@ -2,7 +2,81 @@
 
 > An evolving collection of quiet worlds.
 
-The shelves are ready; the first works will arrive in their own time.
+## Architecture · 建筑
+
+Built spaces and their structural details.
+
+### [雾汀镇的市集与公共建筑](collection/architecture/brumere-civic-buildings)
+
+市集、旅店、花房、车站、水文室和版画艺廊的可编辑构件、门槛与灯位。
+
+*architecture · public-space · threejs*
+
+[Preview](collection/architecture/brumere-civic-buildings/preview.jpg) · [Manifest](collection/architecture/brumere-civic-buildings/asset.json)
+
+### [雾汀镇的住宅与店铺](collection/architecture/brumere-houses-and-shops)
+
+沿河店面、装订书铺、果园住宅、校表匠的凸窗和与外墙对应的室内陈设。
+
+*architecture · interiors · threejs*
+
+[Preview](collection/architecture/brumere-houses-and-shops/preview.jpg) · [Manifest](collection/architecture/brumere-houses-and-shops/asset.json)
+
+## Atmosphere · 氛围
+
+Light, weather, sky, particles and environmental motion.
+
+### [雾汀镇的表面材质](collection/atmosphere/brumere-surface-finishes)
+
+木纹、砖缝、屋瓦、玻璃与金属表面，以及它们对湿润、积雪和灯光的响应。
+
+*materials · procedural-textures · threejs*
+
+[Preview](collection/atmosphere/brumere-surface-finishes/preview.jpg) · [Manifest](collection/atmosphere/brumere-surface-finishes/asset.json)
+
+## Infrastructure · 基础设施
+
+Connections, circulation and civic structures.
+
+### [雾汀河谷线的列车与站桥](collection/infrastructure/brumere-river-line)
+
+客车外壳、座椅、窗帘、顶灯安装点、月台天窗、桥梁与沿岸设施。
+
+*railway · carriages · bridges · threejs*
+
+[Preview](collection/infrastructure/brumere-river-line/preview.jpg) · [Manifest](collection/infrastructure/brumere-river-line/asset.json)
+
+## Nature · 自然
+
+Land, water, plants and organic forms.
+
+### [雾汀河岸与坡地花园](collection/nature/brumere-river-gardens)
+
+岸柳、砾石浅滩、滨水植物、坡地树冠与果园泉池。
+
+*riverbank · plants · gardens · threejs*
+
+[Preview](collection/nature/brumere-river-gardens/preview.jpg) · [Manifest](collection/nature/brumere-river-gardens/asset.json)
+
+## Objects · 物件
+
+Everyday things, furnishings and crafted pieces.
+
+### [雾汀镇的街边器物与小艇](collection/objects/brumere-everyday-objects)
+
+从河边系泊的小艇到桌上的杯碟，以及组装这些物件的几何工具。
+
+*street-furniture · boats · threejs*
+
+[Preview](collection/objects/brumere-everyday-objects/preview.jpg) · [Manifest](collection/objects/brumere-everyday-objects/asset.json)
+
+### [雾汀镇的环带泉雕](collection/objects/brumere-orbital-fountain)
+
+广场浅池中的青铜环带、乳白玻璃、星芒与水流，造型源自团队图标。
+
+*sculpture · fountain · threejs*
+
+[Preview](collection/objects/brumere-orbital-fountain/preview.jpg) · [Manifest](collection/objects/brumere-orbital-fountain/asset.json)
 
 ---
 

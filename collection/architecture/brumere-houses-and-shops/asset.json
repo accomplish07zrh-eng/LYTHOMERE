@@ -1,0 +1,42 @@
+{
+  "id": "brumere-houses-and-shops",
+  "title": "雾汀镇的住宅与店铺",
+  "summary": "沿河店面、装订书铺、果园住宅、校表匠的凸窗和与外墙对应的室内陈设。",
+  "tags": [
+    "architecture",
+    "interiors",
+    "threejs"
+  ],
+  "files": {
+    "source": "buildings.js",
+    "binding-loft": "binding-loft.js",
+    "drawing-room": "drawing-room.js",
+    "frontages": "frontages.js",
+    "hill-homes": "hill-homes.js",
+    "interiors": "interiors.js",
+    "orchard-homes": "orchard-homes.js",
+    "roofscapes": "roofscapes.js",
+    "shopwindows": "shopwindows.js",
+    "station-homes": "station-homes.js",
+    "town-joinery": "town-joinery.js"
+  },
+  "preview": "preview.jpg",
+  "rights": {
+    "status": "unspecified"
+  },
+  "provenance": {
+    "source": "Brumère · 雾汀镇",
+    "note": "项目内创作的可编辑 Three.js 源文件。预览取自雾汀镇实际运行画面。",
+    "repository": "https://github.com/accomplish07zrh-eng/brumere-river-town"
+  },
+  "units": "metres",
+  "upAxis": "+Y",
+  "dependencies": {
+    "three": "0.180.0",
+    "sceneAdapters": [
+      "#brumere/scene/geography.js",
+      "#brumere/scene/shop-light-field.js",
+      "#brumere/scene/valley.js"
+    ]
+  }
+}

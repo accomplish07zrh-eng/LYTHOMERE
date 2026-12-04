@@ -1,0 +1,52 @@
+{
+  "id": "brumere-civic-buildings",
+  "title": "雾汀镇的市集与公共建筑",
+  "summary": "市集、旅店、花房、车站、水文室和版画艺廊的可编辑构件、门槛与灯位。",
+  "tags": [
+    "architecture",
+    "public-space",
+    "threejs"
+  ],
+  "files": {
+    "source": "civic-buildings.js",
+    "civic-fixtures": "civic/fixtures.js",
+    "civic-florist": "civic/florist.js",
+    "civic-gallery-exhibits": "civic/gallery-exhibits.js",
+    "civic-gallery-plan": "civic/gallery-plan.js",
+    "civic-gallery-shell": "civic/gallery-shell.js",
+    "civic-gaugehouse": "civic/gaugehouse.js",
+    "civic-hillgallery": "civic/hillgallery.js",
+    "civic-inn": "civic/inn.js",
+    "civic-lamplight": "civic/lamplight.js",
+    "civic-market-goods": "civic/market-goods.js",
+    "civic-market": "civic/market.js",
+    "civic-parts": "civic/parts.js",
+    "civic-readingroom": "civic/readingroom.js",
+    "civic-sailworks": "civic/sailworks.js",
+    "civic-tearoom": "civic/tearoom.js",
+    "civic-wheelshop": "civic/wheelshop.js",
+    "dye-house": "dye-house.js",
+    "gauge-steps": "gauge-steps.js",
+    "station-quarter": "station-quarter.js",
+    "washhouse": "washhouse.js",
+    "architectural-notes": "civic/lighting-and-cut.md"
+  },
+  "preview": "preview.jpg",
+  "rights": {
+    "status": "unspecified"
+  },
+  "provenance": {
+    "source": "Brumère · 雾汀镇",
+    "note": "项目内创作的可编辑 Three.js 源文件。预览取自雾汀镇实际运行画面。",
+    "repository": "https://github.com/accomplish07zrh-eng/brumere-river-town"
+  },
+  "units": "metres",
+  "upAxis": "+Y",
+  "dependencies": {
+    "three": "0.180.0",
+    "sceneAdapters": [
+      "#brumere/scene/geography.js",
+      "#brumere/scene/valley.js"
+    ]
+  }
+}

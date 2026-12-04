@@ -1,0 +1,38 @@
+{
+  "id": "brumere-river-gardens",
+  "title": "雾汀河岸与坡地花园",
+  "summary": "岸柳、砾石浅滩、滨水植物、坡地树冠与果园泉池。",
+  "tags": [
+    "riverbank",
+    "plants",
+    "gardens",
+    "threejs"
+  ],
+  "files": {
+    "source": "willow-bank.js",
+    "hillside-yards": "hillside-yards.js",
+    "leaf-sprays": "leaf-sprays.js",
+    "orchard-spring": "orchard-spring.js",
+    "quay-trees": "quay-trees.js",
+    "riparian-plants": "riparian-plants.js",
+    "terrace-planting": "terrace-planting.js"
+  },
+  "preview": "preview.jpg",
+  "rights": {
+    "status": "unspecified"
+  },
+  "provenance": {
+    "source": "Brumère · 雾汀镇",
+    "note": "项目内创作的可编辑 Three.js 源文件。预览取自雾汀镇实际运行画面。",
+    "repository": "https://github.com/accomplish07zrh-eng/brumere-river-town"
+  },
+  "units": "metres",
+  "upAxis": "+Y",
+  "dependencies": {
+    "three": "0.180.0",
+    "sceneAdapters": [
+      "#brumere/scene/geography.js",
+      "#brumere/scene/valley.js"
+    ]
+  }
+}

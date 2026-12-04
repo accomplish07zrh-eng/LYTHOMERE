@@ -1,0 +1,36 @@
+{
+  "id": "brumere-surface-finishes",
+  "title": "雾汀镇的表面材质",
+  "summary": "木纹、砖缝、屋瓦、玻璃与金属表面，以及它们对湿润、积雪和灯光的响应。",
+  "tags": [
+    "materials",
+    "procedural-textures",
+    "threejs"
+  ],
+  "files": {
+    "source": "surfaces.js",
+    "surface-optics": "surface-optics.js",
+    "surface-textures": "surface-textures.js"
+  },
+  "preview": "preview.jpg",
+  "rights": {
+    "status": "unspecified"
+  },
+  "provenance": {
+    "source": "Brumère · 雾汀镇",
+    "note": "项目内创作的可编辑 Three.js 源文件。预览取自雾汀镇实际运行画面。",
+    "repository": "https://github.com/accomplish07zrh-eng/brumere-river-town"
+  },
+  "units": "metres",
+  "upAxis": "+Y",
+  "dependencies": {
+    "three": "0.180.0",
+    "sceneAdapters": [
+      "#brumere/scene/coach-light.js",
+      "#brumere/scene/geography.js",
+      "#brumere/scene/penumbra.js",
+      "#brumere/scene/room-lighting.js",
+      "#brumere/scene/world-domain.js"
+    ]
+  }
+}
