@@ -18,7 +18,7 @@
 
 [![鲸鱼娘的八向转面](whale-maid/preview/turnaround.jpg)](whale-maid/)
 
-[人物档案](whale-maid/README.md) · [原始设定](whale-maid/source/design.webp) · [动作预览](whale-maid/preview/motion.webp) · [资产清单](whale-maid/asset.json)
+[人物档案](whale-maid/README.md) · [原始设定](whale-maid/source/design.webp) · [动作预览](whale-maid/preview/motion.webp) · [待机 / 行走 / 跑步序列动画](whale-maid/sequences/) · [资产清单](whale-maid/asset.json)
 
 这是现有分层绘画与动画工作流的参考实例，不是对其他人物身份、体型、服装或技术路线的限制。
 
