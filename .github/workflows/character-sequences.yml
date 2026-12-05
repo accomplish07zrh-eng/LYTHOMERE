@@ -1,0 +1,37 @@
+name: Whale maid sequence export
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/character-sequences.yml'
+      - 'collection/characters/whale-maid/source/sample-loop.mjs'
+      - 'collection/characters/whale-maid/source/export-sequences.py'
+      - 'collection/characters/whale-maid/source/proof.py'
+      - 'collection/characters/whale-maid/pose.js'
+      - 'collection/characters/whale-maid/runtime/**'
+permissions:
+  contents: read
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        action: [idle, walk, run]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python -m pip install -r tools/character-motion/requirements.txt
+      - name: Bake and validate all eight directions
+        run: python collection/characters/whale-maid/source/export-sequences.py .work/whale-sequences --action ${{ matrix.action }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: whale-maid-${{ matrix.action }}-8-directions
+          path: .work/whale-sequences
+          if-no-files-found: error
