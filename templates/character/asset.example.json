@@ -1,0 +1,26 @@
+{
+  "id": "example-character",
+  "title": "示例人物 · Example character",
+  "summary": "替换为实际角色与已交付内容的简述。",
+  "tags": [
+    "character",
+    "design-sheet"
+  ],
+  "files": {
+    "design": "source/design.png",
+    "notes": "README.md"
+  },
+  "preview": "preview/design.jpg",
+  "rights": {
+    "status": "unspecified",
+    "note": "填写已核实的权利范围；未指定不代表允许再利用。"
+  },
+  "provenance": {
+    "source": "填写原始出处及改绘来源",
+    "authorCredit": "填写实际作者；未知则明确记录"
+  },
+  "character": {
+    "presentation": "2d",
+    "notes": "可选角色元数据；动作、方向与格式以实际资源为准。"
+  }
+}
