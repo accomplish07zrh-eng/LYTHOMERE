@@ -37,6 +37,8 @@ The [collection catalogue](CATALOG.md) grows from the works themselves. New shel
 
 [雾汀镇的馆藏 · Brumère](docs/BRUMERE.md) brings together the buildings, railway carriages, river gardens and other works made for the [river town](https://github.com/accomplish07zrh-eng/brumere-river-town).
 
+[人物馆 · Characters](collection/characters/) brings together character design, painted turnarounds and motion works; its [studio guide](docs/CHARACTERS.md) and [accession template](templates/character/) support new residents without fixing their form or animation medium.
+
 Assets may contain editable sources, ready-to-use exports, material definitions, animation, previews or notes. Three.js is a welcome medium, not a boundary on what may be collected.
 
 ### Studio
