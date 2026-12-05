@@ -22,6 +22,14 @@ def anchors(view):
         for k,v in zip(['ear','hair','strand','tip','upper','fore','hand','thigh','shin','shoe'],LIMBS[view][i]):out[k+'.'+s]=v
     return out
 
+# Rows measured at the upper edge of the painted leather in each registered ORA.
+# The shoe stays rigid below that line, with the blend confined to the sock.
+SHOE_TOP = {
+    'front': (734, 739), 'fr': (690, 710), 'pr': (698, 703), 'br': (719, 695),
+    'back': (743, 742), 'bl': (697, 710), 'side': (733, 730), 'fl': (707, 688),
+}
+
+
 def part_family(k): return k.split('.')[0]
 
 def project(x,y,mode,angle,part):
@@ -82,7 +90,14 @@ def influences(part,x,y,view,bones):
             # The last local rotation starts at the joint. Let its influence grow across the crease.
             axis=np.diff(pts,axis=0); axis=axis/np.maximum(1,np.linalg.norm(axis,axis=1))[:,None]
             elbow=float(np.dot(p-pts[1],axis[0])); wrist=float(np.dot(p-pts[2],axis[1]))
-            t1=np.clip(.5+elbow/34,0,1);t2=np.clip(.5+wrist/22,0,1);w=[1-t1,t1*(1-t2),t2]
+            t1 = np.clip(.5 + elbow/34, 0, 1)
+            if stem == 'leg':
+                shoe_top = SHOE_TOP[view][0 if s == 'L' else 1]
+                t2 = np.clip((y - (shoe_top - 30)) / 24, 0, 1)
+                w = [(1-t1)*(1-t2), t1*(1-t2), t2]
+            else:
+                t2 = np.clip(.5 + wrist/22, 0, 1)
+                w = [1-t1, t1*(1-t2), t2]
         else:w=1/(dist**2+180)**1.32
         choices=list(zip(chain,w))
     choices=sorted(((key,float(v)) for key,v in choices if v>0),key=lambda i:-i[1])[:4]

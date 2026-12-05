@@ -115,6 +115,10 @@ class Matte:
 
 def register(image, size, anchor, pivot, scale):
     shift_x, shift_y = (source - dest / scale for source, dest in zip(anchor, pivot))
+    if scale == 1 and shift_x == shift_y == 0 and image.size == tuple(size):
+        # A registered sprite already in place should keep its straight-alpha
+        # colors. Pillow's RGBA transform premultiplies and rounds them.
+        return image.copy()
     return image.transform(tuple(size), Image.Transform.AFFINE, (1 / scale, 0, shift_x, 0, 1 / scale, shift_y),
                            resample=Image.Resampling.BICUBIC)
 

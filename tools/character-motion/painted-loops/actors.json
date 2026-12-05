@@ -1,0 +1,27 @@
+{
+  "example": {
+    "name": "Example",
+    "style": "Quiet steps and a soft hem",
+    "heightMetres": 1.55,
+    "idleSeconds": 3.5,
+    "walk": [
+      1.12,
+      0.05,
+      0.025,
+      0.64,
+      0.55
+    ],
+    "run": [
+      0.77,
+      0.085,
+      0.05,
+      0.36,
+      0.75
+    ],
+    "secondary": [
+      0.016,
+      0.022,
+      0.012
+    ]
+  }
+}

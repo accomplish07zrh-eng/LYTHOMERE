@@ -219,6 +219,8 @@
           "pose": "pose.js",
           "qualityCheck": "source/check.py",
           "rig": "runtime/rig.json",
+          "sequenceExporter": "source/export-sequences.py",
+          "sequenceNotes": "sequences/README.md",
           "source": "source/build.py",
           "texture": "runtime/paint.webp"
         },
@@ -231,6 +233,7 @@
         },
         "rigFormat": "lythomere.painted-rig/1",
         "rights": {
+          "motionDelivery": "原馆藏的项目发布范围沿用既有记录。新烘焙帧包涉及上游非商业二创及未完整核明的底稿来源，独立公开分发权待核实。",
           "note": "项目方提供原图并指定将核验通过的角色作品公开归档到 LYTHOMERE。未提供原画作者署名或对公众的再授权条款。未经权利人授权，不授予独立转载、商业使用或再许可权。",
           "status": "project-publication-only"
         },

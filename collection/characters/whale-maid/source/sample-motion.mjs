@@ -3,7 +3,7 @@ import { makePose } from '../pose.js'
 const [viewId='front',action='idle',number='1',rate='24'] = process.argv.slice(2)
 const load = file => JSON.parse(readFileSync(new URL('../runtime/'+file,import.meta.url),'utf8'))
 const rig=load('rig.json'), library=load(rig.motions), view=rig.views[viewId], player=makePose(rig,library)
-const frames=[], dt=1/Number(rate), speed=action==='walk'?1.36:action==='run'?2.95:0
+const frames=[], dt=1/Number(rate), speed=library.locomotion[action]?.speed??0
 for(let i=0;i<Number(number);i++){
   const moment=(i+1)*dt, duration=library.clips[action]?.duration
   const fade=u=>{u=Math.max(0,Math.min(1,u));return u*u*(3-2*u)}

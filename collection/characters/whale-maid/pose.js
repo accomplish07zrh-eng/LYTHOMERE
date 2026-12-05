@@ -3,6 +3,14 @@
 const TAU = 2 * Math.PI, rad = Math.PI / 180
 const clip = (x, low, high) => Math.max(low, Math.min(high, x))
 const ease = t => t * t * (3 - 2 * t)
+const mix = (a, b, t) => a + (b - a) * t
+const angleDelta = (a, b) => Math.atan2(Math.sin(a-b), Math.cos(a-b))
+
+// Swing returns the foot with the same velocity it had on the ground.
+function footTravel(phase, stance, swing) {
+  if (phase <= stance) return stance / 2 - phase
+  return stance * (ease(swing) - .5) - (1 - stance) * swing * (1 - swing) * (1 - 2*swing)
+}
 function sample(keys, u) {
   if (u <= keys[0][0]) return keys[0][1]
   for (let i=1; i<keys.length; i++) if (u <= keys[i][0]) {
@@ -12,6 +20,15 @@ function sample(keys, u) {
 }
 export function makePose(rig, motion) {
   const names=rig.boneNames, ids=new Map(names.map((n,i)=>[n,i])), parents=rig.parents, count=names.length
+  const {walk, run}=motion.locomotion
+  const stride=()=>mix(walk.stride,run.stride,fast)
+  const stance=()=>mix(walk.stance??.53,run.stance??.44,fast)
+  const walkSpeed=walk.speed??1.32, runSpeed=run.speed??2.54
+  const weightBone=ids.get(motion.idle.weightBone)
+  const legs=motion.legs.map(leg=>({
+    hip:ids.get(leg.hip), knee:ids.get(leg.knee), ankle:ids.get(leg.ankle), phase:leg.phase,
+    side:leg.hip.split('.').at(-1),
+  })).filter(leg=>leg.hip!==undefined&&leg.knee!==undefined&&leg.ankle!==undefined)
   const angles=new Float64Array(count), dx=new Float64Array(count), dy=new Float64Array(count)
   const spring=motion.secondary.map((s,i)=>({...s,index:ids.get(s.bone),phase:(i*2.40+.8)%TAU,value:0,velocity:0}))
   const clips=new Map(Object.entries(motion.clips).filter(([,c])=>c.tracks).map(([key,c])=>[key,{
@@ -25,10 +42,10 @@ export function makePose(rig, motion) {
   let blinkIn=2.75,blinkAge=1,blinkNumber=0
   function advance(dt, state, windInput=0) {
     dt=clip(dt,0,.12);time+=dt; const speed=state.speed??0, dist=state.distance??0
-    const ramp=1-Math.exp(-dt*9.0), walk=motion.locomotion.walk, run=motion.locomotion.run
-    fast+=(ease(clip((speed-1.32)/1.22,0,1))-fast)*ramp
+    const ramp=1-Math.exp(-dt*9.0)
+    fast+=(ease(clip((speed-walkSpeed)/(runSpeed-walkSpeed),0,1))-fast)*ramp
     weight+=(ease(clip(speed/.46,0,1))-weight)*ramp
-    if (travel!==null) phase=(phase+clip(dist-travel,0,.5)/(walk.stride+(run.stride-walk.stride)*fast))%1
+    if (travel!==null) phase=(phase+clip(dist-travel,0,.5)/stride())%1
     travel=dist
     const yaw=Math.atan2(state.facingX??0,state.facingZ??1)
     const angular=lastAngle===null||!dt?0:clip(Math.atan2(Math.sin(yaw-lastAngle),Math.cos(yaw-lastAngle))/dt,-5,5)
@@ -57,19 +74,36 @@ export function makePose(rig, motion) {
     lastAction=action; blinkIn-=dt;blinkAge+=dt
     if(blinkIn<=0){blinkAge=0;blinkNumber++;blinkIn=3.3+1.08*Math.sin(blinkNumber*2.39)+(blinkNumber%7===3?-2.8:0)}
   }
-  function solve(view) {
-    const rest=view.rest, horizontal=Math.sin(view.angle*rad), forward=Math.cos(view.angle*rad), up=Math.sin(rig.projectionDegrees*rad)
+  // The baker can sample an exact cycle phase. Live playback uses distance.
+  function solve(view, travelAngle=view.angle, gaitPhase=phase) {
+    // Keep the painted facing for silhouette and arm swing. Ground travel can
+    // use the actual camera-relative heading between two painted directions.
+    const rest=view.rest, horizontal=Math.sin(view.angle*rad)
+    const groundX=Math.sin(travelAngle*rad), groundY=Math.cos(travelAngle*rad)*Math.sin(rig.projectionDegrees*rad)
+    const support=stance(), travelPx=stride()*rig.pixelsPerMetre*weight
+    const steps=legs.map(leg=>{
+      const phaseInLeg=(gaitPhase+leg.phase)%1
+      const swing=clip((phaseInLeg-support)/(1-support),0,1)
+      const airborne=Math.sin(swing*Math.PI)**2
+      const reach=footTravel(phaseInLeg,support,swing)*travelPx
+      const glideX=groundX*reach, glideY=groundY*reach
+      return {
+        ...leg, glideX, glideY,
+        x:rest[leg.ankle][0]+glideX,
+        y:rest[leg.ankle][1]+glideY-airborne*mix(walk.lift,run.lift,fast)*weight,
+        roll:horizontal*airborne*Math.cos(Math.PI*swing)*mix(walk.roll??9,run.roll??15,fast)*weight*rad,
+      }
+    })
     angles.fill(0);dx.fill(0);dy.fill(0)
     const put=(arr,key,v)=>{const i=ids.get(key);if(i!==undefined)arr[i]+=v}
-    const breath=Math.sin(time*TAU*motion.idle.breathsPerMinute/60), wave=Math.sin(phase*TAU)
-    const walk=motion.locomotion.walk, run=motion.locomotion.run
+    const breath=Math.sin(time*TAU*motion.idle.breathsPerMinute/60), wave=Math.sin(gaitPhase*TAU)
     put(dy,motion.idle.breathBone,-1.45*breath);put(angles,motion.idle.gazeBone,.43*breath+.34*Math.sin(.83*time))
-    put(dx,motion.idle.weightBone,1.2*Math.sin(time*.62)+(1-Math.abs(horizontal)) * 5.3*weight*wave)
-    put(dy,motion.idle.weightBone,weight*(9+4*fast-(walk.bob+(run.bob-walk.bob)*fast)*(1-Math.cos(phase*TAU*2))))
-    for(const [i,leg] of motion.legs.entries()){
-      const side=leg.hip.split('.').at(-1),s=i?1:-1
-      put(angles,'upper.'+side,s*wave*weight*(walk.arm+(run.arm-walk.arm)*fast)*(.35+.65*Math.abs(horizontal)))
-      put(angles,'fore.'+side,s*weight*(2.7+Math.max(0,wave*s)*(5+7*fast)))
+    put(dx,motion.idle.weightBone,1.2*(1-weight)*Math.sin(time*.62)+(1-Math.abs(horizontal)) * 5.3*weight*wave)
+    put(dy,motion.idle.weightBone,weight*(5+2*fast-mix(walk.bob,run.bob,fast)*Math.cos(gaitPhase*TAU*2)))
+    for(const [i,leg] of legs.entries()){
+      const s=i?1:-1
+      put(angles,'upper.'+leg.side,s*wave*weight*mix(walk.arm,run.arm,fast)*(.35+.65*Math.abs(horizontal)))
+      put(angles,'fore.'+leg.side,s*weight*(2.7+Math.max(0,wave*s)*(5+7*fast)))
     }
     for(const s of spring)angles[s.index]+=s.value
     let expression=null,exp=0
@@ -98,24 +132,32 @@ export function makePose(rig, motion) {
     function propagate(i){const p=parents[i]; if(p<0){angle[i]=angles[i]*rad;x[i]=rest[i][0]+dx[i];y[i]=rest[i][1]+dy[i];return}
       const ax=rest[i][0]-rest[p][0]+dx[i], ay=rest[i][1]-rest[p][1]+dy[i], c=Math.cos(angle[p]),s=Math.sin(angle[p]); x[i]=x[p]+c*ax-s*ay;y[i]=y[p]+s*ax+c*ay;angle[i]=angle[p]+angles[i]*rad}
     for(let i=0;i<count;i++)propagate(i)
-    for(const leg of motion.legs){
-      const hip=ids.get(leg.hip),knee=ids.get(leg.knee),ankle=ids.get(leg.ankle);if(hip===undefined||knee===undefined||ankle===undefined)continue
-      const t=(phase+leg.phase)%1, stance=.53-.09*fast, swing=clip((t-stance)/(1-stance),0,1)
-      const stride=walk.stride+(run.stride-walk.stride)*fast, travelPx=stride*rig.pixelsPerMetre
-      const reach=(t<=stance?stance*.5-t:stance*(ease(swing)-.5))*travelPx*weight
-      const lift=Math.pow(Math.sin(swing*Math.PI),1.32)*(walk.lift+(run.lift-walk.lift)*fast)*weight
-      const tx=rest[ankle][0]+horizontal*reach, ty=rest[ankle][1]+forward*reach*up-lift
-      const ux=rest[knee][0]-rest[hip][0], uy=rest[knee][1]-rest[hip][1], vx=rest[ankle][0]-rest[knee][0],vy=rest[ankle][1]-rest[knee][1]
-      const a=Math.hypot(ux,uy),b=Math.hypot(vx,vy), ax=tx-x[hip],ay=ty-y[hip],d=clip(Math.hypot(ax,ay),Math.abs(a-b)+.01,a+b-.01)
-      const side=Math.abs(horizontal)>.26?(horizontal>0?1:-1):(leg.phase?1:-1)
-      const kneeDirection=Math.atan2(ay,ax)-side*Math.acos(clip((a*a+d*d-b*b)/(2*a*d),-1,1))
-      const solveWeight=Math.max(weight,Math.min(1,Math.abs(dy[ids.get(motion.idle.weightBone)])/5))
-      angle[hip]+=(kneeDirection-Math.atan2(uy,ux)-angle[hip])*solveWeight
-      const c=Math.cos(angle[hip]),s=Math.sin(angle[hip]);x[knee]=x[hip]+c*ux-s*uy;y[knee]=y[hip]+s*ux+c*uy
-      const lower=Math.atan2(ty-y[knee],tx-x[knee])-Math.atan2(vy,vx)
-      angle[knee]+=Math.atan2(Math.sin(lower-angle[knee]),Math.cos(lower-angle[knee]))*solveWeight
-      x[ankle]=x[knee]+Math.cos(angle[knee])*vx-Math.sin(angle[knee])*vy;y[ankle]=y[knee]+Math.sin(angle[knee])*vx+Math.cos(angle[knee])*vy
-      angle[ankle]=horizontal*weight*rad*(Math.sin(swing*TAU)*10+3*Math.sin(t*TAU))
+    for(const {hip, knee, ankle, phase:offset, x:tx, y:ty, glideX, glideY, roll} of steps){
+      const ux=rest[knee][0]-rest[hip][0], uy=rest[knee][1]-rest[hip][1]
+      const vx=rest[ankle][0]-rest[knee][0], vy=rest[ankle][1]-rest[knee][1]
+      const b=Math.hypot(vx,vy), thigh=Math.hypot(ux,uy)
+      // Lead with the covered thigh in the projection of a long step. If
+      // the drawn upper leg is too short in this view, lengthen that segment
+      // in projection and leave the painted calf and shoe on the target.
+      x[hip]+=glideX*.25
+      y[hip]+=glideY*.65
+      const ax=tx-x[hip], ay=ty-y[hip], length=Math.hypot(ax,ay)
+      const a=Math.max(thigh,length-b+1), d=clip(length,Math.abs(a-b)+.01,a+b-.01)
+      const side=Math.abs(horizontal)>.26?(horizontal>0?1:-1):(offset?1:-1)
+      const aim=Math.atan2(ay,ax)
+      const bend=Math.acos(clip((a*a+d*d-b*b)/(2*a*d),-1,1))
+      const kneeDirection=aim-side*bend
+      const solveWeight=Math.max(weight,Math.min(1,Math.abs(dy[weightBone])/5))
+      angle[hip]+=angleDelta(kneeDirection-Math.atan2(uy,ux),angle[hip])*solveWeight
+      const c=Math.cos(angle[hip]),s=Math.sin(angle[hip])
+      const projectedLength=mix(1,a/thigh,solveWeight)
+      x[knee]=x[hip]+(c*ux-s*uy)*projectedLength
+      y[knee]=y[hip]+(s*ux+c*uy)*projectedLength
+      const lower=Math.atan2(y[hip]+Math.sin(aim)*d-y[knee],x[hip]+Math.cos(aim)*d-x[knee])-Math.atan2(vy,vx)
+      angle[knee]+=angleDelta(lower,angle[knee])*solveWeight
+      x[ankle]=x[knee]+Math.cos(angle[knee])*vx-Math.sin(angle[knee])*vy
+      y[ankle]=y[knee]+Math.sin(angle[knee])*vx+Math.cos(angle[knee])*vy
+      angle[ankle]=roll
     }
     result.expression=expression;result.expressionMix=exp;return result
   }
