@@ -1,0 +1,61 @@
+{
+  "format": "lythomere.world-surveys/1",
+  "id": "brumere-street-shifts-v1",
+  "source": {
+    "repository": "https://github.com/accomplish07zrh-eng/brumere-river-town",
+    "commit": "b85c386e6f5f8c4cdf1d29da3897d4fc494581da",
+    "catalogue_commit": "9a73be418d36ded7ffe3d16b3cd953180cf657e6",
+    "release": "v1.1.0-rc.1",
+    "release_file": "Brumere.html",
+    "build_file": "dist/index.html",
+    "generator": "tools/bake-site.mjs",
+    "world_domain_source": "src/world-domain.js",
+    "html_bytes": 13752112,
+    "html_sha256": "0477df1c4c82740af2fc83788aebe9ded5a44eb40a2dbc5c4da963325d3772f3",
+    "site_gzip_sha256": "bbe3d81f3a873d8ebc60d24a0af2d3991052123316a51646cdb98073d73e07fc",
+    "grid_source": "src/street-light.js",
+    "runtime_binding": "air.streetShifts"
+  },
+  "world_domain": {
+    "unit": "metre",
+    "up_axis": "+Y",
+    "x_metres": [
+      -84,
+      94
+    ],
+    "z_metres": [
+      -83,
+      67
+    ],
+    "columns_increase_towards": "+X",
+    "rows_increase_towards": "+Z",
+    "sampling": "texel-centre",
+    "uv": "((X + 84) / 178, (Z + 83) / 150)"
+  },
+  "rights": {
+    "status": "project-publication-only",
+    "scope": "雾汀镇项目自有场景的街灯四回路测绘，按项目方指示归入 LYTHOMERE。"
+  },
+  "maps": {
+    "shifts": {
+      "part": "shifts",
+      "file": "shifts.png",
+      "size_px": [
+        890,
+        750
+      ],
+      "metres_per_texel": 0.2,
+      "encoding": "RGBA8_UNORM_LINEAR",
+      "channels": [
+        "public circuit",
+        "evening circuit",
+        "morning circuit",
+        "duty circuit"
+      ],
+      "filter": "linear",
+      "wrap": "clamp-to-edge",
+      "rgba_sha256": "14dea3f16249befdceb2f966db1cc7390089c7ef3380089ac1985d161e3f94f4",
+      "reference_png_sha256": "2ff5b3b4f282daac06b3783f7851fa6e5b026062dcd8ef6ca594b230f512b172"
+    }
+  }
+}

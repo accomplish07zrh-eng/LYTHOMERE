@@ -33,6 +33,21 @@ python "$surveys/export_surveys.py" <Brumere.html> "$surveys/survey.json" $surve
 
 提取器用描述文件选择 `Uint8Array` 数据项，检查数据边界、世界域、哈希和 PNG 解码结果。同一工具可通过自定义描述文件提取其他自有场景数据。`fixture/` 里是自编的 2 × 2 网格，第四通道为零的样点带非零 RGB，可验证其数值完整往返。PNG 容器的压缩字节可能随 Pillow 版本变化，发布记录保留本次容器哈希，通道一致性以原始 RGBA 为准。
 
+## 街灯四回路测绘
+
+[`shifts.png`](shifts.png) 从同一原版 `brumere-site` 包的 `shifts` 字段提取，对应 `src/street-light.js` 生成并绑定到 `air.streetShifts` 的纹理。[`shifts.json`](shifts.json) 单独登记源包、世界域、通道和校验和，原 `survey.json` 可继续使用。
+
+网格和 `streets.png` 同为 890 × 750，每格 0.2 米。RGBA 依次是公共、晚班、早班、夜间值守四路的辐照度。四个原始字节逐格相加，等于 `streets.png` 的 R。原作用采样后的四路与 `shiftGains` 点积，得到当时的街灯能量。原采样采用线性过滤和边缘夹取。第四通道按数值读，导入设置沿用上文的 Lossless 和通道保护设置。
+
+在馆藏根目录运行同一提取器。`--verify` 用锁定的离线 HTML 对比 PNG 解码后的 RGBA。
+
+```powershell
+$surveys = 'collection/atmosphere/brumere-surface-finishes/surveys'
+$site = 'D:/dev/aureth-art-evidence-20261206/original/baseline/dist/index.html'
+python "$surveys/export_surveys.py" $site "$surveys/shifts.json" .cache/brumere-shifts
+python "$surveys/export_surveys.py" $site "$surveys/shifts.json" $surveys --verify
+```
+
 ## 可选的房间灯光测绘
 
 [`rooms/rooms.json`](rooms/rooms.json) 登记 `lythomere.world-room-lights/1`，包含原版 40 盏灯和第 0 行空记录的完整数据，可独立于 `survey.json` 的三张图使用。离线 HTML 的 `brumere-site` 包并未收录此表，原版在运行时以锁定的 `src/room-lighting.js` 调用 `surveyRoomLights(layout())`。本目录导出器执行这条路径并读取两个纹理中的原始字节。

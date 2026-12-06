@@ -181,6 +181,8 @@
           "sky-survey": "surveys/sky.png",
           "source": "surfaces.js",
           "street-light-survey": "surveys/streets.png",
+          "street-shift-survey": "surveys/shifts.png",
+          "street-shift-survey-metadata": "surveys/shifts.json",
           "surface-optics": "surface-optics.js",
           "surface-textures": "surface-textures.js"
         },

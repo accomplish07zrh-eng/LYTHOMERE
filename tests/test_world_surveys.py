@@ -1,8 +1,10 @@
 """Record and verify the world survey format using deliberately synthetic HTML."""
 
+from hashlib import sha256
 import importlib.util
 import json
 from pathlib import Path
+from struct import iter_unpack
 from tempfile import TemporaryDirectory
 import unittest
 
@@ -40,6 +42,19 @@ class SurveysTest(unittest.TestCase):
             image.save(png)
             self.assertRaisesRegex(ValueError, "PNG samples differ", EXPORT.run,
                                    self.html, self.specification, output, True)
+
+    def test_archived_street_shifts_sum_to_streets_red(self):
+        descriptor = json.loads((SURVEYS / "shifts.json").read_bytes())
+        grid = descriptor["maps"]["shifts"]
+        png = SURVEYS / grid["file"]
+        size = [890, 750]
+        self.assertEqual(grid["size_px"], size)
+        self.assertEqual(sha256(png.read_bytes()).hexdigest(), grid["reference_png_sha256"])
+        shifts = EXPORT.read_png(png, size)
+        self.assertEqual(sha256(shifts).hexdigest(), grid["rgba_sha256"])
+        streets = EXPORT.read_png(SURVEYS / "streets.png", size)
+        combined = bytes(sum(cell) for cell in iter_unpack("4B", shifts))
+        self.assertEqual(combined, streets[::4])
 
     def test_bad_input_never_publishes_an_output(self):
         with TemporaryDirectory() as temporary:
