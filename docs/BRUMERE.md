@@ -10,7 +10,7 @@
 | [街边器物与小艇](../collection/objects/brumere-everyday-objects) | 家具、自行车、杯碟、小艇与共用几何工具 |
 | [河岸与坡地花园](../collection/nature/brumere-river-gardens) | 枝叶、岸柳、砾石浅滩、果园泉池与育苗庭院 |
 | [环带泉雕](../collection/objects/brumere-orbital-fountain) | 青铜带、玻璃内芯、星芒、池体与水流 |
-| [表面材质](../collection/atmosphere/brumere-surface-finishes) | 纹理、粗糙度与日照、潮湿、积雪的材质响应 |
+| [表面材质](../collection/atmosphere/brumere-surface-finishes) | 纹理、粗糙度与日照、潮湿、积雪的材质响应，含[原版天光、遮蔽和街灯测绘](../collection/atmosphere/brumere-surface-finishes/surveys/README.md) |
 
 ## 使用源码
 

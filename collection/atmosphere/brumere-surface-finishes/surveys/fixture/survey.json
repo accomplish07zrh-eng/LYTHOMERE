@@ -1,0 +1,36 @@
+{
+  "format": "lythomere.world-surveys/1",
+  "id": "synthetic-test-grid",
+  "source": {
+    "html_sha256": "325b46e1af991c65c69399ac8e0149ad5628d7d12e3f737964b4653baae7f0d3",
+    "site_gzip_sha256": "5d0995a1f64143237b7fa3f2281c4271f1ee061303ba4631937f1b3a6ff699b4"
+  },
+  "world_domain": {
+    "x_metres": [
+      -1,
+      1
+    ],
+    "z_metres": [
+      7,
+      9
+    ]
+  },
+  "maps": {
+    "test-grid": {
+      "part": "test-grid",
+      "file": "test-grid.png",
+      "size_px": [
+        2,
+        2
+      ],
+      "encoding": "RGBA8_UNORM_LINEAR",
+      "channels": [
+        "test R",
+        "test G",
+        "test B",
+        "test A"
+      ],
+      "rgba_sha256": "7fa3050102400c69d6e9a263f820c06b5205a592df43410154335f0c790d240c"
+    }
+  }
+}

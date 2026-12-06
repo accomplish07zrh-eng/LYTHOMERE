@@ -1,20 +1,33 @@
 {
   "id": "brumere-surface-finishes",
   "title": "雾汀镇的表面材质",
-  "summary": "木纹、砖缝、屋瓦、玻璃与金属表面，以及它们对湿润、积雪和灯光的响应。",
+  "summary": "木纹、砖缝、屋瓦、玻璃与金属表面，以及原版天光、遮蔽和街灯测绘对材质的响应。",
   "tags": [
     "materials",
     "procedural-textures",
-    "threejs"
+    "threejs",
+    "world-surveys"
   ],
   "files": {
     "source": "surfaces.js",
     "surface-optics": "surface-optics.js",
-    "surface-textures": "surface-textures.js"
+    "surface-textures": "surface-textures.js",
+    "optical-survey-guide": "surveys/README.md",
+    "optical-survey-metadata": "surveys/survey.json",
+    "optical-survey-exporter": "surveys/export_surveys.py",
+    "optical-survey-fixture": "surveys/fixture/site.html",
+    "optical-survey-fixture-metadata": "surveys/fixture/survey.json",
+    "sky-survey": "surveys/sky.png",
+    "shelter-survey": "surveys/shelter.png",
+    "street-light-survey": "surveys/streets.png"
   },
   "preview": "preview.jpg",
   "rights": {
-    "status": "unspecified"
+    "status": "unspecified",
+    "opticalSurveys": {
+      "status": "project-publication-only",
+      "scope": "项目自有场景的三张测绘网格。馆藏发布按项目方指示，通用再分发许可未列出。"
+    }
   },
   "provenance": {
     "source": "Brumère · 雾汀镇",

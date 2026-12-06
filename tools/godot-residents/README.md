@@ -35,6 +35,8 @@ python tools/godot-residents/export_residents.py `
 
 鲸鱼娘已登记的参考原画与游戏运行来源是 `collection/characters/whale-maid/source/design.webp`、`runtime/paint.webp`、`runtime/rig.json`、`runtime/mesh.bin` 和 `runtime/motions.json`。权利见 [馆藏登记](../../collection/characters/whale-maid/asset.json) 和 [序列记录](../../collection/characters/whale-maid/sequences/README.md)。原馆藏沿用璃境项目发布范围。由这些像素生成的新序列、十一位居民、本地挥手和轮椅交付均为 `local-only`。团队现有的授权鲸鱼娘底图沿用团队的既有项目范围。提交可公开的代码、协议和合成测试素材，生成的角色像素留在 Git 工作树外或 `.cache/` 内。
 
+团队新 checkout 也可仅使用已经入库的八张鲸鱼静姿，离线重建八向待机、走和跑。见[团队静姿重建命令](TEAM-WHALE.md)。
+
 ## 验证
 
 ```powershell

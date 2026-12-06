@@ -1,0 +1,63 @@
+{
+  "format": "lythomere.world-surveys/1",
+  "id": "brumere-optical-surveys-v1",
+  "source": {
+    "repository": "https://github.com/accomplish07zrh-eng/brumere-river-town",
+    "commit": "b85c386e6f5f8c4cdf1d29da3897d4fc494581da",
+    "catalogue_commit": "9a73be418d36ded7ffe3d16b3cd953180cf657e6",
+    "release": "v1.1.0-rc.1",
+    "release_file": "Brumere.html",
+    "build_file": "dist/index.html",
+    "generator": "tools/bake-site.mjs",
+    "world_domain_source": "src/world-domain.js",
+    "html_bytes": 13752112,
+    "html_sha256": "0477df1c4c82740af2fc83788aebe9ded5a44eb40a2dbc5c4da963325d3772f3",
+    "site_gzip_sha256": "bbe3d81f3a873d8ebc60d24a0af2d3991052123316a51646cdb98073d73e07fc"
+  },
+  "world_domain": {
+    "unit": "metre",
+    "up_axis": "+Y",
+    "x_metres": [-84, 94],
+    "z_metres": [-83, 67],
+    "columns_increase_towards": "+X",
+    "rows_increase_towards": "+Z",
+    "sampling": "texel-centre",
+    "uv": "((X + 84) / 178, (Z + 83) / 150)"
+  },
+  "rights": {
+    "status": "project-publication-only",
+    "scope": "雾汀镇项目自有场景的三张测绘网格，按项目方指示归入 LYTHOMERE。现有记录未授予通用素材再分发许可。"
+  },
+  "maps": {
+    "sky": {
+      "part": "sky",
+      "file": "sky.png",
+      "size_px": [356, 300],
+      "metres_per_texel": 0.5,
+      "encoding": "RGBA8_UNORM_LINEAR",
+      "channels": ["visible sky at ground +0.16 m", "visible sky at ground +2.1 m", "visible sky at ground +4.7 m", "visible sky at ground +8.2 m"],
+      "rgba_sha256": "dfe2dfcff7b2aba92b6d137373ced655fd4c79d3a7be4ee09986584d04a24128",
+      "reference_png_sha256": "2fc64337c77cd239c02a45755cbcf695a39883f78aabe1d5117776be826685b1"
+    },
+    "shelter": {
+      "part": "shelter",
+      "file": "shelter.png",
+      "size_px": [356, 300],
+      "metres_per_texel": 0.5,
+      "encoding": "RGBA8_UNORM_LINEAR",
+      "channels": ["ground elevation encoded as (Y + 2) / 36", "paving coverage", "overhead shelter coverage", "top of shelter encoded as (Y + 2) / 36"],
+      "rgba_sha256": "b87dcfa63e8f94882134889e0f3f88de2df776008faeb669d26afed9c40e00bd",
+      "reference_png_sha256": "d592d1c71f3fa5005bfd4bd48aac57b6d91c77b45891fb2626fd4ab0a2b637ed"
+    },
+    "streets": {
+      "part": "streets",
+      "file": "streets.png",
+      "size_px": [890, 750],
+      "metres_per_texel": 0.2,
+      "encoding": "RGBA8_UNORM_LINEAR",
+      "channels": ["exterior diffuse irradiance with all circuits on", "ground elevation encoded as (Y + 2) / 36", "near-ground ambient occlusion (1 means occluded)", "irradiance-weighted amber fraction"],
+      "rgba_sha256": "ab55be50c33c793563b038e2114e0734bd10ae5bb73956024f38f8e93c7a5c9e",
+      "reference_png_sha256": "e56616515feb91ecae3772646d42892577910783a37ea01e57974ee21d0a46a0"
+    }
+  }
+}

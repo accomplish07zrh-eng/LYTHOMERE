@@ -28,9 +28,9 @@ Light, weather, sky, particles and environmental motion.
 
 ### [雾汀镇的表面材质](collection/atmosphere/brumere-surface-finishes)
 
-木纹、砖缝、屋瓦、玻璃与金属表面，以及它们对湿润、积雪和灯光的响应。
+木纹、砖缝、屋瓦、玻璃与金属表面，以及原版天光、遮蔽和街灯测绘对材质的响应。
 
-*materials · procedural-textures · threejs*
+*materials · procedural-textures · threejs · world-surveys*
 
 [Preview](collection/atmosphere/brumere-surface-finishes/preview.jpg) · [Manifest](collection/atmosphere/brumere-surface-finishes/asset.json)
 

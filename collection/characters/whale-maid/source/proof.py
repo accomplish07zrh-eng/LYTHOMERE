@@ -4,7 +4,18 @@ import argparse, json, subprocess
 import cv2, numpy as np
 from PIL import Image,ImageDraw
 root=Path(__file__).resolve().parents[1]; runtime=root/'runtime'
-rig=json.loads((runtime/'rig.json').read_text()); atlas=np.asarray(Image.open(runtime/rig['texture']).convert('RGBA'))
+rig=json.loads((runtime/'rig.json').read_text())
+
+
+def __getattr__(name):
+    # Team stills can supply every pixel. Open the catalogue paint only when
+    # the default sampler or an audit explicitly asks for it.
+    if name != 'atlas':
+        raise AttributeError(name)
+    with Image.open(runtime / rig['texture']) as image:
+        result = np.asarray(image.convert('RGBA'))
+    globals()['atlas'] = result
+    return result
 raw=(runtime/rig['mesh']).read_bytes(); dtype=np.dtype([('xy','<i2',(2,)),('uv','<u2',(2,)),('j','u1',(4,)),('w','u1',(4,)),('order','u1'),('face','u1')]); cache={}
 def load(view):
     if view in cache:return cache[view]
@@ -19,26 +30,34 @@ CANVAS = (706, 814)
 ORIGIN = np.array([40, -60], np.float32)
 
 
+def deform_vertices(vertices, points, rest, pose):
+    """Apply the same four bone weights as the catalogue's projected renderer."""
+    anchors = np.column_stack([pose['x'], pose['y']])
+    rot = np.array(pose['r'])
+    c, s = np.cos(rot), np.sin(rot)
+    joints, weights = vertices['j'], vertices['w'].astype(np.float32) / 255
+    transformed = np.zeros_like(points)
+    for i in range(4):
+        bone = joints[:, i]
+        dx, dy = (points - rest[bone]).T
+        rotated = np.column_stack([c[bone]*dx - s[bone]*dy, s[bone]*dx + c[bone]*dy])
+        transformed += weights[:, i, None] * (anchors[bone] + rotated)
+    return anchors, transformed
+
+
 def paint(view, pose=None, scale=.66, wire=False, *, crop=None, on_layer=None):
     v, ver, tri, points, uv, rest = load(view)
     layers = ver['order'][tri[:, 0]]
+    paint_source = globals().get('atlas')
+    if paint_source is None:
+        paint_source = __getattr__('atlas')
     size = np.ceil(np.array(CANVAS) * scale).astype(int)
     left, top, right, bottom = (0, 0, *size) if crop is None else crop
     low, high = np.array([left, top]), np.array([right, bottom])
     frame = np.zeros((bottom - top, right - left, 4), np.uint8)
     anchors = rest
     if pose:
-        anchors = np.column_stack([pose['x'], pose['y']])
-        rot = np.array(pose['r'])
-        c, s = np.cos(rot), np.sin(rot)
-        joints, weights = ver['j'], ver['w'].astype(np.float32) / 255
-        transformed = np.zeros_like(points)
-        for i in range(4):
-            bone = joints[:, i]
-            dx, dy = (points - rest[bone]).T
-            rotated = np.column_stack([c[bone]*dx - s[bone]*dy, s[bone]*dx + c[bone]*dy])
-            transformed += weights[:, i, None] * (anchors[bone] + rotated)
-        points = transformed
+        anchors, points = deform_vertices(ver, points, rest, pose)
     points = (points + ORIGIN) * scale
 
     for order in np.unique(layers):
@@ -66,7 +85,7 @@ def paint(view, pose=None, scale=.66, wire=False, *, crop=None, on_layer=None):
             dest = maps[a1-t:b1-t, a0-l:b0-l]
             for channel in range(2):
                 dest[:, :, channel][inside] = (xx*m[channel, 0] + yy*m[channel, 1] + m[channel, 2] - .5)[inside]
-        patch = cv2.remap(atlas, maps, None, cv2.INTER_LINEAR)
+        patch = cv2.remap(paint_source, maps, None, cv2.INTER_LINEAR)
         if pose and ver['face'][verts[0]]:
             base = patch.astype(np.float32)
             ink = base.copy()
@@ -74,7 +93,7 @@ def paint(view, pose=None, scale=.66, wire=False, *, crop=None, on_layer=None):
                 offset = v['expressionOffsets'].get(expression)
                 if offset and mix > 0:
                     lookup = maps + np.array(offset, np.float32)
-                    ink += (cv2.remap(atlas, lookup, None, cv2.INTER_LINEAR) - base) * mix
+                    ink += (cv2.remap(paint_source, lookup, None, cv2.INTER_LINEAR) - base) * mix
             patch = ink.clip(0, 255).astype(np.uint8)
         patch[maps[:, :, 0] < 0] = 0  # Uncovered pixels never sample expression tiles.
         if on_layer:

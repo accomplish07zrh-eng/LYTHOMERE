@@ -12,6 +12,7 @@ from PIL import Image
 from export_residents import main
 from atlas import GUTTER, decode, padded_tile, registered_tile, visible_equal, write_pages
 from gestures import pose_timing
+from rebuild_team_whale import build_still_mesh, warp_still
 from sources import ACTIONS, DIRECTIONS, ANGLES
 
 
@@ -73,6 +74,21 @@ class AlphaTest(unittest.TestCase):
         self.assertAlmostEqual(sum(durations), 3400.0)
         self.assertEqual(durations[0], durations[-1])
         self.assertAlmostEqual(durations[0] * 2, durations[1], places=2)
+
+
+    def test_team_still_warp_preserves_stationary_pixels_and_silhouette(self):
+        still = Image.new("RGBA", (64, 64), (0, 230, 30, 0))
+        still.paste((240, 27, 120, 150), (16, 16, 43, 45))
+        vertices = np.zeros(4, dtype=[("order", "u1")])
+        points = np.array([(12, 12), (48, 12), (12, 48), (48, 48)], dtype=np.float32)
+        faces = np.array([(0, 1, 2), (1, 3, 2)])
+        grid = build_still_mesh(still, vertices, faces, points)
+        source = np.asarray(still, dtype=np.float32)
+        source[..., :3] *= source[..., 3:4]
+        self.assertTrue(visible_equal(warp_still(source, grid, np.zeros_like(points)), still))
+        translated = warp_still(source, grid, np.tile((3, -2), (len(points), 1)).astype(np.float32))
+        self.assertEqual(translated.getchannel("A").getbbox(), (19, 14, 46, 43))
+        self.assertEqual(translated.getpixel((20, 20)), (240, 27, 120, 150))
 
 
 class CliTest(unittest.TestCase):
