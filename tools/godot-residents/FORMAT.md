@@ -22,3 +22,5 @@
 桌面测试可以放在工程外，用 `FileAccess.get_file_as_bytes()` 读本地 WebP。Web 可把目录作为同源静态文件托管，使用 `HTTPRequest` 读所需动作与朝向的 JSON 和 WebP。对页字节调用 `Image.load_webp_from_buffer()`，再用 `ImageTexture.create_from_image()`。运行时按需加载页，并按场景内角色的朝向变化管理缓存。整套资源装进同一个 Web PCK 会在启动时一起传输。使用项目 PCK 时，若预设的 `include_filter` 目前只有 `*.bin`，需要点名加入居民目录内的 `index.json`、`clip.json` 和需要原字节直读的页。Godot 会把项目内的 `.webp` 自动导入为纹理，PCK 内需要 `FileAccess` 直读时，保留页字节并使用非导入扩展名（例如 `.bin`，同步改 `atlases[].file`），或者由项目预设提供等价的原文件打包方式。同源静态目录可直接使用本导出的 `.json` 和 `.webp`。
 
 `distribution` 给出交付范围。`local-only` 的像素、来源和绝对路径只留在本地。手工核对可读同目录的 `provenance.json` 与 `verification.json`，播放器接入只需要 `index.json` 和它引用的片段及 WebP。
+
+单个 `characters[id]` 可含 `ambient_actions`，列出制作者选定、适合站定后播放一次的动作名。仅在 `clips[action]` 明确提供的朝向播放；每个被选片段的 `loop` 为 `false`。开始和结束的姿势应与同朝向待机衔接。省略此字段的包沿用原待机。运行时可依据游戏节奏选择何时播放。

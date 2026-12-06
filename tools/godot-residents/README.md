@@ -51,3 +51,11 @@ godot --headless --path tools/godot-residents/godot-probe -- <resident-runtime�
 ```powershell
 python tools/godot-residents/verify_action.py <三个原始ZIP的目录> --output <核验记录.json>
 ```
+
+## 合并独立交付包
+
+`assemble_residents.py` 将基础包和独立审片通过的补包组装到新目录。可重复给出 `--base-action` 选择基础包内的动作，其后各补包按自己的索引收录。输出沿用 v1 图集，逐页检查字节数与 SHA-256，并在 `assembly.json` 记录各输入索引的哈希。完整来源保存在各自的制作包。`--demo-roster` 为私下多人演示生成按角色 ID 分配外观的绑定文件。
+
+```powershell
+python tools/godot-residents/assemble_residents.py base-runtime reviewed-runtime --base-action idle --base-action walk --base-action run --ambient doubao foot-tap --demo-roster --output resident-runtime
+```

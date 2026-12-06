@@ -9,6 +9,7 @@ import unittest
 import numpy as np
 from PIL import Image
 
+from assemble_residents import assemble
 from export_residents import main
 from atlas import GUTTER, decode, padded_tile, registered_tile, visible_equal, write_pages
 from gestures import pose_timing
@@ -141,6 +142,28 @@ class CliTest(unittest.TestCase):
             self.assertEqual([first["duration_ms"], second["duration_ms"]], [40.125, 59.875])
             self.assertEqual(first["rect"], second["rect"])
             self.assertEqual(second["offset"][0] - first["offset"][0], 1)
+
+    def test_assemble_selects_registered_clips_and_checks_page_integrity(self):
+        with TemporaryDirectory() as folder:
+            root = Path(folder)
+            source, base = root / "delivery", root / "base"
+            self.make_delivery(source)
+            main(["--delivery", str(source), "--output", str(base), "--workers", "2"])
+            pack = root / "selected"
+            summary = assemble([base], pack, base_actions=["idle"], demo_roster=True)
+            self.assertEqual(summary["clips"], 8)
+            self.assertEqual(list(json.loads((pack / "index.json").read_bytes())["characters"]["sample"]["clips"]), ["idle"])
+            self.assertTrue(json.loads((pack / "bindings.json").read_bytes())["useLocalCast"])
+            with self.assertRaisesRegex(ValueError, "same identity"):
+                assemble([pack, base], root / "conflict")
+            self.assertFalse((root / "conflict").exists())
+            with self.assertRaisesRegex(ValueError, "one-shot"):
+                assemble([pack], root / "loop", ambient={("sample", "idle")})
+            self.assertFalse((root / "loop").exists())
+            next(pack.rglob("*.webp")).write_bytes(b"damaged")
+            with self.assertRaisesRegex(ValueError, "Invalid atlas"):
+                assemble([pack], root / "broken")
+            self.assertFalse((root / "broken").exists())
 
     def test_failure_keeps_output_unpublished(self):
         with TemporaryDirectory() as folder:
