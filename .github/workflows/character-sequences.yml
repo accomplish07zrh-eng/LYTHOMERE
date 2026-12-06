@@ -30,7 +30,9 @@ jobs:
       - run: python -m pip install -r tools/character-motion/requirements.txt
       - name: Bake and validate all eight directions
         run: python collection/characters/whale-maid/source/export-sequences.py .work/whale-sequences --action ${{ matrix.action }}
+      # Public runs validate every frame. External distribution of new sprite packs is pending.
       - uses: actions/upload-artifact@v4
+        if: ${{ github.event.repository.private }}
         with:
           name: whale-maid-${{ matrix.action }}-8-directions
           path: .work/whale-sequences

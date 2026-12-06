@@ -1,0 +1,40 @@
+{
+  "characters": {
+    "whale-maid": {
+      "pixelsPerMetre": 255,
+      "projectionDegrees": 33.18,
+      "clips": {
+        "idle": {
+          "front": "idle/front/clip.json",
+          "front-right": "idle/front-right/clip.json",
+          "right": "idle/right/clip.json",
+          "back-right": "idle/back-right/clip.json",
+          "back": "idle/back/clip.json",
+          "back-left": "idle/back-left/clip.json",
+          "left": "idle/left/clip.json",
+          "front-left": "idle/front-left/clip.json"
+        },
+        "walk": {
+          "front": "walk/front/clip.json",
+          "front-right": "walk/front-right/clip.json",
+          "right": "walk/right/clip.json",
+          "back-right": "walk/back-right/clip.json",
+          "back": "walk/back/clip.json",
+          "back-left": "walk/back-left/clip.json",
+          "left": "walk/left/clip.json",
+          "front-left": "walk/front-left/clip.json"
+        },
+        "run": {
+          "front": "run/front/clip.json",
+          "front-right": "run/front-right/clip.json",
+          "right": "run/right/clip.json",
+          "back-right": "run/back-right/clip.json",
+          "back": "run/back/clip.json",
+          "back-left": "run/back-left/clip.json",
+          "left": "run/left/clip.json",
+          "front-left": "run/front-left/clip.json"
+        }
+      }
+    }
+  }
+}

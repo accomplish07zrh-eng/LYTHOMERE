@@ -4,7 +4,18 @@ import argparse, json, subprocess
 import cv2, numpy as np
 from PIL import Image,ImageDraw
 root=Path(__file__).resolve().parents[1]; runtime=root/'runtime'
-rig=json.loads((runtime/'rig.json').read_text()); atlas=np.asarray(Image.open(runtime/rig['texture']).convert('RGBA'))
+rig=json.loads((runtime/'rig.json').read_text())
+
+
+def __getattr__(name):
+    # Team stills can supply every pixel. Open the catalogue paint only when
+    # the default sampler or an audit explicitly asks for it.
+    if name != 'atlas':
+        raise AttributeError(name)
+    with Image.open(runtime / rig['texture']) as image:
+        result = np.asarray(image.convert('RGBA'))
+    globals()['atlas'] = result
+    return result
 raw=(runtime/rig['mesh']).read_bytes(); dtype=np.dtype([('xy','<i2',(2,)),('uv','<u2',(2,)),('j','u1',(4,)),('w','u1',(4,)),('order','u1'),('face','u1')]); cache={}
 def load(view):
     if view in cache:return cache[view]
@@ -14,42 +25,94 @@ def load(view):
 def motion(view,action,number,fps):
     p=subprocess.run(['node',str(root/'source/sample-motion.mjs'),view,action,str(number),str(fps)],capture_output=True,text=True,check=True);return json.loads(p.stdout)
 
-def paint(view,pose=None,scale=.66,wire=False):
-    v,ver,tri,p,uv,rest=load(view); p=p.copy(); layers=ver['order'][tri[:,0]]
-    size=np.ceil(np.array([706,814])*scale).astype(int); frame=np.zeros((size[1],size[0],4),np.uint8); anchors=rest
+# Source coordinates are shared by the proof, the sheet and the contact audit.
+CANVAS = (706, 814)
+ORIGIN = np.array([40, -60], np.float32)
+
+
+def deform_vertices(vertices, points, rest, pose):
+    """Apply the same four bone weights as the catalogue's projected renderer."""
+    anchors = np.column_stack([pose['x'], pose['y']])
+    rot = np.array(pose['r'])
+    c, s = np.cos(rot), np.sin(rot)
+    joints, weights = vertices['j'], vertices['w'].astype(np.float32) / 255
+    transformed = np.zeros_like(points)
+    for i in range(4):
+        bone = joints[:, i]
+        dx, dy = (points - rest[bone]).T
+        rotated = np.column_stack([c[bone]*dx - s[bone]*dy, s[bone]*dx + c[bone]*dy])
+        transformed += weights[:, i, None] * (anchors[bone] + rotated)
+    return anchors, transformed
+
+
+def paint(view, pose=None, scale=.66, wire=False, *, crop=None, on_layer=None):
+    v, ver, tri, points, uv, rest = load(view)
+    layers = ver['order'][tri[:, 0]]
+    paint_source = globals().get('atlas')
+    if paint_source is None:
+        paint_source = __getattr__('atlas')
+    size = np.ceil(np.array(CANVAS) * scale).astype(int)
+    left, top, right, bottom = (0, 0, *size) if crop is None else crop
+    low, high = np.array([left, top]), np.array([right, bottom])
+    frame = np.zeros((bottom - top, right - left, 4), np.uint8)
+    anchors = rest
     if pose:
-        anchors=np.column_stack([pose['x'],pose['y']]); rot=np.array(pose['r']); c,s=np.cos(rot),np.sin(rot);j=ver['j'];w=ver['w'].astype(np.float32)/255
-        out=np.zeros_like(p)
-        for i in range(4):
-            b=j[:,i]; dxy=p-rest[b];out+=w[:,i,None]*(anchors[b]+np.column_stack([c[b]*dxy[:,0]-s[b]*dxy[:,1],s[b]*dxy[:,0]+c[b]*dxy[:,1]]))
-        p=out
-    p=(p+np.array([40,-60],np.float32))*scale
+        anchors, points = deform_vertices(ver, points, rest, pose)
+    points = (points + ORIGIN) * scale
+
     for order in np.unique(layers):
-        faces=tri[layers==order]; verts=np.unique(faces); area=p[verts]; l,t=np.floor(area.min(0)-1).astype(int).clip(0,size);r,b=np.ceil(area.max(0)+1).astype(int).clip(0,size)
-        if r<=l or b<=t:continue
-        maps=np.full((b-t,r-l,2),-10,np.float32)
+        faces = tri[layers == order]
+        verts = np.unique(faces)
+        area = points[verts]
+        l, t = np.floor(area.min(0) - 1).astype(int).clip(low, high)
+        r, b = np.ceil(area.max(0) + 1).astype(int).clip(low, high)
+        if r <= l or b <= t:
+            continue
+        maps = np.full((b-t, r-l, 2), -10, np.float32)
         for ids in faces:
-            q=p[ids]; m=cv2.getAffineTransform(q.astype(np.float32),uv[ids].astype(np.float32)); a0,a1=np.floor(q.min(0)-.2).astype(int).clip([l,t],[r,b]); b0,b1=np.ceil(q.max(0)+.2).astype(int).clip([l,t],[r,b]);
-            if a0>=b0 or a1>=b1:continue
-            yy,xx=np.mgrid[a1:b1,a0:b0].astype(np.float32);xx+=.5;yy+=.5; e=np.roll(q,-1,axis=0)-q
-            vv=(xx[:,:,None]-q[:,0])*e[:,1]-(yy[:,:,None]-q[:,1])*e[:,0];inside=(vv.min(2)>=-.12)|(vv.max(2)<=.12)
-            dest=maps[a1-t:b1-t,a0-l:b0-l];dest[:,:,0][inside]=(xx*m[0,0]+yy*m[0,1]+m[0,2]-.5)[inside];dest[:,:,1][inside]=(xx*m[1,0]+yy*m[1,1]+m[1,2]-.5)[inside]
-        patch=cv2.remap(atlas,maps,None,cv2.INTER_LINEAR); ofs=v['expressionOffsets'].get(pose['expression']) if pose and ver['face'][verts[0]] else None
+            q = points[ids]
+            a0, a1 = np.floor(q.min(0) - .2).astype(int).clip([l, t], [r, b])
+            b0, b1 = np.ceil(q.max(0) + .2).astype(int).clip([l, t], [r, b])
+            if a0 >= b0 or a1 >= b1:
+                continue
+            m = cv2.getAffineTransform(q, uv[ids])
+            yy, xx = np.mgrid[a1:b1, a0:b0].astype(np.float32)
+            xx += .5
+            yy += .5
+            edge = np.roll(q, -1, axis=0) - q
+            cross = (xx[:, :, None] - q[:, 0]) * edge[:, 1] - (yy[:, :, None] - q[:, 1]) * edge[:, 0]
+            inside = (cross.min(2) >= -.12) | (cross.max(2) <= .12)
+            dest = maps[a1-t:b1-t, a0-l:b0-l]
+            for channel in range(2):
+                dest[:, :, channel][inside] = (xx*m[channel, 0] + yy*m[channel, 1] + m[channel, 2] - .5)[inside]
+        patch = cv2.remap(paint_source, maps, None, cv2.INTER_LINEAR)
         if pose and ver['face'][verts[0]]:
-            base=patch.astype(np.float32);ink=base.copy()
-            for name,mix in [(pose['expression'],pose['mix']),(pose.get('expression2'),pose.get('mix2',0))]:
-                ofs=v['expressionOffsets'].get(name)
-                if ofs and mix>0:ink+=(cv2.remap(atlas,maps+np.array(ofs,np.float32),None,cv2.INTER_LINEAR)-base)*mix
-            patch=ink.clip(0,255).astype(np.uint8)
-        patch[maps[:,:,0]<0]=0  # An expression offset must never turn an uncovered pixel into an atlas lookup.
-        under=Image.fromarray(frame[t:b,l:r]);frame[t:b,l:r]=np.array(Image.alpha_composite(under,Image.fromarray(patch)))
+            base = patch.astype(np.float32)
+            ink = base.copy()
+            for expression, mix in [(pose['expression'], pose['mix']), (pose.get('expression2'), pose.get('mix2', 0))]:
+                offset = v['expressionOffsets'].get(expression)
+                if offset and mix > 0:
+                    lookup = maps + np.array(offset, np.float32)
+                    ink += (cv2.remap(paint_source, lookup, None, cv2.INTER_LINEAR) - base) * mix
+            patch = ink.clip(0, 255).astype(np.uint8)
+        patch[maps[:, :, 0] < 0] = 0  # Uncovered pixels never sample expression tiles.
+        if on_layer:
+            on_layer(v['slots'][order]['slot'], l, t, patch, maps)
+        dest = frame[t-top:b-top, l-left:r-left]
+        dest[:] = np.asarray(Image.alpha_composite(Image.fromarray(dest), Image.fromarray(patch)))
+    im = Image.fromarray(frame)
     if wire:
-        im=Image.fromarray(frame); overlay=Image.new('RGBA',im.size);draw=ImageDraw.Draw(overlay);points=[tuple((a+[40,-60])*scale) for a in anchors]
-        for i,parent in enumerate(rig['parents']):
-            if parent>=0:draw.line([points[parent],points[i]],fill=(248,190,74,220),width=2)
-        for x,y in points:draw.ellipse((x-2,y-2,x+2,y+2),fill=(71,233,210,255))
-        return Image.alpha_composite(im,overlay)
-    return Image.fromarray(frame)
+        overlay = Image.new('RGBA', im.size)
+        draw = ImageDraw.Draw(overlay)
+        joints = [tuple(p) for p in ((anchors + ORIGIN) * scale - low)]
+        for i, parent in enumerate(rig['parents']):
+            if parent >= 0:
+                draw.line([joints[parent], joints[i]], fill=(248, 190, 74, 220), width=2)
+        for x, y in joints:
+            draw.ellipse((x-2, y-2, x+2, y+2), fill=(71, 233, 210, 255))
+        return Image.alpha_composite(im, overlay)
+    return im
+
 
 def mounted(im):
     bg=Image.new('RGBA',im.size,'#d9e2e4'); bg.alpha_composite(im);return bg.convert('RGB')

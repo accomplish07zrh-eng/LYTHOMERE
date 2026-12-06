@@ -1,7 +1,7 @@
 """Bake the painter's plates, rest meshes and shared texture. All coordinates in the export are y-down."""
-import argparse, io, json, shutil, struct, zipfile, xml.etree.ElementTree as ET
+import argparse, io, json, math, shutil, struct, zipfile, xml.etree.ElementTree as ET
 from plates import *
-from bind import anchors, project, group_for, influences, PARENTS
+from bind import anchors, project, group_for, influences, PARENTS, SHOE_TOP
 from turns import turn_layers, turn_anchors
 
 VIEWS=[('front',0),('fr',45),('pr',90),('br',135),('back',180),('bl',-135),('side',-90),('fl',-45)]
@@ -79,6 +79,16 @@ def read_painting(path):
                 order.append(name)
         return layers, order
 
+def clean_lower_hair(layer):
+    # The still portraits hide scraps of the original sock and skirt outline
+    # behind the legs. Those detached pixels become visible when a shoe swings.
+    _, labels, stats, _ = cv2.connectedComponentsWithStats(np.uint8(layer[:, :, 3] > 0))
+    scraps = (stats[:, cv2.CC_STAT_TOP] >= 670) & (stats[:, cv2.CC_STAT_AREA] < 140)
+    cleaned = layer.copy()
+    cleaned[scraps[labels]] = 0
+    return cleaned
+
+
 def build(dest, ora_dir=None, painted=None):
     dest.mkdir(exist_ok=True, parents=True)
     if painted:
@@ -116,16 +126,29 @@ def build(dest, ora_dir=None, painted=None):
                     xo,yo=at[tag,'face.'+state];face_offsets[state]=[xo-u0,yo-v0]
             # Extra vertices along the hair and sleeve chains let neighbouring bones share a bend.
             spacing=26 if k in ['hair','tail','body','apron'] or k.startswith(('leg.','arm.')) else 45
-            cols=int(np.ceil((x1-x0)/spacing));rows=int(np.ceil((y1-y0)/spacing));start=len(vtx);mask=layers[k][:,:,3]
-            for y in np.linspace(y0,y1,rows+1):
-                for x in np.linspace(x0,x1,cols+1):
+            xs = np.linspace(x0, x1, math.ceil((x1-x0)/spacing) + 1)
+            ys = np.linspace(y0, y1, math.ceil((y1-y0)/spacing) + 1)
+            if k in ('leg.L', 'leg.R'):
+                shoe_top = SHOE_TOP[tag][0 if k == 'leg.L' else 1]
+                # Put mesh edges on the sock / leather transition so coarse
+                # triangles cannot interpolate shin weights across the shoe.
+                seams = [y for y in (shoe_top-30, shoe_top-18, shoe_top-6) if y0+2 < y < y1-2]
+                ys = sorted([y for y in ys if all(abs(y-s) >= 2 for s in seams)] + seams)
+            cols, rows, start = len(xs)-1, len(ys)-1, len(vtx)
+            # Preserve the registered atlas layout. Ignore isolated sock flecks when
+            # deciding which hair mesh triangles will actually be drawn.
+            paint = clean_lower_hair(layers[k]) if k == 'hair' else layers[k]
+            mask = paint[:, :, 3]
+            for y in ys:
+                for x in xs:
                     xpos,ypos=xy(x,y,tag,angle,k,rest);u=u0+PAD+(x-x0)/(x1-x0)*w;v=v0+PAD+(y-y0)/(y1-y0)*h
                     weights=influences(k,x,y,tag,rest);ids=[names.index(n) for n,_ in weights];wt=[round(q*255) for _,q in weights];wt[0]+=255-sum(wt)
                     vtx.append(struct.pack('<hhHH4B4BBB',round(xpos*4),round(ypos*4),round(u*8),round(v*8),*(ids+[0]*(4-len(ids))),*(wt+[0]*(4-len(wt))),z,int(k=='face')))
             for row in range(rows):
                 for col in range(cols):
                     a=start+row*(cols+1)+col;b=a+cols+1
-                    l=max(0,int(x0+col*(x1-x0)/cols)-2);r=min(W,int(x0+(col+1)*(x1-x0)/cols)+3);t=max(0,int(y0+row*(y1-y0)/rows)-2);d=min(H,int(y0+(row+1)*(y1-y0)/rows)+3)
+                    l=max(0,int(xs[col])-2);r=min(W,int(xs[col+1])+3)
+                    t=max(0,int(ys[row])-2);d=min(H,int(ys[row+1])+3)
                     if mask[t:d,l:r].any():idx.extend((a,b,a+1,a+1,b,b+1))
             parts.append({'slot':k,'order':z,'start':start,'count':len(vtx)-start})
         align();vo=len(data);data.extend(b''.join(vtx));align();ioffset=len(data);data.extend(np.asarray(idx,dtype='<u2').tobytes())

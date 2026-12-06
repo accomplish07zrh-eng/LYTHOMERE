@@ -168,7 +168,21 @@
           "three": "0.180.0"
         },
         "files": {
+          "optical-survey-exporter": "surveys/export_surveys.py",
+          "optical-survey-fixture": "surveys/fixture/site.html",
+          "optical-survey-fixture-metadata": "surveys/fixture/survey.json",
+          "optical-survey-guide": "surveys/README.md",
+          "optical-survey-metadata": "surveys/survey.json",
+          "room-light-exporter": "surveys/rooms/export_rooms.py",
+          "room-light-grid": "surveys/rooms/room-grid.png",
+          "room-light-table": "surveys/rooms/room-values.bin",
+          "room-lights-data": "surveys/rooms/rooms.json",
+          "shelter-survey": "surveys/shelter.png",
+          "sky-survey": "surveys/sky.png",
           "source": "surfaces.js",
+          "street-light-survey": "surveys/streets.png",
+          "street-shift-survey": "surveys/shifts.png",
+          "street-shift-survey-metadata": "surveys/shifts.json",
           "surface-optics": "surface-optics.js",
           "surface-textures": "surface-textures.js"
         },
@@ -180,13 +194,18 @@
           "source": "Brumère · 雾汀镇"
         },
         "rights": {
+          "opticalSurveys": {
+            "scope": "项目自有场景的测绘网格及房间灯表。馆藏发布按项目方指示，通用再分发许可未列出。",
+            "status": "project-publication-only"
+          },
           "status": "unspecified"
         },
-        "summary": "木纹、砖缝、屋瓦、玻璃与金属表面，以及它们对湿润、积雪和灯光的响应。",
+        "summary": "木纹、砖缝、屋瓦、玻璃与金属表面，以及原版天光、遮蔽和街灯测绘对材质的响应。",
         "tags": [
           "materials",
           "procedural-textures",
-          "threejs"
+          "threejs",
+          "world-surveys"
         ],
         "title": "雾汀镇的表面材质",
         "units": "metres",
@@ -219,6 +238,8 @@
           "pose": "pose.js",
           "qualityCheck": "source/check.py",
           "rig": "runtime/rig.json",
+          "sequenceExporter": "source/export-sequences.py",
+          "sequenceNotes": "sequences/README.md",
           "source": "source/build.py",
           "texture": "runtime/paint.webp"
         },
@@ -231,6 +252,7 @@
         },
         "rigFormat": "lythomere.painted-rig/1",
         "rights": {
+          "motionDelivery": "原馆藏的项目发布范围沿用既有记录。新烘焙帧包涉及上游非商业二创及未完整核明的底稿来源，独立公开分发权待核实。",
           "note": "项目方提供原图并指定将核验通过的角色作品公开归档到 LYTHOMERE。未提供原画作者署名或对公众的再授权条款。未经权利人授权，不授予独立转载、商业使用或再许可权。",
           "status": "project-publication-only"
         },

@@ -2,16 +2,22 @@
   "format": "lythomere.motion-curves/1",
   "locomotion": {
     "walk": {
-      "stride": 0.96,
-      "bob": 3.5,
-      "lift": 20,
-      "arm": 11
+      "stride": 0.48,
+      "speed": 0.86,
+      "stance": 0.55,
+      "bob": 4,
+      "lift": 23,
+      "arm": 11,
+      "roll": 9
     },
     "run": {
-      "stride": 1.4,
-      "bob": 8,
-      "lift": 39,
-      "arm": 22
+      "stride": 0.78,
+      "speed": 1.8,
+      "stance": 0.42,
+      "bob": 7,
+      "lift": 38,
+      "arm": 22,
+      "roll": 15
     }
   },
   "legs": [
