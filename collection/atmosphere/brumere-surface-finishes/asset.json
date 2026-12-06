@@ -19,14 +19,18 @@
     "optical-survey-fixture-metadata": "surveys/fixture/survey.json",
     "sky-survey": "surveys/sky.png",
     "shelter-survey": "surveys/shelter.png",
-    "street-light-survey": "surveys/streets.png"
+    "street-light-survey": "surveys/streets.png",
+    "room-lights-data": "surveys/rooms/rooms.json",
+    "room-light-grid": "surveys/rooms/room-grid.png",
+    "room-light-table": "surveys/rooms/room-values.bin",
+    "room-light-exporter": "surveys/rooms/export_rooms.py"
   },
   "preview": "preview.jpg",
   "rights": {
     "status": "unspecified",
     "opticalSurveys": {
       "status": "project-publication-only",
-      "scope": "项目自有场景的三张测绘网格。馆藏发布按项目方指示，通用再分发许可未列出。"
+      "scope": "项目自有场景的测绘网格及房间灯表。馆藏发布按项目方指示，通用再分发许可未列出。"
     }
   },
   "provenance": {

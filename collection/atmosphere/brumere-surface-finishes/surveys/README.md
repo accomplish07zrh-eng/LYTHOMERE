@@ -32,3 +32,20 @@ python "$surveys/export_surveys.py" <Brumere.html> "$surveys/survey.json" $surve
 ```
 
 提取器用描述文件选择 `Uint8Array` 数据项，检查数据边界、世界域、哈希和 PNG 解码结果。同一工具可通过自定义描述文件提取其他自有场景数据。`fixture/` 里是自编的 2 × 2 网格，第四通道为零的样点带非零 RGB，可验证其数值完整往返。PNG 容器的压缩字节可能随 Pillow 版本变化，发布记录保留本次容器哈希，通道一致性以原始 RGBA 为准。
+
+## 可选的房间灯光测绘
+
+[`rooms/rooms.json`](rooms/rooms.json) 登记 `lythomere.world-room-lights/1`，包含原版 40 盏灯和第 0 行空记录的完整数据，可独立于 `survey.json` 的三张图使用。离线 HTML 的 `brumere-site` 包并未收录此表，原版在运行时以锁定的 `src/room-lighting.js` 调用 `surveyRoomLights(layout())`。本目录导出器执行这条路径并读取两个纹理中的原始字节。
+
+- [`room-grid.png`](rooms/room-grid.png) 是 178 × 150 RGBA8，每个通道都是独立的灯 ID，0 表示空。单元格为一米，从左到右是 `+X`，从首行到末行是 `+Z`，世界域与原测绘相同。使用最近邻和边缘夹取。Godot 读取原始 PNG 或用 Lossless 导入，关闭 Fix Alpha Border、Premult Alpha 和 mipmaps，采样器省略 `source_color`。第四通道可为 0，同时前三个通道照常保留灯 ID。
+- [`room-values.bin`](rooms/room-values.bin) 是 1,968 字节的小端 Float32，3 × 41 RGBA texels，每行 48 字节。灯 ID `i` 对应偏移 `i * 48`。每行依序是 `p.xyz, range`、`axis.xyz, power`、`shift, amber, floor, reserved`。位置、距离和楼板高度用米，`axis` 从灯朝目标，`shift` 的 0–3 是 public、evening、morning、duty。`floor = -1000` 表示不裁地板。第 0 行与保留通道保留原值零。
+- JSON 的 `rows` 保留原顺序和 Float32 数值，按每行 `<12f` 回写可得到相同的 `.bin`。精确同步用 PNG 解码后的 RGBA 哈希和 `.bin` 哈希，JSON 同时登记发布 PNG 的容器哈希。
+
+以原版提交 `b85c386e6f5f8c4cdf1d29da3897d4fc494581da` 和其已初始化的馆藏子模块为输入。先在原版 checkout 运行 `npm ci`，再在本馆藏根目录以 Python 3.11+ 和 Node.js 22+ 运行。
+
+```powershell
+$rooms = 'collection/atmosphere/brumere-surface-finishes/surveys/rooms'
+$original = 'D:/dev/aureth-art-evidence-20261206/original/baseline'
+python "$rooms/export_rooms.py" $original .cache/brumere-rooms
+python "$rooms/export_rooms.py" $original $rooms --verify
+```

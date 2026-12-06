@@ -1,2 +1,4 @@
 fixture/site.html text eol=lf
 *.png binary
+survey.json text eol=lf
+rooms/rooms.json text eol=lf
