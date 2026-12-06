@@ -7,6 +7,7 @@ from pathlib import Path
 import shutil
 import sys
 from tempfile import TemporaryDirectory
+from time import sleep
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "character-motion"))
 from motion_io import local_file, read_json, require, write_json
@@ -83,7 +84,15 @@ def assemble(roots, output, base_actions=(), ambient=(), demo_roster=False):
         summary = {"source_index_sha256": sources, "clips": len(clips), "atlas_pages": pages, "frames": frames}
         write_json(stage / "assembly.json", summary)
         write_json(stage / "index.json", index)
-        stage.rename(output)
+        # Windows thumbnail and antivirus readers can briefly share a page without delete access.
+        for attempt in range(8):
+            try:
+                stage.rename(output)
+                break
+            except PermissionError:
+                if output.exists() or attempt == 7:
+                    raise
+                sleep(min(0.25 * 2**attempt, 2.0))
     return summary
 
 
