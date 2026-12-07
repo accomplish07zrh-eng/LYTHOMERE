@@ -26,6 +26,14 @@ Built spaces and their structural details.
 
 Light, weather, sky, particles and environmental motion.
 
+### [雾汀镇 Godot 4 光学着色器与超块材质套件](collection/atmosphere/brumere-godot-optics)
+
+面向 Godot 4 Compatibility（OpenGL 3.3 / WebGL 2）的零 CUSTOM 顶点属性 Texture2DArray 批处理着色器套件、昼夜水面岸灯倒影与雨天湿路面屏空间反射、有机冬季积雪与居民牌匾光影融合着色器。
+
+*godot4 · shaders · webgl2 · optics · super-tiles · atmosphere · water · weather*
+
+[Preview](collection/atmosphere/brumere-godot-optics/preview.jpg) · [Manifest](collection/atmosphere/brumere-godot-optics/asset.json)
+
 ### [雾汀镇的表面材质](collection/atmosphere/brumere-surface-finishes)
 
 木纹、砖缝、屋瓦、玻璃与金属表面，以及原版天光、遮蔽和街灯测绘对材质的响应。
