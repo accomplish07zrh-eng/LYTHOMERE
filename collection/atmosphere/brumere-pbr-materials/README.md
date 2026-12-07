@@ -1,21 +1,18 @@
-# Brumère 42-Layer Open Multi-Scale Physical PBR Material Ecosystem
+# 雾汀镇 128 层多尺度物理 PBR 材质库与超清归档母版（Rev-3）
 
-Open, data-driven 42-layer physical PBR material atlas (`512×512` per layer, `6×7` grid) and 4-layer close-up dual-frequency micro-detail normal/height atlas (`512×512` per layer, `2×2` grid) authored with [`tools/material-forge/material_forge.py`](../../../tools/material-forge/material_forge.py).
+本馆藏升级自第二轮 42 层 PBR 库，现包含 **128 种严格区分物理微观结构与光学特性的无缝 PBR 材质**（`16×8` 阵列，`512×512` 运行时 VRAM 压缩数组）与 **8 层独立近景微细节法线/高度图**（`4×2` 阵列），并在 `masters/` 目录归档了 6 组代表性 **1024×1024 / 2048×2048 无损超清母版**。
 
-## Channel Layout
+## 材质家族覆盖（128 层）
+1. 砖砌与烟囱（15 层）
+2. 石灰灰泥与壁画抹灰（14 层）
+3. 灰岩、驳岸、弹石与石阶（18 层）
+4. 铺装广场与车道（8 层）
+5. 屋面石板、筒瓦与立边金属（14 层）
+6. 木作、船壳、车厢与装帧架（20 层）
+7. 锻铁、铆接钢梁与铜绿青铜（14 层）
+8. 地面、砾石与树皮植被（11 层）
+9. 织物篷布、陶瓷、皮革与纸张（11 层）
+10. 玻璃、泉水与中性基底（3 层）
 
-- `pbr_base_array.png` (`RGB`, sRGB): Photometrically balanced architectural & natural albedos designed to multiply cleanly with authored vertex pigments.
-- `pbr_ormh_array.png` (`RGBA`, linear):
-  - `R` = Multi-scale Cavity Ambient Occlusion
-  - `G` = Micro-surface Roughness
-  - `B` = Metallic mask (brass, bronze verdigris, wrought iron, standing-seam zinc, steel rail)
-  - `A` = Physical Height (drives crevice-first rainwater pooling, pocket-first snow accumulation, and waterline moss)
-- `pbr_normal_array.png` (`RGB`, tangent-space normal)
-- `pbr_detail_array.png` (`RGBA`, `2×2` seamless micro-detail layers: `mineral`, `wood`, `metal`, `organic` tiled 4× at close range and auto-faded by `fwidth(UV)`).
-- `registry.json`: Open schema indexing all 42 layers and material physics constants (`water_absorb`, `snow_retention`, `polish`, `normal_scale`, `detail_layer`).
-
-## Extending or Regenerating 1024px Archival Masters
-
-```bash
-python tools/material-forge/material_forge.py --out-dir out_1024 --size 1024 --detail-size 512 --masters-dir masters_1024
-```
+## 确定性母版扩展
+使用 `tools/material-forge/material_forge_v3.py --masters-dir <out>` 可按需生成全部 128 层材质的 1024px / 2048px / 4096px 母版。

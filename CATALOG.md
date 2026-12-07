@@ -26,19 +26,19 @@ Built spaces and their structural details.
 
 Light, weather, sky, particles and environmental motion.
 
-### [雾汀镇 Godot 4 第二代超原作光学与千人合批着色器套件](collection/atmosphere/brumere-godot-optics)
+### [雾汀镇 Godot 4 第三代三阶同构光学、离线 64 射线 GI 与万人合批套件（Rev-3）](collection/atmosphere/brumere-godot-optics)
 
-面向 Godot 4.7.2 Compatibility（OpenGL 3.3 / WebGL 2.0）的开放式 2D RGBAF 材质 LUT + 42 层双频 PBR 着色器、3-tap IGN 接触 AO 与 3-step 线性河道体积雾、1024px 自适应脏驱动河面反射与焦散、岸线毛细湿暗/青苔、彩色间接 GI 反弹，以及零 UBO 溢出的千人级 MultiMesh + Lucas-Kanade 光流居民着色器。
+面向独显（RTX 5070 4K）、核显（AMD Radeon 610M 1080p 95–101 FPS）与 100% 纯 CPU 软光栅（D3D12 WARP / Mesa Lavapipe 零 GPU 满画质可玩）的统一艺术灵魂渲染套件：包含 128 层多尺度 PBR、离线 64 射线半球 AO + 双反弹彩色 GI、16-bit 建筑高度场 12 步实时软阴影、事件驱动 512×512 WorldLightCache、Early-Z 剖切分离、零拷贝晴日体积雾、遮挡感知双向光流人物与 2D 分块（STRIDE=1024）万人级 MultiMesh 人群渲染器。
 
-*godot4 · shaders · webgl2 · optics · super-tiles · pbr · multimesh · optical-flow · water · weather*
+*godot4 · shaders · webgl2 · pure-cpu · igpu · 4k · optics · gi-ao · world-light-cache · super-tiles · pbr · multimesh · optical-flow · 10k-crowd · water · weather*
 
 [Preview](collection/atmosphere/brumere-godot-optics/preview.jpg) · [Manifest](collection/atmosphere/brumere-godot-optics/asset.json)
 
-### [雾汀镇 42 层开放式多尺度物理 PBR 材质库](collection/atmosphere/brumere-pbr-materials)
+### [雾汀镇 128 层开放式多尺度物理 PBR 材质库与超清母版（Rev-3）](collection/atmosphere/brumere-pbr-materials)
 
-面向雾汀镇与璃境生态的 42 层 512×512 无缝物理 PBR 材质图集（Albedo、Normal、ORMH\[CavityAO/Roughness/Metallic/Height\]）及 4 层 512×512 近景双频微细节数组（矿物/木材/金属/有机），配开放式 registry.json 注册表，零硬编码材质上限，原生支持 Godot 4 CompressedTexture2DArray 与 WebGL 2.0。
+面向雾汀镇与璃境生态的 128 层 512×512 无缝物理 PBR 材质图集（Albedo、Normal、ORMH\[CavityAO/Roughness/Metallic/Height\]）、8 层独立近景双频微细节数组，以及 6 组 1024px/2048px 建筑/河岸/屋面/金属超清归档母版；配开放式 registry.json v3，零硬编码材质上限，原生支持 Godot 4 CompressedTexture2DArray、D3D12/Vulkan/OpenGL 3.3 与 WebGL 2.0。
 
-*pbr · materials · texture2darray · normal-map · ormh · micro-detail · godot4 · webgl2*
+*pbr · materials · 128-layers · texture2darray · normal-map · ormh · micro-detail · archival-masters · godot4 · webgl2*
 
 [Preview](collection/atmosphere/brumere-pbr-materials/preview.jpg) · [Manifest](collection/atmosphere/brumere-pbr-materials/asset.json)
 

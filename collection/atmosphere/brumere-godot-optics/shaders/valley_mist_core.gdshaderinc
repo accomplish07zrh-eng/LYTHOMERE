@@ -191,9 +191,11 @@ vec4 lowValleyAir(vec4 inputLight, vec3 world, vec3 ray, float rim, float jitter
 		inSunMid = 1.0 - 0.72 * roof.b * smoothstep(-0.65, 1.32, obstruction);
 	}
 
-	for (int j = 0; j < 3; j++) {
-		float k = float(2 - j) * 1.35 + (jitter - 0.5) * 0.85;
-		float width = 1.65 + 0.56 * max(0.0, k);
+	int n_steps = (amount < 0.36) ? 2 : 3;
+	float step_scale = (n_steps == 2) ? 1.50 : 1.0;
+	for (int j = 0; j < n_steps; j++) {
+		float k = float(n_steps - 1 - j) * 1.35 * step_scale + (jitter - 0.5) * 0.85 * step_scale;
+		float width = (1.65 + 0.56 * max(0.0, k)) * step_scale;
 		float travelled = max(0.18, k * 1.32 + 0.24 * k * max(0.0, k - 1.0) + 0.5 * width);
 		vec3 q = world + ray * travelled;
 		vec2 uv = (q.xz + vec2(84.0, 83.0)) / vec2(178.0, 150.0);

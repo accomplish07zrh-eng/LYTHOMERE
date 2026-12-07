@@ -1,12 +1,6 @@
-# Godot World Spatial Super-Tile Baker (v3) & Multi-Resolution Profiler Suite
+# Godot World Baker & 3-Tier Performance/Parity Bench Suite (Rev-3)
 
-Reusable offline spatial batching compiler and multi-resolution (`720p / 1080p / 1440p / 4K`) GPU/CPU/Pass-Ablation/Crowd/Soak verification toolkit for Godot 4 `gl_compatibility` worlds (OpenGL 3.3 & WebGL 2.0).
-
-## Contents
-
-- `bake_world_batches.gd` (v3): Offline headless Godot `SceneTree` compiler that:
-  - Maps all 98+ scene material stems into an open 42+ layer physical PBR ecosystem (`registry.json`) backed by a 3-row 2D `RGBAF` Material LUT (zero `CUSTOM` vertex attributes, zero fixed array cap).
-  - Automatically computes world-space box-projected UVs + orthonormal tangents for untextured GLB surfaces and normalizes 90°-rotated masonry wall UVs.
-  - Decouples micro-detail geometry (`grass`, `petal`, `inner`, 348K+ tris) into `micro_*` tiles (`shadow=false`, `reflect=false`) with zero visible geometry loss.
-- `rev2_bench.gd`: Multi-resolution (`720p / 1080p / 1440p / 4K` via exact offscreen `SubViewport`), 4K pass-by-pass ablation, pan/zoom, `1 -> 1,000` live resident crowd scaling, 600-frame stability soak, and 46-view screenshot benchmark harness.
-- `profiler_bench.gd` & `compare_46_views.py`: Round-1 baseline profiler and deterministic 46-view SSIM/PSNR/MAE comparator.
+- `bake_world_batches.gd`: Super-Tile v4 compiler with C++ `meshoptimizer` (`ImporterMesh.generate_lods`), vertex-cache optimization, structural edge protection (`max_edge >= 0.62m`), area-compensating foliage thinning (`LOD0 -> LOD1 -> LOD2 -> LOD3`), rigid/cutaway dynamic compilation (`cpu_path` LODs), and GI triangle streaming (`BAKE_GI_BIN`).
+- `rev3_bench.gd`: Reproducible 3-tier hardware benchmark (`RTX 5070 / AMD Radeon 610M / Pure CPU WARP & Lavapipe`) across `720p / 1080p / 1440p / 4K` + full ablation pass isolation.
+- `rev3_crowd_10k_bench.gd`: 13-resident bidirectional optical-flow showcase + `1 -> 10,000` data-oriented crowd scalability benchmark.
+- `audit_tier_parity.py`: Quantitative SSIM / PSNR / MAE / Luma / Sharpness cross-tier and 46-view visual parity verifier.
