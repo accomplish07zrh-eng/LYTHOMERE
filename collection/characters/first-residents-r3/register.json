@@ -1,0 +1,237 @@
+{
+  "edition": "first-residents-r3",
+  "counts": {
+    "characters": 12,
+    "additionalVariants": 1,
+    "baseClips": 312,
+    "additionalClips": 15,
+    "clips": 327,
+    "frames": 7896,
+    "atlasPages": 414
+  },
+  "runtime": {
+    "format": "lythomere.godot-resident-runtime",
+    "version": 1,
+    "indexSha256": "98ab22b38a83775220d0626220d7a18278375cefc05a77557a88eaa3f7d9aec1",
+    "clipFormat": "lythomere.godot-resident-clip",
+    "clipVersion": 1,
+    "atlasFormat": "WebP",
+    "sequenceFormat": "PNG",
+    "directions": [
+      "front",
+      "front-right",
+      "right",
+      "back-right",
+      "back",
+      "back-left",
+      "left",
+      "front-left"
+    ],
+    "baseActions": [
+      "idle",
+      "walk",
+      "run"
+    ]
+  },
+  "provenance": {
+    "source": "项目方提供的十二份人物设定板。逐角色 sourceSheetSha256 对应原设定文件，masterRecordSha256 对应母版包内 manifests/<角色 ID>-master.json 的原始字节。",
+    "rightsScope": "rightsStatus 沿用角色交付档案。轮椅造型沿用文心的来源与授权范围。",
+    "rightsStatusNotes": {
+      "pending-originator-permission": "本次衍生动画仅本地交接。原设、模型衍生稿与最终 PNG 的对外发行范围须由权利方核明。",
+      "project-archive-only": "本次衍生动画仅本地交接。原设、模型衍生稿与最终 PNG 的对外发行范围须由权利方核明。"
+    }
+  },
+  "characters": [
+    {
+      "id": "claude",
+      "name": "Claude",
+      "sourceSheetSha256": "d08a3286b9ff69320d6e8ade2d18a7d89b9ab577f66e7756dc85d25b03b87183",
+      "masterRecordSha256": "87f9b81e09f190fc47453befbb61790d494d7c568fbd4688edcc6cfc703d3dc5",
+      "rightsStatus": "pending-originator-permission",
+      "clips": 24,
+      "frames": 512,
+      "atlasPages": 30
+    },
+    {
+      "id": "doubao",
+      "name": "豆包",
+      "sourceSheetSha256": "93ca83d0ea713cfaf10e95878d6e10a3b52d0cb0002aacdcf9d5cf6246b94c0e",
+      "masterRecordSha256": "a2765185280a5fffc0169c3a53a43e2ce52320e00405cf282a9ce4fd72e43a8e",
+      "rightsStatus": "pending-originator-permission",
+      "clips": 25,
+      "frames": 552,
+      "atlasPages": 25,
+      "additionalActions": {
+        "foot-tap": [
+          "front-left"
+        ]
+      }
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "sourceSheetSha256": "fbf8a780625da4ae5b0bfff9cddce41c46a600ce28a9aefac632b412b081a4c8",
+      "masterRecordSha256": "6850fc131f089fd47de8285efd4c287ad99a1ff797e014bb2332f99aa27ebd2c",
+      "rightsStatus": "pending-originator-permission",
+      "clips": 24,
+      "frames": 512,
+      "atlasPages": 32
+    },
+    {
+      "id": "glm",
+      "name": "智谱 GLM",
+      "sourceSheetSha256": "46686d330c633103cbf343d44d98d36787b463f0a9367aa94ed2e72dde908a85",
+      "masterRecordSha256": "adf4cbdf821cc51f1b97aee00affab0bd6cd87fb1dd0c79bd732e72583561fe6",
+      "rightsStatus": "pending-originator-permission",
+      "clips": 24,
+      "frames": 512,
+      "atlasPages": 32
+    },
+    {
+      "id": "gpt",
+      "name": "GPT · 白龙",
+      "sourceSheetSha256": "40c5e7ec7b9929a7c3695529309e7f957c244d7a2b38b59746ea08c97df51b22",
+      "masterRecordSha256": "84361476fa847c64b42791cc09386297577403f6d0f25f5260156ee3acfa6c42",
+      "rightsStatus": "pending-originator-permission",
+      "clips": 24,
+      "frames": 512,
+      "atlasPages": 32
+    },
+    {
+      "id": "grok",
+      "name": "Grok",
+      "sourceSheetSha256": "ed62d1fd6010f9c2686f56ca3b6a99828a62cbbb1fbc6c58f7dff8d2f2750883",
+      "masterRecordSha256": "7f1e7cb88cafaa4e49b6ec67ee4ea4cf74b8c7b0482d698c6ec128f706e98d53",
+      "rightsStatus": "pending-originator-permission",
+      "clips": 24,
+      "frames": 512,
+      "atlasPages": 30
+    },
+    {
+      "id": "kimi",
+      "name": "Kimi",
+      "sourceSheetSha256": "7c17da1ac6349a1ff3610b31976d58530aa18fe86e02e1f52a67169df6e16606",
+      "masterRecordSha256": "c6a570feddbe6a3d3dad4ce04af35b8850c869031d8b363951b7f76941dea9c3",
+      "rightsStatus": "pending-originator-permission",
+      "clips": 24,
+      "frames": 512,
+      "atlasPages": 32
+    },
+    {
+      "id": "minimax",
+      "name": "MiniMax",
+      "sourceSheetSha256": "a177f321a0eabef56fb5d41432cecd36be08f3261c31a15c802a8866bb33af00",
+      "masterRecordSha256": "c6215bbf53ec2889c645d98a02488bfe99dc8eb378f2209f1e1926c685cd0fbd",
+      "rightsStatus": "pending-originator-permission",
+      "clips": 24,
+      "frames": 512,
+      "atlasPages": 24
+    },
+    {
+      "id": "mistral",
+      "name": "Mistral",
+      "sourceSheetSha256": "c828e38e427adc3dc87035add23d7bdc22678296bcd36d647fd7630c1534084a",
+      "masterRecordSha256": "f6db14c77e0a261e5e85b28fc68bdfd47e3755459f21a527f3ebf72a214fe5d3",
+      "rightsStatus": "pending-originator-permission",
+      "clips": 24,
+      "frames": 512,
+      "atlasPages": 32
+    },
+    {
+      "id": "qwen",
+      "name": "Qwen",
+      "sourceSheetSha256": "b7cf4c403e95efd5d39475a7ba0050bf09b863343f0896cb08db9d1d94e82ab8",
+      "masterRecordSha256": "61e8cba46342e08b7958e1891b7882278e6945383f70cb65858ebfbf4e108eb2",
+      "rightsStatus": "pending-originator-permission",
+      "clips": 24,
+      "frames": 512,
+      "atlasPages": 32
+    },
+    {
+      "id": "wenxin",
+      "name": "文心一言",
+      "sourceSheetSha256": "d543ffcca54791e9f8f49b6db08941ad0dfc08f47f51fa0508535bbbe4963340",
+      "masterRecordSha256": "ba339edd01883dcc7acf9a5730fdb3dab45e86b3da50fc3c8b3a9213bf740bfd",
+      "rightsStatus": "pending-originator-permission",
+      "clips": 24,
+      "frames": 512,
+      "atlasPages": 31
+    },
+    {
+      "id": "wenxin-wheelchair",
+      "name": "文心一言 · 手动轮椅",
+      "variantOf": "wenxin",
+      "clips": 24,
+      "frames": 576,
+      "atlasPages": 24
+    },
+    {
+      "id": "whale-maid",
+      "name": "鲸鱼娘",
+      "sourceSheetSha256": "521b16f621321f6b7027cbc18aed8fef4245ca67b7cf6db56e6a5c7a352ac80f",
+      "masterRecordSha256": "2d86abb6ac37f9e09d217f366b372e2c6e1a67dcb33f8e9d9e6eda2caed4fb4f",
+      "rightsStatus": "project-archive-only",
+      "clips": 38,
+      "frames": 1648,
+      "atlasPages": 58,
+      "additionalActions": {
+        "wave": [
+          "front-left"
+        ],
+        "stretch": [
+          "front",
+          "front-right",
+          "right",
+          "left",
+          "front-left"
+        ],
+        "curtsey": [
+          "front",
+          "front-right",
+          "front-left"
+        ],
+        "drowse": [
+          "front",
+          "front-right",
+          "right",
+          "left",
+          "front-left"
+        ]
+      }
+    }
+  ],
+  "archive": {
+    "name": "Aureth-First-Residents-Complete-R3.zip",
+    "bytes": 3585395028,
+    "sha256": "5fdf7290edb66fad74b323fca98470dbde7c813f7d18137fe746e73c557ac696",
+    "partBytes": {
+      "Aureth-First-Residents-Complete-R3.zip.001": 1073741824,
+      "Aureth-First-Residents-Complete-R3.zip.002": 1073741824,
+      "Aureth-First-Residents-Complete-R3.zip.003": 1073741824,
+      "Aureth-First-Residents-Complete-R3.zip.004": 364169556
+    },
+    "checksumFile": "SHA256SUMS.txt"
+  },
+  "standaloneRuntimeArchive": {
+    "name": "First-Residents-Godot-Local.zip",
+    "bytes": 257946429,
+    "sha256": "9678e12533050bb26f34b2063a529a04667852405f3b8968c914ae75fb0223c2"
+  },
+  "release": {
+    "tag": "first-residents-r3",
+    "status": "draft",
+    "attachmentCount": 6,
+    "textAttachments": [
+      {
+        "name": "SHA256SUMS.txt",
+        "bytes": 546,
+        "sha256": "8d08cbaa242a0fcd57ac2599632c75d523053a8a450bbf6ba83eb7c89dfff15d"
+      },
+      {
+        "name": "README.md",
+        "bytes": 1271,
+        "sha256": "52f661c2996e6e3ea3ad42cc8905ff30f092ff153e302d357d74d3929b95c6cf"
+      }
+    ]
+  }
+}

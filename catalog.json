@@ -216,6 +216,35 @@
     {
       "collection": "characters",
       "manifest": {
+        "files": {
+          "checksums": "SHA256SUMS.txt",
+          "notes": "README.md",
+          "register": "register.json",
+          "restore": "restore.py"
+        },
+        "id": "first-residents-r3",
+        "provenance": {
+          "edition": "first-residents-r3",
+          "source": "项目方提供的十二份设定板、既有角色交付档案及 R3 制作母版。"
+        },
+        "rights": {
+          "note": "十一位角色的对外发行许可待核。鲸鱼娘已有作品的指定项目归档范围见原馆藏。R3 新烘焙动作的独立发行权仍待核实。",
+          "perCharacter": "register.json",
+          "scope": "公开交付登记。素材及新烘焙序列限项目内部交接与评审。"
+        },
+        "summary": "十二位居民及文心手动轮椅造型的 327 段动作。公开登记收录来源、授权范围、动作覆盖与校验值，完整源包已归档于维护者可领取的受限草稿。",
+        "tags": [
+          "character",
+          "animation",
+          "accession-record"
+        ],
+        "title": "初来者 R3 · 十二位居民动作登记"
+      },
+      "path": "collection/characters/first-residents-r3"
+    },
+    {
+      "collection": "characters",
+      "manifest": {
         "editablePaintings": {
           "back": "source/editable/back.ora",
           "bl": "source/editable/bl.ora",
