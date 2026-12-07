@@ -39,6 +39,8 @@ The [collection catalogue](CATALOG.md) grows from the works themselves. New shel
 
 [人物馆 · Characters](collection/characters/) brings together character design, painted turnarounds and motion works; its [studio guide](docs/CHARACTERS.md) and [accession template](templates/character/) support new residents without fixing their form or animation medium.
 
+[初来者 R3 · First Residents](collection/characters/first-residents-r3/) 登记十二位居民和文心轮椅造型的 327 段动作，附维护者领取与整包核验说明。
+
 Assets may contain editable sources, ready-to-use exports, material definitions, animation, previews or notes. Three.js is a welcome medium, not a boundary on what may be collected.
 
 ### Studio

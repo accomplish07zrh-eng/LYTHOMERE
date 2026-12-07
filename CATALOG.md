@@ -38,6 +38,14 @@ Light, weather, sky, particles and environmental motion.
 
 可独立演出、具有自身形体和动作语言的角色。
 
+### [初来者 R3 · 十二位居民动作登记](collection/characters/first-residents-r3)
+
+十二位居民及文心手动轮椅造型的 327 段动作。公开登记收录来源、授权范围、动作覆盖与校验值，完整源包已归档于维护者可领取的受限草稿。
+
+*character · animation · accession-record*
+
+[Manifest](collection/characters/first-residents-r3/asset.json)
+
 ### [初来者 · 鲸鱼娘](collection/characters/whale-maid)
 
 一位佩戴耳鳍蓝结、着鲸纹围裙的居民。八幅斜俯视转面、可编辑画层、加权网格和角色动作可独立使用。

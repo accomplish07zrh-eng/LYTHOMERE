@@ -1,0 +1,2 @@
+# Keep the checksum attachment byte-identical to the draft release.
+SHA256SUMS.txt -text whitespace=cr-at-eol
