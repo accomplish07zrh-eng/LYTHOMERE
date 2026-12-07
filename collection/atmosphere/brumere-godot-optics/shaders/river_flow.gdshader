@@ -237,6 +237,15 @@ void fragment() {
 	slope *= mix(0.48, 1.0, open_water) * (0.72 + 0.47 * length(wind_vector));
 	vec2 footprint = fwidth(world_pos.xz);
 	float pixel = max(footprint.x, footprint.y);
+	// Close-up capillary wind wavelets (faded cleanly by pixel footprint — zero aliasing at wide zoom).
+	if (pixel < 0.14) {
+		float cap_fade = (1.0 - smoothstep(0.035, 0.14, pixel)) * mix(0.55, 1.0, open_water);
+		vec2 wind_dir = normalize(wind_vector + vec2(0.001, 0.0007));
+		float cap_a = dot(world_pos.xz, wind_dir * 16.5) + eddy * 6.2 - TIME * 2.9;
+		float cap_b = dot(world_pos.xz, vec2(-wind_dir.y, wind_dir.x) * 21.0 + wind_dir * 9.0) + TIME * 2.3;
+		vec2 cap_slope = wind_dir * sin(cap_a) * 0.0095 + vec2(-wind_dir.y, wind_dir.x) * cos(cap_b) * 0.0075;
+		slope += cap_slope * cap_fade * (0.75 + 0.35 * length(wind_vector));
+	}
 	vec3 v = PROJECTION_MATRIX[3][3] > 0.5 ? normalize(INV_VIEW_MATRIX[2].xyz)
 			: normalize(CAMERA_POSITION_WORLD - world_pos);
 	if (dry_skiff_at(world_pos, v)) {
@@ -257,8 +266,8 @@ void fragment() {
 	vec2 bed = world_pos.xz + bed_ray.xz * depth / max(0.35, -bed_ray.y);
 	float sediment = noise2(bed * vec2(0.71, 1.08));
 	float grain = 0.5;
-	if (depth < 1.7 && pixel < 0.36) {
-		float detail = (1.0 - smoothstep(0.08, 0.36, pixel)) * (1.0 - smoothstep(1.0, 1.7, depth));
+	if (depth < 1.85 && pixel < 0.36) {
+		float detail = (1.0 - smoothstep(0.08, 0.36, pixel)) * (1.0 - smoothstep(1.1, 1.85, depth));
 		float fine_silt = noise2(bed * vec2(3.7, 5.2));
 		float stones = noise2(bed * vec2(14.7, 20.2) + fine_silt * 1.6);
 		grain = mix(0.5, 0.66 * fine_silt + 0.48 * stones, detail);
@@ -273,18 +282,20 @@ void fragment() {
 	vec3 skylight = sky_irradiance * sky_occ * mix(0.92, 0.38, night);
 	vec3 night_horizon = horizon_tone * mix(0.94, 0.50, night);
 
-	vec3 absorption = vec3(0.98, 0.63, 0.53) + silt * vec3(0.27, 0.24, 0.17);
+	vec3 absorption = vec3(0.96, 0.59, 0.50) + silt * vec3(0.27, 0.24, 0.17);
 	vec3 sun_dir = normalize(sun_direction);
 	vec3 fill_dir = normalize(fill_direction);
 	vec3 key_light = sun_tone * max(0.0, sun_dir.y) * mix(1.0, 0.38, night);
 	vec3 other_light = fill_tone * max(0.0, fill_dir.y) * mix(1.0, 0.42, night);
 
 	float caustic = 1.0;
-	if (depth < 1.46 && sun_dir.y > 0.1 && pixel < 0.11) {
-		vec2 phase = bed * vec2(11.1, 13.7) + vec2(eddy * 4.3 + TIME * 0.67, sediment * 2.8 - TIME * 0.53);
-		float fold = sin(phase.x + 0.81 * sin(phase.y * 0.62)) + sin(phase.y - 0.72 * cos(phase.x * 0.58));
-		float ribbon = (1.0 - smoothstep(0.04, 0.37, abs(fold))) * smoothstep(0.20, 0.76, grain + 0.22 * eddy);
-		caustic += (ribbon - 0.09) * 0.17 * (1.0 - smoothstep(0.40, 1.46, depth)) * (1.0 - smoothstep(0.037, 0.11, pixel)) * (1.0 - 0.87 * rainfall);
+	if (depth < 1.75 && sun_dir.y > 0.08 && pixel < 0.18) {
+		vec2 phase = bed * vec2(10.6, 13.1) + vec2(eddy * 4.3 + TIME * 0.67, sediment * 2.8 - TIME * 0.53);
+		float fold_a = sin(phase.x + 0.81 * sin(phase.y * 0.62)) + sin(phase.y - 0.72 * cos(phase.x * 0.58));
+		float fold_b = sin(phase.x * 1.48 - TIME * 0.42 + cos(phase.y * 0.94));
+		float ribbon = (1.0 - smoothstep(0.03, 0.38, abs(fold_a))) * 0.75 + (1.0 - smoothstep(0.04, 0.30, abs(fold_b))) * 0.35;
+		ribbon *= smoothstep(0.18, 0.76, grain + 0.25 * eddy);
+		caustic += (ribbon - 0.08) * 0.28 * (1.0 - smoothstep(0.45, 1.75, depth)) * (1.0 - smoothstep(0.045, 0.18, pixel)) * (1.0 - 0.85 * rainfall);
 	}
 
 	vec3 at_bed = skylight * exp(-absorption * depth / 0.85)
@@ -294,17 +305,25 @@ void fragment() {
 	float plume = noise2(current * vec2(0.121, 0.61) + vec2(-TIME * 0.042, eddy * 1.73));
 	float suspension = smoothstep(0.17, 0.86, 0.72 * plume + 0.28 * sediment + 0.10 * silt);
 	vec3 deep_tint = mix(water_tone, water_tone * vec3(0.68, 0.78, 1.12), night);
-	vec3 water_scatter = deep_tint * mix(vec3(0.76, 0.87, 0.95), vec3(1.26, 1.095, 0.985), suspension);
-	vec3 scatter = water_scatter * (0.70 * skylight + 0.34 * (key_light + other_light));
+	vec3 water_scatter = deep_tint * mix(vec3(0.76, 0.90, 0.97), vec3(1.24, 1.10, 0.985), suspension);
+	vec3 scatter = water_scatter * (0.72 * skylight + 0.36 * (key_light + other_light));
 	vec3 body = mix(scatter, bed_col * at_bed / 3.14159, to_eye);
 
 	vec3 reflected = reflected_radiance(n, open_water, night_horizon);
 	float contact = 1.0 - smoothstep(0.45, 3.9, shore);
-	float mirror_weight = min(0.84, fresnel * (1.28 + 0.62 * contact * (1.0 - 0.30 * rainfall)));
+	float mirror_weight = min(0.87, fresnel * (1.32 + 0.66 * contact * (1.0 - 0.28 * rainfall)));
 	vec3 color = mix(body, reflected, mix(fresnel, mirror_weight, reflection_enabled));
-	color += quayside_glints(v, n, fresnel, pixel, night);
-	float lobe = mix(109.0, 66.0, rainfall);
-	color += (0.24 - 0.064 * rainfall) * (sun_tone * glint_lobe(n, v, sun_dir, lobe) * mix(1.0, 0.45, night)
+	// Delicate shoreline meniscus & embankment lapping foam (architecturally subtle, never cartoon white).
+	if (shore < 0.44 && pixel < 0.26) {
+		float edge_fade = (1.0 - smoothstep(0.02, 0.44, shore)) * (1.0 - smoothstep(0.08, 0.26, pixel));
+		float lap = smoothstep(0.32, 0.88, 0.50 + 0.36 * swell + 0.38 * eddy + 0.22 * chop);
+		float foam_k = edge_fade * lap * (0.16 + 0.10 * length(wind_vector) + 0.08 * rainfall) * mix(1.0, 0.45, night);
+		vec3 foam_lit = (skylight * 0.75 + (key_light + other_light) * 0.42) * vec3(0.84, 0.91, 0.90);
+		color = mix(color, foam_lit, clamp(foam_k, 0.0, 0.28));
+	}
+	color += quayside_glints(v, n, fresnel, pixel, night) * 1.08;
+	float lobe = mix(118.0, 68.0, rainfall);
+	color += (0.26 - 0.064 * rainfall) * (sun_tone * glint_lobe(n, v, sun_dir, lobe) * mix(1.0, 0.45, night)
 			+ fill_tone * glint_lobe(n, v, fill_dir, lobe) * mix(1.0, 0.50, night));
 	// Gentle filmic shoulder prevents blown-out glints while preserving dark mirror richness.
 	color = mix(color, water_tonemap(color * 1.12), 0.35 + 0.25 * night);

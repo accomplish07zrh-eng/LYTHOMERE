@@ -20,12 +20,14 @@ varying vec3 facing;
 varying vec2 field_uv;
 varying vec2 sky_uv;
 varying float v_layer;
+varying vec3 v_amb_gamma;
 
 void vertex() {
 	place = (MODEL_MATRIX * vec4(VERTEX, 1.0)).xyz;
 	vec3 wn = normalize(MODEL_NORMAL_MATRIX * NORMAL);
 	facing = wn;
 	v_layer = floor(UV2.x + 0.5);
+	v_amb_gamma = pow(max(vec3(0.025), brumere_sky * 0.17), vec3(1.0 / 2.2));
 	float tip = UV2.y;
 	// Multi-harmonic gentle breeze flutter driven by town wind & original local crown height
 	float sway = 0.026 * sin(TIME * 0.85 + place.x * 0.57 + place.z * 0.40)
@@ -79,9 +81,13 @@ void fragment() {
 	ROUGHNESS = mix(mix(0.82, 0.38, wet), 0.90, snow);
 	SPECULAR = mix(0.28, 0.50, wet);
 
-	float floor_lift = place.y - (lamps.g * 36.0 - 2.0);
-	float bounce = dot(texture(shift_map, field_uv), brumere_shifts) * exp(-0.48 * max(0.0, floor_lift - 0.38));
-	vec3 lamp_tint = mix(vec3(0.97, 0.79, 0.52), vec3(1.0, 0.49, 0.18), lamps.a);
+	float bounce = 0.0;
+	vec3 lamp_tint = vec3(0.97, 0.79, 0.52);
+	if (brumere_lamplight > 0.004) {
+		float floor_lift = place.y - (lamps.g * 36.0 - 2.0);
+		bounce = dot(texture(shift_map, field_uv), brumere_shifts) * exp(-0.48 * max(0.0, floor_lift - 0.38));
+		lamp_tint = mix(vec3(0.97, 0.79, 0.52), vec3(1.0, 0.49, 0.18), lamps.a);
+	}
 
 	float horizon_open = 0.17 + 0.83 * smoothstep(-0.52, 0.96, dot(outward.xz, brumere_sun_bearing) + outward.y * 0.27);
 	float far_sky = 0.22 + 0.78 * smoothstep(-0.33, 0.96, -dot(outward.xz, brumere_sun_bearing) + outward.y * 0.72);
@@ -91,7 +97,7 @@ void fragment() {
 
 	if (OUTPUT_IS_SRGB) {
 		vec3 ambient = max(vec3(0.025), brumere_sky * 0.17);
-		EMISSION = coat * (pow(ambient + fill, vec3(1.0 / 2.2)) - pow(ambient, vec3(1.0 / 2.2)));
+		EMISSION = coat * (pow(ambient + fill, vec3(1.0 / 2.2)) - v_amb_gamma);
 	} else {
 		EMISSION = coat * fill;
 	}

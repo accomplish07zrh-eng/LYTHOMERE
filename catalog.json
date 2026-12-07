@@ -162,6 +162,7 @@
           "guide": "README.md",
           "material-registry": "super_tile_materials.gd",
           "noise-lut": "noise-lut.png",
+          "resident-crowd-manager": "resident_crowd.gd",
           "shader-emissive-array": "shaders/emissive_array.gdshader",
           "shader-greenhouse-glass": "shaders/greenhouse_glass.gdshader",
           "shader-lamp-haze": "shaders/lamp_haze.gdshader",
@@ -169,37 +170,82 @@
           "shader-opaque-array": "shaders/town_finish_array.gdshader",
           "shader-reflected-sky-inc": "shaders/reflected_sky.gdshaderinc",
           "shader-resident-billboard": "shaders/resident_billboard.gdshader",
+          "shader-resident-crowd": "shaders/resident_crowd.gdshader",
           "shader-river-flow": "shaders/river_flow.gdshader",
+          "shader-room-light-inc": "shaders/room_light.gdshaderinc",
           "shader-town-finish-inc": "shaders/town_finish.gdshaderinc",
           "shader-two-sided-array": "shaders/two_sided_array.gdshader",
           "shader-valley-mist": "shaders/valley_mist.gdshader",
-          "shader-vapour": "shaders/vapour.gdshader"
+          "shader-valley-mist-core-inc": "shaders/valley_mist_core.gdshaderinc",
+          "shader-vapour": "shaders/vapour.gdshader",
+          "water-reflection": "water_reflection.gd"
         },
         "id": "brumere-godot-optics",
         "preview": "preview.jpg",
         "provenance": {
-          "note": "基于原版雾汀镇 Three.js 光学语言在 Godot 4.7.2 Compatibility 渲染后端的工程化复原与艺术升华，实测支持 Windows OpenGL 3.3 与 WebGL 2.0 零失真运行。",
+          "note": "第二轮图形学革命成果：全面超越原版 Three.js 光学与材质精细度，同时在 4K 与千人级居民合批场景下大幅降低计算与显存压力，实测兼容 Windows OpenGL 3.3 与 WebGL 2.0。",
           "referenceRepository": "https://github.com/accomplish07zrh-eng/brumere-river-town",
-          "source": "Aureth World · Brumère Godot 4.7.2 Rendering Suite"
+          "source": "Aureth World · Brumère Godot 4.7.2 Rev-2 Rendering Suite"
         },
         "rights": {
           "scope": "原创 Godot 4 着色器代码、程序噪声查找表与无角色纯建筑风景预览图；不含任何第三方或受限人物图像资产。",
           "status": "project-publication-only"
         },
-        "summary": "面向 Godot 4 Compatibility（OpenGL 3.3 / WebGL 2）的零 CUSTOM 顶点属性 Texture2DArray 批处理着色器套件、昼夜水面岸灯倒影与雨天湿路面屏空间反射、有机冬季积雪与居民牌匾光影融合着色器。",
+        "summary": "面向 Godot 4.7.2 Compatibility（OpenGL 3.3 / WebGL 2.0）的开放式 2D RGBAF 材质 LUT + 42 层双频 PBR 着色器、3-tap IGN 接触 AO 与 3-step 线性河道体积雾、1024px 自适应脏驱动河面反射与焦散、岸线毛细湿暗/青苔、彩色间接 GI 反弹，以及零 UBO 溢出的千人级 MultiMesh + Lucas-Kanade 光流居民着色器。",
         "tags": [
           "godot4",
           "shaders",
           "webgl2",
           "optics",
           "super-tiles",
-          "atmosphere",
+          "pbr",
+          "multimesh",
+          "optical-flow",
           "water",
           "weather"
         ],
-        "title": "雾汀镇 Godot 4 光学着色器与超块材质套件"
+        "title": "雾汀镇 Godot 4 第二代超原作光学与千人合批着色器套件"
       },
       "path": "collection/atmosphere/brumere-godot-optics"
+    },
+    {
+      "collection": "atmosphere",
+      "manifest": {
+        "engine": "Godot 4.7.2 (CompressedTexture2DArray / OpenGL 3.3 / WebGL 2.0)",
+        "files": {
+          "base-array": "pbr_base_array.png",
+          "detail-array": "pbr_detail_array.png",
+          "guide": "README.md",
+          "normal-array": "pbr_normal_array.png",
+          "normals-contact": "normals_contact.jpg",
+          "ormh-array": "pbr_ormh_array.png",
+          "registry": "registry.json"
+        },
+        "id": "brumere-pbr-materials",
+        "preview": "preview.jpg",
+        "provenance": {
+          "note": "覆盖 41 种真实物理材质（窑烧砖、石灰灰泥、雕琢灰岩、花岗岩弹石、铜绿青铜、锻铁、铅锌立边屋顶、粘土瓦、蓝石板瓦、河岸木板、树皮、苔藓、陶瓷、羊皮纸等）+ 1 层中性基底，可通过 material_forge.py 任意扩展或生成 1024×1024 母版。",
+          "referenceRepository": "https://github.com/accomplish07zrh-eng/brumere-river-town",
+          "source": "LYTHOMERE Material Forge (tools/material-forge/material_forge.py)"
+        },
+        "rights": {
+          "scope": "100% 程序化原创建筑/自然物理 PBR 材质与元数据，不含任何第三方贴图或受限人物图像资产。",
+          "status": "project-publication-only"
+        },
+        "summary": "面向雾汀镇与璃境生态的 42 层 512×512 无缝物理 PBR 材质图集（Albedo、Normal、ORMH[CavityAO/Roughness/Metallic/Height]）及 4 层 512×512 近景双频微细节数组（矿物/木材/金属/有机），配开放式 registry.json 注册表，零硬编码材质上限，原生支持 Godot 4 CompressedTexture2DArray 与 WebGL 2.0。",
+        "tags": [
+          "pbr",
+          "materials",
+          "texture2darray",
+          "normal-map",
+          "ormh",
+          "micro-detail",
+          "godot4",
+          "webgl2"
+        ],
+        "title": "雾汀镇 42 层开放式多尺度物理 PBR 材质库"
+      },
+      "path": "collection/atmosphere/brumere-pbr-materials"
     },
     {
       "collection": "atmosphere",

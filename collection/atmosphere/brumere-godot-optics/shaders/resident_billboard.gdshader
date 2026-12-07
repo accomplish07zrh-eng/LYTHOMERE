@@ -61,8 +61,15 @@ void vertex() {
 			* abs(sin(TIME * 7.5 + seed));
 	p.y += run_spring * smoothstep(0.05, 0.55, foot_h);
 
-	// 3. Live town wind coupling on hair, coat tails & ribbons (upper silhouette sways more)
-	vec3 cam_right = vec3(INV_VIEW_MATRIX[0][0], INV_VIEW_MATRIX[0][1], INV_VIEW_MATRIX[0][2]);
+	// 3. Live town wind coupling & true camera-facing world axes (handles orbiting 3rd-person + water mirror!)
+	vec3 cam_right = INV_VIEW_MATRIX[0].xyz;
+	vec3 cam_up = INV_VIEW_MATRIX[1].xyz;
+	vec3 cam_fwd = INV_VIEW_MATRIX[2].xyz;
+	if (cam_up.y < 0.0) {
+		cam_right = -cam_right;
+		cam_up = vec3(cam_up.x, -cam_up.y, cam_up.z);
+		cam_fwd = vec3(cam_fwd.x, -cam_fwd.y, cam_fwd.z);
+	}
 	float wind_proj = dot(brumere_surface_wind, cam_right.xz);
 	float gust = sin(TIME * 1.9 + origin_w.x * 0.45 + seed) * 0.55 + sin(TIME * 3.4 - origin_w.z * 0.35) * 0.45;
 	float wind_sway = (wind_proj * 0.018 + 0.006 * length(brumere_surface_wind) * gust) * (style > 0.5 && style < 1.5 ? 0.25 : 1.0);
@@ -73,19 +80,16 @@ void vertex() {
 		p.y += 0.005 * secondary * smoothstep(0.2, 0.9, foot_h);
 	}
 
-	// Billboard aligned cleanly to camera view plane (exact BILLBOARD_ENABLED semantics, shadow-safe!)
-	mat4 mv = VIEW_MATRIX;
-	mv[3] = VIEW_MATRIX * vec4(origin_w, 1.0);
-	MODELVIEW_MATRIX = mv;
-	VERTEX = vec3(p.x, p.y, 0.0);
+	vec3 world_vert = origin_w + cam_right * p.x + cam_up * p.y;
+	MODELVIEW_MATRIX = VIEW_MATRIX;
+	VERTEX = world_vert;
 
 	// Pseudo-3D rounded sprite normal (matching Brumère resident-art.js lobe normal!)
-	vec3 cam_up = vec3(INV_VIEW_MATRIX[1][0], INV_VIEW_MATRIX[1][1], INV_VIEW_MATRIX[1][2]);
-	vec3 cam_fwd = vec3(INV_VIEW_MATRIX[2][0], INV_VIEW_MATRIX[2][1], INV_VIEW_MATRIX[2][2]);
 	vec3 lobe = normalize(vec3(clamp(p.x / max(0.22, inst_quad.x * 0.42), -0.78, 0.78),
 			0.35 + 0.44 * foot_h, 0.83));
 	v_world_norm = normalize(cam_right * lobe.x + cam_up * lobe.y + cam_fwd * lobe.z);
-	v_world_pos = origin_w + cam_right * p.x + cam_up * p.y;
+	NORMAL = v_world_norm;
+	v_world_pos = world_vert;
 	v_field_uv = clamp((origin_w.xz + vec2(84.0, 83.0)) / vec2(178.0, 150.0), vec2(0.0), vec2(1.0));
 	v_local_uv = UV;
 }

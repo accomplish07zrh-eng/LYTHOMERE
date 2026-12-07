@@ -26,13 +26,21 @@ Built spaces and their structural details.
 
 Light, weather, sky, particles and environmental motion.
 
-### [雾汀镇 Godot 4 光学着色器与超块材质套件](collection/atmosphere/brumere-godot-optics)
+### [雾汀镇 Godot 4 第二代超原作光学与千人合批着色器套件](collection/atmosphere/brumere-godot-optics)
 
-面向 Godot 4 Compatibility（OpenGL 3.3 / WebGL 2）的零 CUSTOM 顶点属性 Texture2DArray 批处理着色器套件、昼夜水面岸灯倒影与雨天湿路面屏空间反射、有机冬季积雪与居民牌匾光影融合着色器。
+面向 Godot 4.7.2 Compatibility（OpenGL 3.3 / WebGL 2.0）的开放式 2D RGBAF 材质 LUT + 42 层双频 PBR 着色器、3-tap IGN 接触 AO 与 3-step 线性河道体积雾、1024px 自适应脏驱动河面反射与焦散、岸线毛细湿暗/青苔、彩色间接 GI 反弹，以及零 UBO 溢出的千人级 MultiMesh + Lucas-Kanade 光流居民着色器。
 
-*godot4 · shaders · webgl2 · optics · super-tiles · atmosphere · water · weather*
+*godot4 · shaders · webgl2 · optics · super-tiles · pbr · multimesh · optical-flow · water · weather*
 
 [Preview](collection/atmosphere/brumere-godot-optics/preview.jpg) · [Manifest](collection/atmosphere/brumere-godot-optics/asset.json)
+
+### [雾汀镇 42 层开放式多尺度物理 PBR 材质库](collection/atmosphere/brumere-pbr-materials)
+
+面向雾汀镇与璃境生态的 42 层 512×512 无缝物理 PBR 材质图集（Albedo、Normal、ORMH\[CavityAO/Roughness/Metallic/Height\]）及 4 层 512×512 近景双频微细节数组（矿物/木材/金属/有机），配开放式 registry.json 注册表，零硬编码材质上限，原生支持 Godot 4 CompressedTexture2DArray 与 WebGL 2.0。
+
+*pbr · materials · texture2darray · normal-map · ormh · micro-detail · godot4 · webgl2*
+
+[Preview](collection/atmosphere/brumere-pbr-materials/preview.jpg) · [Manifest](collection/atmosphere/brumere-pbr-materials/asset.json)
 
 ### [雾汀镇的表面材质](collection/atmosphere/brumere-surface-finishes)
 

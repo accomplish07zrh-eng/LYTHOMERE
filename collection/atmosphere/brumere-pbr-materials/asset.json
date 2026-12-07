@@ -1,0 +1,35 @@
+{
+  "id": "brumere-pbr-materials",
+  "title": "雾汀镇 42 层开放式多尺度物理 PBR 材质库",
+  "summary": "面向雾汀镇与璃境生态的 42 层 512×512 无缝物理 PBR 材质图集（Albedo、Normal、ORMH[CavityAO/Roughness/Metallic/Height]）及 4 层 512×512 近景双频微细节数组（矿物/木材/金属/有机），配开放式 registry.json 注册表，零硬编码材质上限，原生支持 Godot 4 CompressedTexture2DArray 与 WebGL 2.0。",
+  "tags": [
+    "pbr",
+    "materials",
+    "texture2darray",
+    "normal-map",
+    "ormh",
+    "micro-detail",
+    "godot4",
+    "webgl2"
+  ],
+  "files": {
+    "guide": "README.md",
+    "registry": "registry.json",
+    "base-array": "pbr_base_array.png",
+    "ormh-array": "pbr_ormh_array.png",
+    "normal-array": "pbr_normal_array.png",
+    "detail-array": "pbr_detail_array.png",
+    "normals-contact": "normals_contact.jpg"
+  },
+  "preview": "preview.jpg",
+  "rights": {
+    "status": "project-publication-only",
+    "scope": "100% 程序化原创建筑/自然物理 PBR 材质与元数据，不含任何第三方贴图或受限人物图像资产。"
+  },
+  "provenance": {
+    "source": "LYTHOMERE Material Forge (tools/material-forge/material_forge.py)",
+    "note": "覆盖 41 种真实物理材质（窑烧砖、石灰灰泥、雕琢灰岩、花岗岩弹石、铜绿青铜、锻铁、铅锌立边屋顶、粘土瓦、蓝石板瓦、河岸木板、树皮、苔藓、陶瓷、羊皮纸等）+ 1 层中性基底，可通过 material_forge.py 任意扩展或生成 1024×1024 母版。",
+    "referenceRepository": "https://github.com/accomplish07zrh-eng/brumere-river-town"
+  },
+  "engine": "Godot 4.7.2 (CompressedTexture2DArray / OpenGL 3.3 / WebGL 2.0)"
+}
