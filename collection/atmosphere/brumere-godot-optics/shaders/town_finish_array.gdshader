@@ -22,6 +22,7 @@ uniform sampler2D shelter_map : repeat_disable, filter_linear;
 uniform sampler2D sky_map : repeat_disable, filter_linear;
 uniform sampler2D lamp_map : repeat_disable, filter_linear;
 uniform sampler2D shift_map : repeat_disable, filter_linear;
+uniform sampler2D baked_gi_map : repeat_disable, filter_linear, hint_default_white;
 
 uniform bool cut_enabled = false;
 uniform vec4 cut_plane;
@@ -59,9 +60,6 @@ void vertex() {
 }
 
 void fragment() {
-	if (cut_enabled && dot(cut_plane.xyz, place) + cut_plane.w < 0.0) {
-		discard;
-	}
 	float layer = floor(v_props.x + 0.5);
 	vec4 paint = COLOR;
 	vec4 properties = vec4(1.0, 1.0, 1.0, 0.5); // R=CavityAO, G=Roughness, B=Metallic, A=Height
@@ -93,10 +91,12 @@ void fragment() {
 	vec4 site = texture(shelter_map, field_uv);
 	vec4 sky = texture(sky_map, sky_uv);
 	vec4 lamps = texture(lamp_map, field_uv);
+	vec4 gi = texture(baked_gi_map, field_uv);
 	vec3 outward = normalize(facing);
 
 	float ground_y = site.r * 36.0 - 2.0;
 	float height = place.y - ground_y;
+	float ao64 = mix(gi.r, 1.0, smoothstep(2.6, 9.2, height));
 	float sky_view = mix(
 		mix(mix(sky.r, sky.g, smoothstep(0.12, 2.1, height)), sky.b, smoothstep(2.1, 4.7, height)),
 		sky.a, smoothstep(4.7, 8.2, height)
@@ -149,10 +149,11 @@ void fragment() {
 
 	vec3 snow_tone = vec3(0.89, 0.925, 0.97) * (0.91 + 0.055 * fleck + 0.035 * paint.g);
 	vec3 coat = mix(paint.rgb * (1.0 - wet * v_props.y * 0.24), snow_tone, snow);
-	// Crevice cavity darkening gives razor-sharp tactile relief on bricks, planks, cobblestones & metalwork
+	// Crevice cavity darkening + 64-ray offline hemispherical contact AO (replaces noisy 3-tap SSAO cleanly!)
 	float micro_ao = mix(cavity_ao, 1.0, snow * 0.65);
-	ALBEDO = coat * mix(1.0, 0.81, ground_contact) * mix(1.0, micro_ao, 0.42);
-	AO = mix(0.55, 1.0, sky_view) * (1.0 - 0.27 * ground_contact) * mix(1.0, micro_ao, 0.58);
+	float contact_ao64 = mix(1.0, ao64, 0.42 * (1.0 - snow * 0.45));
+	ALBEDO = coat * mix(1.0, 0.81, ground_contact) * mix(1.0, micro_ao, 0.42) * contact_ao64;
+	AO = mix(0.55, 1.0, sky_view) * (1.0 - 0.27 * ground_contact) * mix(1.0, micro_ao, 0.58) * mix(1.0, ao64, 0.55);
 	AO_LIGHT_AFFECT = 0.16;
 	METALLIC = mix(clamp(v_finish.y * properties.b, 0.0, 1.0), 0.0, snow);
 	float base_rough = clamp(v_finish.x * (0.38 + 0.72 * properties.g), 0.08, 0.98);
@@ -180,16 +181,16 @@ void fragment() {
 	float far_sky = 0.22 + 0.78 * smoothstep(-0.33, 0.96, -dot(outward.xz, brumere_sun_bearing) + outward.y * 0.72);
 	vec3 sky_arch = brumere_sky * (0.72 * max(brumere_twilight.r, brumere_twilight.b)) * far_sky;
 	vec3 daylight = (brumere_twilight * horizon_open + sky_arch) * sky_view * sky_view * (1.0 - 0.65 * ground_contact);
-	// Beyond-Original Colored Indirect GI Bounce:
-	// 1. Warm limestone/terracotta sunlit facade bounce into shaded alleys & courtyards
+	// Beyond-Original 64-Ray Offline Multi-Bounce Colored Radiosity GI:
+	// 1. Warm limestone/terracotta sunlit facade radiosity bouncing into shaded alleys & courtyards
 	float facing_court = 0.30 + 0.70 * (1.0 - max(0.0, outward.y));
-	daylight += (1.0 - sky_view) * facing_court * (brumere_horizon * 0.056 + brumere_key_light * 0.018) * vec3(1.0, 0.85, 0.68);
-	// 2. Shimmering river-water caustic under-glow on bridge undersides, quay arches & waterfront facades
-	float under_arch = bank_zone * (1.0 - smoothstep(0.8, 5.2, place.y)) * smoothstep(0.65, -0.35, outward.y);
+	daylight += (gi.g * 0.82 + (1.0 - sky_view) * 0.48) * facing_court * (brumere_horizon * 0.068 + brumere_key_light * 0.022) * vec3(1.0, 0.85, 0.68);
+	// 2. Shimmering turquoise river-water caustic under-glow on bridge undersides, quay arches & waterfront facades
+	float under_arch = max(bank_zone, gi.b * 0.85) * (1.0 - smoothstep(0.8, 5.4, place.y)) * smoothstep(0.68, -0.35, outward.y);
 	if (under_arch > 0.01) {
 		float caust = 0.65 + 0.35 * sin(place.x * 2.4 + TIME * 1.35 + sin(place.z * 3.1 - TIME * 0.9));
-		vec3 water_glow = mix(vec3(0.18, 0.34, 0.32), vec3(0.26, 0.20, 0.11), brumere_weather.w);
-		daylight += water_glow * under_arch * caust * (0.045 * length(brumere_key_light) + 0.025 * brumere_lamplight);
+		vec3 water_glow = mix(vec3(0.18, 0.36, 0.34), vec3(0.26, 0.20, 0.11), brumere_weather.w);
+		daylight += water_glow * under_arch * caust * (0.055 * length(brumere_key_light) + 0.028 * brumere_lamplight);
 	}
 
 	vec3 fill = daylight * mix(1.0, micro_ao, 0.35) + room + lamp_tint * brumere_lamplight * bounce * 0.78;

@@ -1,14 +1,16 @@
 {
   "id": "brumere-pbr-materials",
-  "title": "雾汀镇 42 层开放式多尺度物理 PBR 材质库",
-  "summary": "面向雾汀镇与璃境生态的 42 层 512×512 无缝物理 PBR 材质图集（Albedo、Normal、ORMH[CavityAO/Roughness/Metallic/Height]）及 4 层 512×512 近景双频微细节数组（矿物/木材/金属/有机），配开放式 registry.json 注册表，零硬编码材质上限，原生支持 Godot 4 CompressedTexture2DArray 与 WebGL 2.0。",
+  "title": "雾汀镇 128 层开放式多尺度物理 PBR 材质库与超清母版（Rev-3）",
+  "summary": "面向雾汀镇与璃境生态的 128 层 512×512 无缝物理 PBR 材质图集（Albedo、Normal、ORMH[CavityAO/Roughness/Metallic/Height]）、8 层独立近景双频微细节数组，以及 6 组 1024px/2048px 建筑/河岸/屋面/金属超清归档母版；配开放式 registry.json v3，零硬编码材质上限，原生支持 Godot 4 CompressedTexture2DArray、D3D12/Vulkan/OpenGL 3.3 与 WebGL 2.0。",
   "tags": [
     "pbr",
     "materials",
+    "128-layers",
     "texture2darray",
     "normal-map",
     "ormh",
     "micro-detail",
+    "archival-masters",
     "godot4",
     "webgl2"
   ],
@@ -19,17 +21,23 @@
     "ormh-array": "pbr_ormh_array.png",
     "normal-array": "pbr_normal_array.png",
     "detail-array": "pbr_detail_array.png",
-    "normals-contact": "normals_contact.jpg"
+    "normals-contact": "normals_contact.jpg",
+    "master-stone-quay-ashlar": "masters/stone_quay_ashlar_2048px/albedo.png",
+    "master-setts-cobble-street": "masters/setts_cobble_street_2048px/albedo.png",
+    "master-roof-slate-french": "masters/roof_slate_french_1024px/albedo.png",
+    "master-wood-boat-clinker": "masters/wood_boat_clinker_1024px/albedo.png",
+    "master-brick-flemish-bond": "masters/brick_flemish_bond_1024px/albedo.png",
+    "master-metal-bronze-verdigris": "masters/metal_bronze_verdigris_1024px/albedo.png"
   },
   "preview": "preview.jpg",
   "rights": {
     "status": "project-publication-only",
-    "scope": "100% 程序化原创建筑/自然物理 PBR 材质与元数据，不含任何第三方贴图或受限人物图像资产。"
+    "scope": "100% 程序化原创建筑/自然物理 PBR 材质、超清母版与元数据，不含任何第三方贴图或受限人物图像资产。"
   },
   "provenance": {
-    "source": "LYTHOMERE Material Forge (tools/material-forge/material_forge.py)",
-    "note": "覆盖 41 种真实物理材质（窑烧砖、石灰灰泥、雕琢灰岩、花岗岩弹石、铜绿青铜、锻铁、铅锌立边屋顶、粘土瓦、蓝石板瓦、河岸木板、树皮、苔藓、陶瓷、羊皮纸等）+ 1 层中性基底，可通过 material_forge.py 任意扩展或生成 1024×1024 母版。",
+    "source": "LYTHOMERE Material Forge v3 (tools/material-forge/material_forge_v3.py)",
+    "note": "覆盖 10 大建筑/自然物理家族共 128 种独特物理材质（窑烧砖、石灰灰泥、雕琢灰岩、花岗岩弹石、铜绿青铜、铆接钢梁、铅锌立边屋顶、粘土筒瓦、菱形蓝石板、河岸木板、树皮、苔藓、陶瓷、装帧皮革与羊皮纸等）及 8 层微细节纹理，另附 1024/2048px 超清归档母版；可通过 material_forge_v3.py --masters-dir 确定性重生成全部 128 种材质的 2K/4K 母版。",
     "referenceRepository": "https://github.com/accomplish07zrh-eng/brumere-river-town"
   },
-  "engine": "Godot 4.7.2 (CompressedTexture2DArray / OpenGL 3.3 / WebGL 2.0)"
+  "engine": "Godot 4.7.2 (CompressedTexture2DArray / OpenGL 3.3 / D3D12 / Vulkan / WebGL 2.0)"
 }

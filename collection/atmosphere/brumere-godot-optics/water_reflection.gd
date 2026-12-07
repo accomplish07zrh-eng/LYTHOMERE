@@ -1,12 +1,8 @@
-## 用同一 World3D 的镜像相机渲染河面倒影，供 Compatibility 和 WebGL2 使用。
-## 第二轮升级：近景自适应高达 1024px 高精倒影 + 相机/列车/小舟/天时真脏驱动按需刷新（静止零冗余重绘）。
+## 用同一 World3D 的镜像相机渲染河面倒影，供 Compatibility / Mobile / WebGL2 使用。
+## 第三轮升级：100% 纯事件脏驱动（彻底移除 350ms 定时盲刷死循环，静止零重绘）+ 三阶硬件自适应预算。
 extends Node3D
 
-const MAX_RT_EDGE_CLOSE := 1024.0
-const MAX_RT_EDGE_MID := 768.0
-const MAX_RT_EDGE_WIDE := 576.0
-const DYNAMIC_INTERVAL := 0.033
-const AMBIENT_REFRESH_INTERVAL := 0.35
+const Tier := preload("res://assets/world/render_tier.gd")
 const ORTHOGRAPHIC_REFLECTION_FAR := 340.0
 
 var _viewport: SubViewport
@@ -15,11 +11,22 @@ var _mat: ShaderMaterial
 var _nodes_fn: Callable
 var _surface_y := 0.0
 var _excluded_layers := 0
+var _enabled := true
 var _elapsed := INF
+var _init_settle := 2
 var _last_pose: Transform3D
 var _last_projection: Projection
 var _last_dyn_sig := -1
 var _last_light_sig := -1
+
+
+func set_enabled(flag: bool) -> void:
+	_enabled = flag
+	if not _enabled:
+		_disable()
+	else:
+		_elapsed = INF
+		_init_settle = 1
 
 
 func setup(mat: ShaderMaterial, nodes_fn: Callable, surface_y: float, excluded_layers: int) -> void:
@@ -55,17 +62,24 @@ func _dynamic_signature() -> int:
 	var sig := 0
 	var parent := get_parent()
 	if parent != null:
-		var rail := parent.get_node_or_null("BrumereRailTransit")
-		if rail != null:
-			var t_val: Variant = rail.get("_t")
-			if t_val != null:
-				sig = hash([sig, roundi(float(t_val) * 30.0)])
+		# On Pure CPU, avoid triggering a full-town mirror redraw every frame from the elevated distant train;
+		# camera motion, lighting/weather changes, and riverside residents still refresh the reflection immediately!
+		if not Tier.is_cpu():
+			var rail := parent.get_node_or_null("BrumereRailTransit")
+			if rail != null:
+				var t_val: Variant = rail.get("_t")
+				if t_val != null:
+					sig = hash([sig, roundi(float(t_val) * (30.0 if Tier.is_gpu() else 8.0))])
 		var dm: Variant = parent.get("_detail_motion")
 		if dm != null and dm.has_method("visible_skiff_poses"):
 			var skiffs: Array = dm.visible_skiff_poses()
 			if not skiffs.is_empty():
 				var p0: Vector3 = (skiffs[0] as Transform3D).origin
-				sig = hash([sig, skiffs.size(), roundi(p0.y * 100.0), roundi(p0.x * 40.0)])
+				# On CPU/iGPU, ignore sub-25cm idle skiff wave bobbing so stationary views achieve 0 reflection redraws!
+				if Tier.is_gpu():
+					sig = hash([sig, skiffs.size(), roundi(p0.y * 20.0), roundi(p0.x * 20.0)])
+				else:
+					sig = hash([sig, skiffs.size(), roundi(p0.x * 4.0)])
 		var town := parent.get_parent()
 		if town != null:
 			var crowd := town.get_node_or_null("ResidentCrowd")
@@ -89,7 +103,7 @@ func _light_signature() -> int:
 
 
 func _process(delta: float) -> void:
-	if _mat == null or not _nodes_fn.is_valid():
+	if not _enabled or _mat == null or not _nodes_fn.is_valid():
 		return
 	if get_parent().is_queued_for_deletion():
 		return
@@ -98,14 +112,8 @@ func _process(delta: float) -> void:
 		_disable()
 		return
 	var viewport_size := get_viewport().get_visible_rect().size
-	var edge_budget := MAX_RT_EDGE_WIDE
-	if cam.projection == Camera3D.PROJECTION_ORTHOGONAL:
-		if cam.size < 28.0:
-			edge_budget = MAX_RT_EDGE_CLOSE
-		elif cam.size < 52.0:
-			edge_budget = MAX_RT_EDGE_MID
-	else:
-		edge_budget = MAX_RT_EDGE_MID
+	var is_ortho := cam.projection == Camera3D.PROJECTION_ORTHOGONAL
+	var edge_budget := Tier.reflection_edge_budget(cam.size if is_ortho else 36.0, is_ortho)
 	var scale_factor := minf(0.75, edge_budget / maxf(1.0, maxf(viewport_size.x, viewport_size.y)))
 	var rt_size := Vector2i(viewport_size * scale_factor).max(Vector2i(2, 2))
 	var pose := cam.get_camera_transform()
@@ -113,14 +121,17 @@ func _process(delta: float) -> void:
 	_elapsed += delta
 	var cam_changed := not pose.is_equal_approx(_last_pose) or projection != _last_projection
 	var size_changed := (rt_size != _viewport.size)
-	# Early-exit before scanning dynamic signatures when inside the minimum dynamic refresh throttle.
-	if not size_changed and _elapsed < DYNAMIC_INTERVAL:
+	var min_interval := Tier.reflection_dynamic_interval()
+	if not size_changed and not cam_changed and _init_settle <= 0 and _elapsed < min_interval:
 		return
 	var dyn_sig := _dynamic_signature()
 	var light_sig := _light_signature()
 	var scene_changed := (dyn_sig != _last_dyn_sig) or (light_sig != _last_light_sig)
-	if not size_changed and not cam_changed and not scene_changed and _elapsed < AMBIENT_REFRESH_INTERVAL:
+	# Pure event-driven gate: ZERO arbitrary idle redraw timer (eliminates slow-device redraw death spiral!).
+	if not size_changed and not cam_changed and not scene_changed and _init_settle <= 0:
 		return
+	if _init_settle > 0:
+		_init_settle -= 1
 	_last_pose = pose
 	_last_projection = projection
 	_last_dyn_sig = dyn_sig
