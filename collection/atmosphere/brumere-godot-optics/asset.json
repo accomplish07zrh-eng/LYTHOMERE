@@ -1,0 +1,43 @@
+{
+  "id": "brumere-godot-optics",
+  "title": "雾汀镇 Godot 4 光学着色器与超块材质套件",
+  "summary": "面向 Godot 4 Compatibility（OpenGL 3.3 / WebGL 2）的零 CUSTOM 顶点属性 Texture2DArray 批处理着色器套件、昼夜水面岸灯倒影与雨天湿路面屏空间反射、有机冬季积雪与居民牌匾光影融合着色器。",
+  "tags": [
+    "godot4",
+    "shaders",
+    "webgl2",
+    "optics",
+    "super-tiles",
+    "atmosphere",
+    "water",
+    "weather"
+  ],
+  "files": {
+    "guide": "README.md",
+    "material-registry": "super_tile_materials.gd",
+    "noise-lut": "noise-lut.png",
+    "shader-opaque-array": "shaders/town_finish_array.gdshader",
+    "shader-leaf-array": "shaders/leaf_finish_array.gdshader",
+    "shader-two-sided-array": "shaders/two_sided_array.gdshader",
+    "shader-emissive-array": "shaders/emissive_array.gdshader",
+    "shader-river-flow": "shaders/river_flow.gdshader",
+    "shader-valley-mist": "shaders/valley_mist.gdshader",
+    "shader-vapour": "shaders/vapour.gdshader",
+    "shader-lamp-haze": "shaders/lamp_haze.gdshader",
+    "shader-greenhouse-glass": "shaders/greenhouse_glass.gdshader",
+    "shader-reflected-sky-inc": "shaders/reflected_sky.gdshaderinc",
+    "shader-town-finish-inc": "shaders/town_finish.gdshaderinc",
+    "shader-resident-billboard": "shaders/resident_billboard.gdshader"
+  },
+  "preview": "preview.jpg",
+  "rights": {
+    "status": "project-publication-only",
+    "scope": "原创 Godot 4 着色器代码、程序噪声查找表与无角色纯建筑风景预览图；不含任何第三方或受限人物图像资产。"
+  },
+  "provenance": {
+    "source": "Aureth World · Brumère Godot 4.7.2 Rendering Suite",
+    "note": "基于原版雾汀镇 Three.js 光学语言在 Godot 4.7.2 Compatibility 渲染后端的工程化复原与艺术升华，实测支持 Windows OpenGL 3.3 与 WebGL 2.0 零失真运行。",
+    "referenceRepository": "https://github.com/accomplish07zrh-eng/brumere-river-town"
+  },
+  "engine": "Godot 4.7.2 (gl_compatibility / OpenGL 3.3 / WebGL 2.0)"
+}
