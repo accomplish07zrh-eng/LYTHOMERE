@@ -360,6 +360,26 @@ def compile_character(args: tuple[str, str, dict[str, Any], float, int, int, boo
 
             # Pack unique tiles with MaxRects + mod-4 alignment
             pages_slots, placements = pack_tiles_maxrects(unique_tiles, MAX_PAGE_DIM)
+            # Record bit-exact lossless master atlas metadata for optional close-up HD hot-swap
+            hd_atlases = [
+                {
+                    "file": f"../resident-runtime-hd/{(clip_path.parent / ap['file']).relative_to(src_root).as_posix()}",
+                    "size": ap["size"],
+                    "bytes": ap["bytes"],
+                    "sha256": ap.get("sha256", "")[:16],
+                }
+                for ap in clip["atlases"]
+            ]
+            hd_frames = [
+                {
+                    "page": int(f["page"]),
+                    "rect": f["rect"],
+                    "offset": f["offset"],
+                    "duration_ms": f["duration_ms"],
+                }
+                for f in clip["frames"]
+            ]
+
             clip_atlases: list[dict[str, Any]] = []
 
             for slots in pages_slots:
@@ -435,6 +455,13 @@ def compile_character(args: tuple[str, str, dict[str, Any], float, int, int, boo
                 "gutter_px": GUTTER,
                 "atlases": clip_atlases,
                 "frames": out_frames,
+                "hd_meta": {
+                    "canvas": list(src_canvas),
+                    "pivot": clip["pivot"],
+                    "pixels_per_metre": src_ppm,
+                    "atlases": hd_atlases,
+                    "frames": hd_frames,
+                },
             }
             if "events" in clip:
                 out_clip["events"] = clip["events"]
