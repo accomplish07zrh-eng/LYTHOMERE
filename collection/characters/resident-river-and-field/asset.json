@@ -1,0 +1,9 @@
+{
+  "id": "resident-river-and-field",
+  "title": "河岸与田间 · 居民生活动作",
+  "summary": "十二位居民和文心的手动轮椅造型。钓竿从手腕甩出，锄尖翻起湿土，水滴从搪瓷壶嘴落下。每个朝向保有原画、足底或轮椅着地点和独立的工具轨迹。",
+  "tags": ["character", "animation", "fishing", "farming", "accession-record"],
+  "files": {"notes":"README.md", "delivery":"archives.json", "coverage":"coverage.csv", "checksums":"SHA256SUMS.txt"},
+  "provenance": {"edition":"resident-river-and-field", "parent":"first-residents-r3", "source":"项目方提供的十二位居民原画、璃境 R3 制作母版及鲸鱼娘八向注册画稿。"},
+  "rights": {"scope":"本登记与制作工具公开。人物像素及衍生动作按 R3 对应角色原有范围，限项目内部交接和评审。维护者可从璃境草稿发行记录领取。"}
+}

@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="144" viewBox="0 0 192 144">
+  <title>月光鲤 · Moonlight carp</title>
+  <defs>
+    <path id="body" d="M139 66C124 63 124 55 110 45C93 32 65 34 47 43C34 49 32 57 23 62C17 65 13 72 18 76L25 79C20 81 23 87 29 90C45 101 69 106 90 97C109 90 121 77 140 80Q146 75 139 66Z"/>
+    <path id="tail" d="M132 68C150 64 155 51 164 39C170 31 177 28 184 27C179 35 181 46 174 54C168 61 163 62 158 70C166 69 170 68 177 75C184 82 185 96 181 104C176 95 168 97 161 93C151 88 149 79 133 80Z"/>
+    <path id="dorsal" d="M39 52C50 42 60 26 76 20C90 14 111 17 122 11C118 19 103 27 104 36C109 39 115 46 119 55Z"/>
+    <path id="pelvic" d="M60 90C63 102 78 115 92 121C93 114 100 107 107 100C114 94 116 88 118 79Z"/>
+    <path id="anal" d="M104 87C109 99 119 105 128 103C124 99 125 92 128 85L134 75Z"/>
+    <clipPath id="body-clip"><use href="#body"/></clipPath>
+    <clipPath id="grain-clip"><use href="#body"/><use href="#tail"/><use href="#dorsal"/><use href="#pelvic"/><use href="#anal"/></clipPath>
+    <linearGradient id="pearl" x1=".36" y1=".03" x2=".61" y2="1">
+      <stop stop-color="#747ba8"/><stop offset=".23" stop-color="#a5adc5"/>
+      <stop offset=".45" stop-color="#d3d8d9"/><stop offset=".66" stop-color="#eee5d0"/>
+      <stop offset=".82" stop-color="#c7b4c8"/><stop offset="1" stop-color="#7c6e9a"/>
+    </linearGradient>
+    <linearGradient id="violet-fin" x1=".69" y1=".91" x2=".59" y2="0">
+      <stop stop-color="#694f86"/><stop offset=".38" stop-color="#8d78ad"/><stop offset=".7" stop-color="#b598c4"/>
+      <stop offset="1" stop-color="#d3b7cb"/>
+    </linearGradient>
+    <linearGradient id="tail-wash" x1=".03" y1=".53" x2="1" y2=".6">
+      <stop stop-color="#685488"/><stop offset=".32" stop-color="#8b78b2"/><stop offset=".76" stop-color="#b9a1c3"/><stop offset="1" stop-color="#c6aed0"/>
+    </linearGradient>
+    <linearGradient id="fold" x1=".84" y1=".05" x2=".2" y2="1">
+      <stop stop-color="#ddbfcc"/><stop offset=".48" stop-color="#ae8db6"/><stop offset="1" stop-color="#62507d"/>
+    </linearGradient>
+    <radialGradient id="head-light" cx=".65" cy=".32" r=".71">
+      <stop stop-color="#f5ead2"/><stop offset=".48" stop-color="#d5d4d8"/><stop offset="1" stop-color="#9b8dac"/>
+    </radialGradient>
+    <filter id="granulation" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".48 .53" numOctaves="4" seed="26"/>
+      <feColorMatrix values="0 0 0 0 .32  0 0 0 0 .24  0 0 0 0 .42  .82 0 0 0 -.34"/>
+    </filter>
+  </defs>
+
+  <g id="flowing-fins" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#443854">
+      <use href="#dorsal" fill="url(#violet-fin)" stroke-width="3.75"/>
+      <use href="#tail" fill="url(#tail-wash)" stroke-width="4.4"/>
+      <use href="#pelvic" fill="url(#fold)" stroke-width="3.55"/>
+      <use href="#anal" fill="url(#fold)" stroke-width="3.16"/>
+    </g>
+    <path d="M47 46C59 30 67 24 81 20C89 17 105 19 117 14C108 22 91 21 83 25C69 30 61 42 56 46Z" fill="#e0c7d6" opacity=".79"/>
+    <path d="M61 39C77 23 87 23 106 21C96 26 90 27 83 32C76 39 78 44 71 49Z" fill="#8874a8" opacity=".56"/>
+    <path d="M140 73C158 63 161 43 181 30C176 36 176 44 171 50C164 57 162 66 154 71Q146 75 140 76Z" fill="#e5c7d2" opacity=".73"/>
+    <path d="M147 77C158 75 164 74 173 79C180 84 181 92 181 99C176 87 165 89 157 85Z" fill="#6f5b91" opacity=".64"/>
+    <path d="M68 98C75 106 82 112 91 117C90 111 97 107 101 101C88 104 81 104 75 99Z" fill="#c896b1" opacity=".74"/>
+    <g fill="none" stroke="#6b528a" stroke-width="1.28" opacity=".8">
+      <path d="M54 45C65 31 77 25 92 20M63 46C69 34 78 29 99 23M75 45Q84 30 100 27M86 44Q91 35 101 32M99 46L104 40"/>
+      <path d="M143 73C159 65 167 44 179 34M147 75C160 72 169 52 175 47M147 78C160 77 166 80 175 85M148 80C158 83 163 90 173 92"/>
+      <path d="M70 102Q78 110 89 115M78 101Q86 109 94 111M87 100Q94 105 98 105M114 91Q117 97 123 101"/>
+    </g>
+    <path d="M56 40Q65 29 77 25M85 21L97 20M152 66Q163 53 168 44M167 75Q176 76 179 84M157 85Q164 88 170 89M76 106L85 113M114 94L120 99" fill="none" stroke="#f0d7db" stroke-width="1.28" opacity=".91"/>
+  </g>
+
+  <g id="pearly-flank">
+    <use href="#body" fill="url(#pearl)" stroke="#40374f" stroke-width="4.6" stroke-linejoin="round"/>
+    <g clip-path="url(#body-clip)">
+      <path d="M32 53C52 34 84 31 108 41C122 48 126 59 140 66L137 71C125 69 119 57 106 51C83 43 64 41 49 49Z" fill="#716c98" opacity=".71"/>
+      <path d="M35 59C50 43 68 39 89 43C111 46 126 65 137 68C119 64 110 54 98 52C77 46 59 45 46 53Z" fill="#c9cbdc" opacity=".85"/>
+      <path d="M28 89C47 96 63 98 87 90C111 83 122 73 143 72C135 77 130 81 122 84C104 94 87 106 62 106C47 106 32 99 28 89Z" fill="#8f759b" opacity=".73"/>
+      <path d="M54 80C66 73 88 79 104 73C115 70 119 68 132 69C121 73 113 77 104 81C86 91 67 91 53 86Z" fill="#fbebd1" opacity=".76"/>
+      <path d="M62 58Q77 54 90 57T118 64Q105 60 92 64T61 64Z" fill="#d8dddf" opacity=".72"/>
+    </g>
+    <g id="scales" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M59 53Q68 51 68 56Q66 60 62 61M71 50Q81 48 81 54Q80 59 74 60M84 51Q93 49 93 55Q92 61 87 62M98 54Q106 53 107 59Q106 64 101 64M109 60Q116 60 116 64Q115 68 111 68M62 61Q71 59 72 64Q71 71 65 72M75 60Q85 58 85 65Q85 71 77 73M88 62Q97 60 98 67Q96 73 90 73M101 65Q109 64 110 69Q109 74 103 76M113 68Q120 67 121 72Q119 76 114 77M64 72Q74 70 75 77Q73 83 65 84M78 73Q87 70 87 77Q86 84 79 85M89 74Q100 72 100 78Q98 85 91 86M102 76Q110 74 111 78Q109 83 104 85" stroke="#827693" stroke-width="1.08" opacity=".69"/>
+      <path d="M63 53Q67 53 67 55M75 51Q79 50 80 53M88 52Q92 52 92 55M101 55Q105 55 105 59M65 62Q70 61 70 64M78 61Q82 61 84 64M91 63Q95 62 97 66M105 66Q108 67 108 69M69 73Q73 72 74 76M81 74Q85 73 86 76M92 75Q97 74 98 77M104 78L108 77M79 87L85 86M63 88Q69 89 74 86" stroke="#fff0d7" stroke-width="1.69" opacity=".9"/>
+      <path d="M54 47L63 44M68 43L73 42M83 42L91 44M96 45L102 47M56 91L61 92M71 94Q80 93 86 91M92 90L98 87M116 65L120 66M123 67L127 68" stroke="#e1d2de" stroke-width="1.32" opacity=".8"/>
+    </g>
+  </g>
+
+  <g id="head-and-barbels" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M25 63C33 57 39 50 47 48C57 55 60 64 57 73C53 83 49 87 43 93C35 91 27 88 24 83L30 78Q22 77 18 72Q17 68 25 63Z" fill="url(#head-light)"/>
+    <path d="M33 58Q41 51 47 51L51 55Q44 54 38 62L30 66Z" fill="#f6e6d2" opacity=".69"/>
+    <path d="M46 79Q47 85 41 88Q35 88 30 84L36 82Z" fill="#a386a8" opacity=".58"/>
+    <path d="M48 50C55 54 58 66 55 74Q51 85 46 90" fill="none" stroke="#766286" stroke-width="2.3"/>
+    <path d="M50 50C57 54 62 67 58 76M55 82Q53 88 48 91" fill="none" stroke="#f1e2d4" stroke-width="1.66" opacity=".9"/>
+    <path d="M54 77C63 74 71 85 76 96C67 95 59 89 54 83Q51 79 54 77Z" fill="url(#fold)" stroke="#786489" stroke-width="1.58"/>
+    <path d="M56 79Q66 84 72 92M58 84L64 89" fill="none" stroke="#f0ccd5" stroke-width="1.2"/>
+    <path d="M17 73Q22 77 32 75M23 81Q25 83 29 82" fill="none" stroke="#6b5272" stroke-width="1.9"/>
+    <ellipse cx="35.6" cy="66.9" rx="6.1" ry="5.7" fill="#4b3d5c"/>
+    <ellipse cx="35.2" cy="66.8" rx="4.67" ry="4.41" fill="#c6ab89"/>
+    <ellipse cx="34.2" cy="66.6" rx="2.67" ry="3.14" fill="#2d2c44"/>
+    <circle cx="33.65" cy="65.1" r="1.17" fill="#fff4d5"/>
+    <path d="M30 70Q32 74 37 73M44 61L47 60M43 70L46 69M42 74L45 73M22 68L24 67" fill="none" stroke="#f8ead5" stroke-width="1.26" opacity=".9"/>
+    <path d="M28 77C23 86 12 93 10 104C8 113 17 120 27 115C34 111 33 106 31 106C34 117 17 123 10 116C3 109 7 98 13 90Q22 80 24 77Z" fill="#594763"/>
+    <path d="M33 82C34 94 29 104 37 115C42 121 49 126 57 126C51 129 42 125 35 119C26 109 30 95 29 84Z" fill="#6c5271"/>
+    <path d="M25 80C22 87 12 93 9 104Q7 112 13 116M32 86C33 96 30 106 36 114Q43 124 54 126" fill="none" stroke="#c3a6b8" stroke-width="1.32"/>
+  </g>
+  <g id="paper-tooth" clip-path="url(#grain-clip)">
+    <rect x="10" y="9" width="178" height="114" filter="url(#granulation)" opacity=".9"/>
+  </g>
+</svg>

@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="144" viewBox="0 0 192 144">
+  <title>青鳞 · Green scale</title>
+  <defs>
+    <path id="body" d="M135 69C119 70 105 55 87 49C60 40 30 47 18 66C13 73 12 79 17 81L24 84C19 86 20 91 27 96C44 111 66 114 89 106C109 100 119 89 138 82C142 79 140 73 135 69Z"/>
+    <path id="tail" d="M131 72C147 64 152 45 173 35L175 34C173 50 166 60 158 67C166 65 177 64 182 67C174 81 161 89 136 85Z"/>
+    <path id="dorsal" d="M37 54C44 47 48 44 48 39C53 42 58 39 63 34L69 27C72 31 79 29 86 24L93 19C94 25 99 25 105 23C103 31 108 44 114 55L118 66Z"/>
+    <path id="belly-fin" d="M61 103Q67 112 68 124C83 119 94 115 102 107L104 100Z"/>
+    <path id="anal" d="M103 96C112 100 120 105 128 104L127 99L130 89L135 81Z"/>
+    <clipPath id="body-clip"><use href="#body"/></clipPath>
+    <clipPath id="grain-clip"><use href="#body"/><use href="#tail"/><use href="#dorsal"/><use href="#belly-fin"/><use href="#anal"/></clipPath>
+    <linearGradient id="flank" x1=".64" y1="0" x2=".27" y2="1">
+      <stop stop-color="#285953"/><stop offset=".24" stop-color="#418373"/>
+      <stop offset=".51" stop-color="#69af89"/><stop offset=".75" stop-color="#9abd83"/>
+      <stop offset=".9" stop-color="#759b79"/><stop offset="1" stop-color="#3c6c6a"/>
+    </linearGradient>
+    <linearGradient id="green-fin" x1=".12" y1=".77" x2=".92" y2=".08">
+      <stop stop-color="#234f54"/><stop offset=".42" stop-color="#3c7b73"/>
+      <stop offset=".78" stop-color="#7bb687"/><stop offset="1" stop-color="#b7bf7c"/>
+    </linearGradient>
+    <linearGradient id="jade" x1=".53" y1="0" x2=".34" y2="1">
+      <stop stop-color="#2e7e68"/><stop offset=".68" stop-color="#84c599"/><stop offset="1" stop-color="#b6d7a4"/>
+    </linearGradient>
+    <linearGradient id="lichen" x1=".71" y1=".17" x2=".29" y2=".91">
+      <stop stop-color="#67915e"/><stop offset=".67" stop-color="#afc984"/><stop offset="1" stop-color="#d3d69c"/>
+    </linearGradient>
+    <radialGradient id="head-light" cx=".38" cy=".25" r=".72">
+      <stop stop-color="#c2d897"/><stop offset=".43" stop-color="#8dbd86"/>
+      <stop offset="1" stop-color="#3b806f"/>
+    </radialGradient>
+    <filter id="granulation" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".53 .39" numOctaves="4" seed="19"/>
+      <feColorMatrix values="0 0 0 0 .10  0 0 0 0 .24  0 0 0 0 .20  0 .83 0 0 -.34"/>
+    </filter>
+  </defs>
+
+  <g id="leaf-shaped-fins" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="url(#green-fin)" stroke="#183f42">
+      <use href="#dorsal" stroke-width="3.7"/><use href="#tail" stroke-width="4.3"/>
+      <use href="#anal" stroke-width="3.25"/><use href="#belly-fin" stroke-width="3.5"/>
+    </g>
+    <path d="M151 70C159 62 169 52 173 38C162 46 158 58 151 70ZM155 78C165 74 175 73 179 68C173 68 165 69 158 72Z" fill="#bdd897" opacity=".67"/>
+    <path d="M134 80Q146 84 160 81Q151 86 137 84Z" fill="#1a5254" opacity=".8"/>
+    <g fill="none" stroke="#215858" stroke-width="1.4" opacity=".79">
+      <path d="M143 74C157 66 164 54 171 42M143 78C155 75 164 76 175 71M148 81Q158 81 165 77"/>
+      <path d="M49 50L53 40M59 48Q66 38 68 30M70 46Q79 34 85 28M81 46Q91 37 93 24M94 49Q100 39 100 31M103 52L104 44"/>
+      <path d="M73 119L76 109M79 117L85 109M86 115L92 109M113 99L121 99"/>
+    </g>
+    <path d="M50 43L53 42M59 39Q66 35 69 30M74 32Q87 26 92 22M96 26L101 26M158 56L168 43M72 119Q81 118 88 113" fill="none" stroke="#d3d69a" stroke-width="1.35" opacity=".78"/>
+  </g>
+
+  <g id="flank-paint">
+    <use href="#body" fill="url(#flank)" stroke="#18383f" stroke-width="4.7" stroke-linejoin="round"/>
+    <g clip-path="url(#body-clip)">
+      <path d="M13 67C40 36 74 38 90 48C109 58 121 68 136 69L117 72C110 70 102 69 95 63C80 52 59 52 46 56C33 61 24 65 13 67Z" fill="#21595a" opacity=".66"/>
+      <path d="M15 89C34 95 52 106 76 103C98 100 115 89 130 84L141 77C135 91 108 104 90 111C65 122 34 113 15 98Z" fill="#3f7470" opacity=".69"/>
+      <path d="M44 89C61 88 69 96 86 94C102 92 112 84 133 79C115 93 104 98 91 101C71 108 54 102 44 99Z" fill="#c5c990" opacity=".44"/>
+      <path d="M43 53Q62 46 79 51T108 64Q92 62 80 56T43 56Z" fill="#a3ba83" opacity=".39"/>
+    </g>
+    <g id="overlapping-scales" stroke="#2e665d" stroke-width="1.04" stroke-linejoin="round">
+      <path d="M59 57Q67 51 76 56Q77 65 68 71L59 69Q65 65 59 57Z" fill="#539c7d"/>
+      <path d="M73 57Q82 53 91 59Q92 67 83 72L73 69Q79 65 73 57Z" fill="url(#jade)"/>
+      <path d="M89 60Q96 57 104 64Q106 72 94 74L86 70Q92 68 89 60Z" fill="#68a883"/>
+      <path d="M102 65Q108 64 116 69Q118 76 108 78L100 74Q106 72 102 65Z" fill="url(#jade)"/>
+      <path d="M114 70Q121 68 128 74Q128 79 121 82L113 77Q117 76 114 70Z" fill="#7db187"/>
+      <path d="M62 69Q72 65 81 70Q80 79 73 83Q67 86 59 81Q63 76 62 69Z" fill="url(#jade)"/>
+      <path d="M77 72Q87 67 96 72Q95 81 87 85Q81 87 75 83Q80 79 77 72Z" fill="url(#lichen)"/>
+      <path d="M92 74Q103 71 108 76Q108 84 99 87Q93 89 88 84Q93 80 92 74Z" fill="url(#jade)"/>
+      <path d="M105 79Q114 75 120 79Q121 86 110 89L102 87Q108 84 105 79Z" fill="#79b68b"/>
+      <path d="M118 80Q124 76 133 77Q130 84 122 86L117 84Z" fill="#a3c88e"/>
+      <path d="M60 83Q69 78 77 84Q77 93 67 96Q62 97 55 93Q58 88 60 83Z" fill="url(#lichen)"/>
+      <path d="M73 86Q83 81 91 87Q90 96 82 99Q74 100 70 95Q75 92 73 86Z" fill="url(#jade)"/>
+      <path d="M88 88Q97 85 104 89Q101 98 94 100Q87 101 84 97Q90 94 88 88Z" fill="url(#lichen)"/>
+      <path d="M103 89Q111 88 115 89Q109 95 102 96L99 95Z" fill="#a7bd86"/>
+      <path d="M62 96Q69 94 77 98Q74 104 67 105Q60 106 55 102ZM79 99Q86 97 94 99Q89 104 82 105L75 105Z" fill="#98b284"/>
+    </g>
+    <g fill="none" stroke="#d9e7ad" stroke-linecap="round">
+      <path d="M66 65Q72 64 74 60M78 66Q84 66 87 61M108 73Q111 73 113 71M82 80Q89 79 92 75M95 83Q101 83 104 79M66 78Q73 77 76 73M113 85L118 82M63 92Q71 91 73 87M79 94Q84 94 88 89M91 96Q97 96 101 92M64 101Q68 102 72 99" stroke-width="1.47" opacity=".87"/>
+      <path d="M55 57L61 55M58 59L62 58M78 54L83 55M67 71L70 70M83 73L86 72M120 76L124 75M71 84L74 84M90 88L93 88" stroke-width=".87" opacity=".82"/>
+    </g>
+  </g>
+
+  <g id="cheek-and-eye" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 67C30 57 43 52 52 54C63 61 66 72 58 88C52 97 45 100 38 100Q26 96 23 88L27 83L16 80C12 76 18 71 22 67Z" fill="url(#head-light)"/>
+    <path d="M20 71C28 61 42 56 51 56C46 57 37 63 32 67Z" fill="#dce49d" opacity=".69"/>
+    <path d="M51 58C57 63 59 72 55 81C52 89 48 94 42 97" fill="none" stroke="#2c6457" stroke-width="2.4"/>
+    <path d="M54 57C61 63 62 75 58 81M54 88Q50 95 44 97" fill="none" stroke="#d0e0a0" stroke-width="1.68" opacity=".9"/>
+    <path d="M55 79C60 76 69 80 77 92C68 94 60 89 55 84Q53 82 55 79Z" fill="url(#green-fin)" stroke="#34665e" stroke-width="1.45"/>
+    <path d="M57 81Q65 82 72 89M60 84L67 88" fill="none" stroke="#d2d7a0" stroke-width="1.08" opacity=".87"/>
+    <path d="M16 81Q21 83 29 81M25 86L31 85" fill="none" stroke="#2b594e" stroke-width="1.5"/>
+    <ellipse cx="32.5" cy="71.7" rx="6.6" ry="6.2" fill="#274b41"/>
+    <ellipse cx="32.7" cy="71.4" rx="5.1" ry="4.64" fill="#ddcf85"/>
+    <ellipse cx="31.4" cy="71.2" rx="2.89" ry="3.53" fill="#153538"/>
+    <circle cx="30.7" cy="69.5" r="1.26" fill="#f5efc9"/>
+    <path d="M25 74Q27 79 32 79M35 63L39 62M43 69L46 68M41 78L46 77M34 89L37 90" fill="none" stroke="#dae1a6" stroke-width="1.31" opacity=".79"/>
+    <path d="M22 74L23 73M47 73L48 75M48 77L48 79M42 87L45 86" fill="none" stroke="#477e63" stroke-width="1.08"/>
+  </g>
+  <g id="paper-tooth" clip-path="url(#grain-clip)">
+    <rect x="12" y="17" width="173" height="109" filter="url(#granulation)" opacity=".91"/>
+  </g>
+</svg>

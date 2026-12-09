@@ -1,0 +1,10 @@
+{
+  "front": {"shoulder": [215, 176], "elbow": [230, 207], "grip": [251, 238], "note": "左手搭在轮圈，握点取轮圈上方的掌心。"},
+  "front-left": {"shoulder": [205, 170], "elbow": [224, 199], "grip": [239, 234]},
+  "left": {"shoulder": [182, 174], "elbow": [192, 204], "grip": [164, 232]},
+  "back-left": {"shoulder": [158, 175], "elbow": [150, 202], "grip": [125, 230]},
+  "back": {"shoulder": [132, 180], "elbow": [116, 205], "grip": [101, 229], "note": "左肩部分在头发和推把后，左掌可见。"},
+  "back-right": {"shoulder": [197, 172], "elbow": [207, 210], "grip": [229, 242], "note": "取可见右手。"},
+  "right": {"shoulder": [157, 172], "elbow": [150, 208], "grip": [161, 249], "note": "取可见右手。"},
+  "front-right": {"shoulder": [207, 176], "elbow": [219, 210], "grip": [230, 234], "note": "取远侧左手，掌心在裙边上方，避开近侧轮圈。"}
+}

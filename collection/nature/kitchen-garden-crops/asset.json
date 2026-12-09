@@ -1,0 +1,429 @@
+{
+  "id": "kitchen-garden-crops",
+  "title": "浮岛小镇 · 田间作物",
+  "summary": "胡萝卜、小麦、红白萝卜从种子到收获物的原创绘画，配共用落地点的斜俯视地块和独立透明贴图。",
+  "tags": [
+    "floating-isle-town",
+    "crops",
+    "soil",
+    "game-sprites",
+    "svg"
+  ],
+  "preview": "previews/contact-sheet.png",
+  "files": {
+    "notes": "README.md",
+    "exporter": "export.py",
+    "contact-sheet": "previews/contact-sheet.png",
+    "ui-size": "previews/ui-size.png",
+    "placement-guide": "previews/placement-guide.png",
+    "soil_plot-source": "source/soil_plot.svg",
+    "soil_plot-png": "exports/soil_plot.png",
+    "carrot_seed-source": "source/carrot_seed.svg",
+    "carrot_seed-png": "exports/carrot_seed.png",
+    "carrot_sprout-source": "source/carrot_sprout.svg",
+    "carrot_sprout-png": "exports/carrot_sprout.png",
+    "carrot_growing-source": "source/carrot_growing.svg",
+    "carrot_growing-png": "exports/carrot_growing.png",
+    "carrot_mature-source": "source/carrot_mature.svg",
+    "carrot_mature-png": "exports/carrot_mature.png",
+    "carrot_harvest-source": "source/carrot_harvest.svg",
+    "carrot_harvest-png": "exports/carrot_harvest.png",
+    "wheat_seed-source": "source/wheat_seed.svg",
+    "wheat_seed-png": "exports/wheat_seed.png",
+    "wheat_sprout-source": "source/wheat_sprout.svg",
+    "wheat_sprout-png": "exports/wheat_sprout.png",
+    "wheat_growing-source": "source/wheat_growing.svg",
+    "wheat_growing-png": "exports/wheat_growing.png",
+    "wheat_mature-source": "source/wheat_mature.svg",
+    "wheat_mature-png": "exports/wheat_mature.png",
+    "wheat_harvest-source": "source/wheat_harvest.svg",
+    "wheat_harvest-png": "exports/wheat_harvest.png",
+    "radish_seed-source": "source/radish_seed.svg",
+    "radish_seed-png": "exports/radish_seed.png",
+    "radish_sprout-source": "source/radish_sprout.svg",
+    "radish_sprout-png": "exports/radish_sprout.png",
+    "radish_growing-source": "source/radish_growing.svg",
+    "radish_growing-png": "exports/radish_growing.png",
+    "radish_mature-source": "source/radish_mature.svg",
+    "radish_mature-png": "exports/radish_mature.png",
+    "radish_harvest-source": "source/radish_harvest.svg",
+    "radish_harvest-png": "exports/radish_harvest.png"
+  },
+  "rights": {
+    "status": "unspecified",
+    "note": "为浮岛小镇原创绘制。公开再授权由项目维护者确认。"
+  },
+  "provenance": {
+    "source": "浮岛小镇 · 田间作物绘制",
+    "date": "2026-12-09",
+    "note": "作物、地块与摆放示意均取自本次原创绘画。源图包含可编辑路径、渐变、裁切和笔触。"
+  },
+  "gameExport": {
+    "format": "PNG RGBA8",
+    "canvasPx": [
+      192,
+      160
+    ],
+    "pixelOrigin": "top-left",
+    "groundAnchorPx": [
+      96,
+      112
+    ],
+    "godotDirectory": "res://assets/crops",
+    "godotImport": {
+      "compression": "lossless",
+      "mipmaps": true,
+      "fixAlphaBorder": true,
+      "premultiplyAlpha": false
+    },
+    "plot": "soil_plot",
+    "stageOrder": [
+      "seed",
+      "sprout",
+      "growing",
+      "mature",
+      "harvest"
+    ],
+    "species": {
+      "carrot": {
+        "title": "胡萝卜",
+        "stages": {
+          "seed": "carrot_seed",
+          "sprout": "carrot_sprout",
+          "growing": "carrot_growing",
+          "mature": "carrot_mature",
+          "harvest": "carrot_harvest"
+        }
+      },
+      "wheat": {
+        "title": "小麦",
+        "stages": {
+          "seed": "wheat_seed",
+          "sprout": "wheat_sprout",
+          "growing": "wheat_growing",
+          "mature": "wheat_mature",
+          "harvest": "wheat_harvest"
+        }
+      },
+      "radish": {
+        "title": "红白萝卜",
+        "stages": {
+          "seed": "radish_seed",
+          "sprout": "radish_sprout",
+          "growing": "radish_growing",
+          "mature": "radish_mature",
+          "harvest": "radish_harvest"
+        }
+      }
+    },
+    "validationSizesPx": {
+      "fieldTiles": [
+        [
+          72,
+          60
+        ],
+        [
+          48,
+          40
+        ],
+        [
+          32,
+          27
+        ]
+      ],
+      "harvestSlots": [
+        [
+          46,
+          34
+        ],
+        [
+          42,
+          30
+        ],
+        [
+          32,
+          32
+        ]
+      ]
+    },
+    "sprites": {
+      "soil_plot": {
+        "title": "斜俯视耕地",
+        "source": "source/soil_plot.svg",
+        "png": "exports/soil_plot.png",
+        "godotPath": "res://assets/crops/soil_plot.png",
+        "contentBoundsPx": [
+          6,
+          62,
+          183,
+          94
+        ],
+        "sha256": "ec10563a368c29d0ce2ca6678261c79213b48093d5f27094f25d93897f6d7b5b",
+        "groundAnchorPx": [
+          96,
+          112
+        ]
+      },
+      "carrot_seed": {
+        "title": "胡萝卜 · 种子",
+        "source": "source/carrot_seed.svg",
+        "png": "exports/carrot_seed.png",
+        "godotPath": "res://assets/crops/carrot_seed.png",
+        "contentBoundsPx": [
+          70,
+          96,
+          54,
+          29
+        ],
+        "sha256": "d1399ef98cef92b830a8b66c5eebdc08129061cadae6fa7e4fded3170cb4629c",
+        "groundAnchorPx": [
+          96,
+          112
+        ]
+      },
+      "carrot_sprout": {
+        "title": "胡萝卜 · 幼苗",
+        "source": "source/carrot_sprout.svg",
+        "png": "exports/carrot_sprout.png",
+        "godotPath": "res://assets/crops/carrot_sprout.png",
+        "contentBoundsPx": [
+          66,
+          66,
+          58,
+          53
+        ],
+        "sha256": "779a0f4c5116b73755cb1ce87734c1147cac7597a63cdf79e2c5fb13ce6508ef",
+        "groundAnchorPx": [
+          96,
+          112
+        ]
+      },
+      "carrot_growing": {
+        "title": "胡萝卜 · 生长",
+        "source": "source/carrot_growing.svg",
+        "png": "exports/carrot_growing.png",
+        "godotPath": "res://assets/crops/carrot_growing.png",
+        "contentBoundsPx": [
+          50,
+          39,
+          90,
+          80
+        ],
+        "sha256": "85931e8738659ef00e6db0519aea4bb834d8ee6d4149851b748c03da039a4b9c",
+        "groundAnchorPx": [
+          96,
+          112
+        ]
+      },
+      "carrot_mature": {
+        "title": "胡萝卜 · 成熟",
+        "source": "source/carrot_mature.svg",
+        "png": "exports/carrot_mature.png",
+        "godotPath": "res://assets/crops/carrot_mature.png",
+        "contentBoundsPx": [
+          27,
+          14,
+          143,
+          107
+        ],
+        "sha256": "104cb52b2d86376d0f88299cd4f49b3201d61265b1e26a8346b79ea05f63534d",
+        "groundAnchorPx": [
+          96,
+          112
+        ]
+      },
+      "carrot_harvest": {
+        "title": "胡萝卜 · 收获物",
+        "source": "source/carrot_harvest.svg",
+        "png": "exports/carrot_harvest.png",
+        "godotPath": "res://assets/crops/carrot_harvest.png",
+        "contentBoundsPx": [
+          31,
+          7,
+          119,
+          147
+        ],
+        "sha256": "dfec844d08f41314031382df2d60c2625f52e80da5778673a16749256623a06d",
+        "gripPx": [
+          72,
+          51
+        ]
+      },
+      "wheat_seed": {
+        "title": "小麦 · 种子",
+        "source": "source/wheat_seed.svg",
+        "png": "exports/wheat_seed.png",
+        "godotPath": "res://assets/crops/wheat_seed.png",
+        "contentBoundsPx": [
+          70,
+          93,
+          52,
+          33
+        ],
+        "sha256": "3421f64ccb15cadf0413e2e924d840c86ca7efb50b9bd49058f5ef69afa19456",
+        "groundAnchorPx": [
+          96,
+          112
+        ]
+      },
+      "wheat_sprout": {
+        "title": "小麦 · 幼苗",
+        "source": "source/wheat_sprout.svg",
+        "png": "exports/wheat_sprout.png",
+        "godotPath": "res://assets/crops/wheat_sprout.png",
+        "contentBoundsPx": [
+          70,
+          56,
+          48,
+          63
+        ],
+        "sha256": "662d885c07c2a8b0259ed54bcdeaaa8bf212e7ab390ed9bd26dc11ddabb24f31",
+        "groundAnchorPx": [
+          96,
+          112
+        ]
+      },
+      "wheat_growing": {
+        "title": "小麦 · 生长",
+        "source": "source/wheat_growing.svg",
+        "png": "exports/wheat_growing.png",
+        "godotPath": "res://assets/crops/wheat_growing.png",
+        "contentBoundsPx": [
+          45,
+          19,
+          96,
+          100
+        ],
+        "sha256": "ffb6a06f66fbcc800bd0979e17f62adf80f5e99d2d4adfb3a2ef41cf89e4ca40",
+        "groundAnchorPx": [
+          96,
+          112
+        ]
+      },
+      "wheat_mature": {
+        "title": "小麦 · 成熟",
+        "source": "source/wheat_mature.svg",
+        "png": "exports/wheat_mature.png",
+        "godotPath": "res://assets/crops/wheat_mature.png",
+        "contentBoundsPx": [
+          33,
+          9,
+          131,
+          110
+        ],
+        "sha256": "9a2af945944f8ad85f6f7373e3720ec0091e3de9bd047125d917f665633c1cef",
+        "groundAnchorPx": [
+          96,
+          112
+        ]
+      },
+      "wheat_harvest": {
+        "title": "小麦 · 收获物",
+        "source": "source/wheat_harvest.svg",
+        "png": "exports/wheat_harvest.png",
+        "godotPath": "res://assets/crops/wheat_harvest.png",
+        "contentBoundsPx": [
+          35,
+          19,
+          135,
+          132
+        ],
+        "sha256": "4424939330f191114cf0df34af35673dc196965fa5601d74a07f74a663913d82",
+        "gripPx": [
+          67,
+          113
+        ]
+      },
+      "radish_seed": {
+        "title": "红白萝卜 · 种子",
+        "source": "source/radish_seed.svg",
+        "png": "exports/radish_seed.png",
+        "godotPath": "res://assets/crops/radish_seed.png",
+        "contentBoundsPx": [
+          72,
+          96,
+          54,
+          29
+        ],
+        "sha256": "9130e078fd9d201901e14def7853cb56e0dc87285e8d37e0adf95a7a3c735582",
+        "groundAnchorPx": [
+          96,
+          112
+        ]
+      },
+      "radish_sprout": {
+        "title": "红白萝卜 · 幼苗",
+        "source": "source/radish_sprout.svg",
+        "png": "exports/radish_sprout.png",
+        "godotPath": "res://assets/crops/radish_sprout.png",
+        "contentBoundsPx": [
+          57,
+          64,
+          78,
+          55
+        ],
+        "sha256": "474ebc495d494ff3a9f45c4e61956563095a39647c2b16ab552344d26c2604e0",
+        "groundAnchorPx": [
+          96,
+          112
+        ]
+      },
+      "radish_growing": {
+        "title": "红白萝卜 · 生长",
+        "source": "source/radish_growing.svg",
+        "png": "exports/radish_growing.png",
+        "godotPath": "res://assets/crops/radish_growing.png",
+        "contentBoundsPx": [
+          30,
+          40,
+          132,
+          80
+        ],
+        "sha256": "952c8a414df2ef77c0fee10d4cdb53b05865f9fc51a6efa80b4f972cbc1b6023",
+        "groundAnchorPx": [
+          96,
+          112
+        ]
+      },
+      "radish_mature": {
+        "title": "红白萝卜 · 成熟",
+        "source": "source/radish_mature.svg",
+        "png": "exports/radish_mature.png",
+        "godotPath": "res://assets/crops/radish_mature.png",
+        "contentBoundsPx": [
+          19,
+          14,
+          158,
+          109
+        ],
+        "sha256": "8294d2505e5081f02fdb2fc0d434f757500bc584573e33e647a286cc34020b2d",
+        "groundAnchorPx": [
+          96,
+          112
+        ]
+      },
+      "radish_harvest": {
+        "title": "红白萝卜 · 收获物",
+        "source": "source/radish_harvest.svg",
+        "png": "exports/radish_harvest.png",
+        "godotPath": "res://assets/crops/radish_harvest.png",
+        "contentBoundsPx": [
+          36,
+          8,
+          102,
+          145
+        ],
+        "sha256": "8be0ad7b7754fea93acac7464a6f057978a45d87e3bcd0dd8dfeed6d0edc1639",
+        "gripPx": [
+          84,
+          49
+        ]
+      }
+    }
+  },
+  "previewChecksums": {
+    "previews/contact-sheet.png": "0069c7d9c76257bb1ffef01db8d179014e48fdfbe4cee668fc7b8879eb2ce382",
+    "previews/placement-guide.png": "ba1ce5b01d71f4283bdf05a15d8550b5d3cd4b9c61b92924e6707220baa11880",
+    "previews/ui-size.png": "6776dfb7eecd1f7f56016e0e26a2123ae1ec4adcaca91f18d32c2d53f8ced0c7"
+  }
+}

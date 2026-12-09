@@ -1,0 +1,10 @@
+{
+  "front": {"shoulder": [242, 274], "elbow": [219, 302], "grip": [200, 323]},
+  "front-left": {"shoulder": [243, 273], "elbow": [233, 302], "grip": [222, 323]},
+  "left": {"shoulder": [286, 272], "elbow": [286, 305], "grip": [285, 333]},
+  "back-left": {"shoulder": [223, 276], "elbow": [208, 305], "grip": [191, 329]},
+  "back": {"shoulder": [331, 272], "elbow": [352, 303], "grip": [364, 325], "occluded": true, "note": "Right hand fully behind hair; inferred from the torso and neighboring views."},
+  "back-right": {"shoulder": [337, 279], "elbow": [354, 302], "grip": [373, 325]},
+  "right": {"shoulder": [273, 277], "elbow": [264, 311], "grip": [259, 350]},
+  "front-right": {"shoulder": [235, 283], "elbow": [216, 310], "grip": [196, 331]}
+}

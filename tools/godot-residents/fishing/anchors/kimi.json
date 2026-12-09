@@ -1,0 +1,10 @@
+{
+  "front": {"shoulder": [244, 262], "elbow": [220, 301], "grip": [200, 323]},
+  "front-left": {"shoulder": [242, 266], "elbow": [224, 295], "grip": [211, 319]},
+  "left": {"shoulder": [287, 268], "elbow": [286, 309], "grip": [283, 341]},
+  "back-left": {"shoulder": [232, 268], "elbow": [212, 299], "grip": [194, 323]},
+  "back": {"shoulder": [327, 264], "elbow": [349, 299], "grip": [367, 330]},
+  "back-right": {"shoulder": [324, 266], "elbow": [341, 301], "grip": [351, 326]},
+  "right": {"shoulder": [273, 268], "elbow": [275, 309], "grip": [279, 341]},
+  "front-right": {"shoulder": [246, 269], "elbow": [232, 306], "grip": [222, 331]}
+}

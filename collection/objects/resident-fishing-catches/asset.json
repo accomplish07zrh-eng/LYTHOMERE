@@ -1,0 +1,42 @@
+{
+  "id": "resident-fishing-catches",
+  "title": "浮岛小镇 · 渔获图标",
+  "summary": "小银鱼、青鳞、浮岛鲈、月光鲤和旧靴子。五枚原创渔获图标，含分层 SVG 源图、透明 PNG、游戏尺寸接触表与 32 像素预览。",
+  "tags": ["floating-isle-town", "fishing", "game-icons", "svg"],
+  "preview": "previews/contact-sheet.png",
+  "files": {
+    "notes": "README.md",
+    "exporter": "export.py",
+    "checksums": "SHA256SUMS.txt",
+    "silver-minnow-source": "source/silver_minnow.svg",
+    "green-scale-source": "source/green_scale.svg",
+    "floating-perch-source": "source/floating_perch.svg",
+    "moonlight-carp-source": "source/moonlight_carp.svg",
+    "old-boot-source": "source/old_boot.svg",
+    "silver-minnow-game": "exports/silver_minnow.png",
+    "green-scale-game": "exports/green_scale.png",
+    "floating-perch-game": "exports/floating_perch.png",
+    "moonlight-carp-game": "exports/moonlight_carp.png",
+    "old-boot-game": "exports/old_boot.png",
+    "contact-sheet": "previews/contact-sheet.png",
+    "preview-32px": "previews/preview-32px.png"
+  },
+  "rights": {
+    "status": "unspecified",
+    "note": "为浮岛小镇项目创作。公开再授权由项目维护者确认。"
+  },
+  "provenance": {
+    "source": "浮岛小镇 · 渔获绘制",
+    "date": "2026-12-09",
+    "note": "原创贝塞尔轮廓、渐变色洗、逐片鳞纹、手绘笔痕和固定种子的颗粒纹理。图形与纹理均为本次创作，可在 SVG 中独立编辑。用本机 Chromium 和 Pillow 导出。"
+  },
+  "gameExport": {
+    "format": "PNG RGBA8",
+    "canvasPx": [192, 144],
+    "godotDirectory": "res://assets/fish",
+    "resultSlotPx": [46, 34],
+    "catchCardSlotPx": [42, 30],
+    "previewTilePx": [32, 32],
+    "assetKeys": ["silver_minnow", "green_scale", "floating_perch", "moonlight_carp", "old_boot"]
+  }
+}

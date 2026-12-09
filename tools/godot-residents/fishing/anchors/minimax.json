@@ -1,0 +1,10 @@
+{
+  "front": {"shoulder": [236, 257], "elbow": [208, 287], "grip": [187, 308]},
+  "front-left": {"shoulder": [244, 258], "elbow": [227, 288], "grip": [217, 312], "note": "取远侧右手，避开左手旁的场记板。"},
+  "left": {"shoulder": [296, 260], "elbow": [295, 294], "grip": [299, 326], "note": "取可见左手，掌心在场记板前方。"},
+  "back-left": {"shoulder": [313, 264], "elbow": [335, 291], "grip": [345, 317], "note": "取画面右侧的右手，避开另一侧的随身包。"},
+  "back": {"shoulder": [329, 258], "elbow": [352, 287], "grip": [377, 308]},
+  "back-right": {"shoulder": [305, 258], "elbow": [333, 288], "grip": [354, 314]},
+  "right": {"shoulder": [275, 262], "elbow": [278, 299], "grip": [279, 332]},
+  "front-right": {"shoulder": [230, 262], "elbow": [204, 291], "grip": [188, 316]}
+}

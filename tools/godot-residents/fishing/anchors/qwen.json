@@ -1,0 +1,10 @@
+{
+  "front": {"shoulder": [242, 271], "elbow": [217, 301], "grip": [191, 327]},
+  "front-left": {"shoulder": [298, 274], "elbow": [301, 306], "grip": [303, 337], "note": "Both hands carry props. Grip on the lantern-hand fingers beside the loop."},
+  "left": {"shoulder": [281, 276], "elbow": [279, 307], "grip": [279, 335], "note": "Both hands carry props. Grip on the lantern-hand fingers beside the loop."},
+  "back-left": {"shoulder": [219, 270], "elbow": [204, 297], "grip": [184, 313], "note": "Grip on exposed fingers to the side of the lantern loop."},
+  "back": {"shoulder": [324, 273], "elbow": [344, 305], "grip": [356, 334], "note": "Right fingers visible through hair, outside the lantern loop."},
+  "back-right": {"shoulder": [337, 272], "elbow": [357, 296], "grip": [381, 313], "note": "Exposed fingers below the fan and beside the lantern loop."},
+  "right": {"shoulder": [268, 271], "elbow": [263, 308], "grip": [264, 333], "note": "The near hand holds the lowered fan. Grip on exposed knuckles above its pivot."},
+  "front-right": {"shoulder": [241, 273], "elbow": [218, 306], "grip": [203, 331]}
+}

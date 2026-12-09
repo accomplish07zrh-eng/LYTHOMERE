@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="160" viewBox="0 0 192 160">
+<title>小麦 · 幼苗</title>
+<desc>纤细直立的三根麦叶。</desc>
+<defs>
+<linearGradient id="leaf-light" x1="0%" y1="0%" x2="82%" y2="100%"><stop offset="0.000" stop-color="#d0d48a"/><stop offset="0.500" stop-color="#83aa67"/><stop offset="1.000" stop-color="#4c8054"/></linearGradient>
+<linearGradient id="leaf-warm" x1="0%" y1="5%" x2="90%" y2="100%"><stop offset="0.000" stop-color="#adc370"/><stop offset="0.500" stop-color="#6b9752"/><stop offset="1.000" stop-color="#395f49"/></linearGradient>
+<linearGradient id="leaf-cool" x1="10%" y1="25%" x2="90%" y2="100%"><stop offset="0.000" stop-color="#93ac69"/><stop offset="0.500" stop-color="#538858"/><stop offset="1.000" stop-color="#305c4b"/></linearGradient>
+<linearGradient id="sap" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0.000" stop-color="#d4d187"/><stop offset="0.500" stop-color="#90aa63"/><stop offset="1.000" stop-color="#538151"/></linearGradient>
+<linearGradient id="kernel" x1="8%" y1="0%" x2="90%" y2="100%"><stop offset="0.000" stop-color="#f8dfa2"/><stop offset="0.500" stop-color="#d8a867"/><stop offset="1.000" stop-color="#a66d43"/></linearGradient>
+<linearGradient id="kernel-light" x1="0%" y1="0%" x2="85%" y2="100%"><stop offset="0.000" stop-color="#fff0be"/><stop offset="0.500" stop-color="#ebc578"/><stop offset="1.000" stop-color="#b7834c"/></linearGradient>
+<linearGradient id="ear-green" x1="0%" y1="0%" x2="72%" y2="100%"><stop offset="0.000" stop-color="#e3d98e"/><stop offset="0.500" stop-color="#b2b475"/><stop offset="1.000" stop-color="#769359"/></linearGradient>
+<linearGradient id="ear-gold" x1="0%" y1="0%" x2="91%" y2="100%"><stop offset="0.000" stop-color="#ffe7a2"/><stop offset="0.500" stop-color="#e8b763"/><stop offset="1.000" stop-color="#b68047"/></linearGradient>
+<linearGradient id="ear-bronze" x1="6%" y1="0%" x2="92%" y2="100%"><stop offset="0.000" stop-color="#edc579"/><stop offset="0.500" stop-color="#c48d4e"/><stop offset="1.000" stop-color="#97623f"/></linearGradient>
+<linearGradient id="straw" x1="6%" y1="0%" x2="85%" y2="100%"><stop offset="0.000" stop-color="#f3db93"/><stop offset="0.500" stop-color="#dcbb71"/><stop offset="1.000" stop-color="#9a7c4b"/></linearGradient>
+</defs>
+<g stroke-linecap="round" stroke-linejoin="round">
+<g id="contact-shadow">
+<ellipse cx="96" cy="113" rx="11" ry="3.8" fill="#40342a" opacity="0.21"/>
+<ellipse cx="96" cy="112.45" rx="7.92" ry="2.75" fill="#47372a" opacity="0.21"/>
+</g>
+<g id="young-wheat-blades">
+<g id="side-blade" transform="translate(97 112) rotate(-14) scale(0.84)">
+<path d="M0 1 C2-15 16-23 29-31 C27-22 18-16 12-11 Q7-7 0 1Z" fill="url(#leaf-warm)" stroke="#395b44" stroke-width="1.45"/>
+<path d="M27-29Q10-18 0-1" fill="none" stroke="#d5db96" stroke-width="1.1" opacity="0.72"/>
+</g>
+<g id="first-blade" transform="translate(95 112) rotate(2) scale(0.84)">
+<path d="M0 1 C-7-17-18-31-25-56 C-14-50-1-20 0 1Z" fill="url(#leaf-cool)" stroke="#395b44" stroke-width="1.45"/>
+<path d="M-23-52Q-17-32-2-6" fill="none" stroke="#d5db96" stroke-width="1.1" opacity="0.72"/>
+</g>
+<g id="center-blade" transform="translate(97 113) rotate(0) scale(0.87)">
+<path d="M0 1 Q-6-16-4-34 Q-1-49 5-62 Q7-50 4-33 Q0-11 0 1Z" fill="url(#leaf-light)" stroke="#395b44" stroke-width="1.45"/>
+<path d="M4-56Q-3-34 0-2" fill="none" stroke="#d5db96" stroke-width="1.1" opacity="0.72"/>
+</g>
+<g id="short-blade" transform="translate(94 113) rotate(-8) scale(0.55)">
+<path d="M0 1 C-2-10-12-27-33-36 Q-29-29-23-23 Q-8-13 0 1Z" fill="url(#leaf-warm)" stroke="#395b44" stroke-width="1.45"/>
+<path d="M-31-34Q-12-23 0-1" fill="none" stroke="#d5db96" stroke-width="1.1" opacity="0.72"/>
+</g>
+</g>
+</g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="160" viewBox="0 0 192 160">
+<title>胡萝卜 · 幼苗</title>
+<desc>两片子叶中间长出第一片真叶。</desc>
+<defs>
+<linearGradient id="leaf-light" x1="0%" y1="0%" x2="82%" y2="100%"><stop offset="0.000" stop-color="#d0d48a"/><stop offset="0.500" stop-color="#83aa67"/><stop offset="1.000" stop-color="#4c8054"/></linearGradient>
+<linearGradient id="leaf-warm" x1="0%" y1="5%" x2="90%" y2="100%"><stop offset="0.000" stop-color="#adc370"/><stop offset="0.500" stop-color="#6b9752"/><stop offset="1.000" stop-color="#395f49"/></linearGradient>
+<linearGradient id="leaf-cool" x1="10%" y1="25%" x2="90%" y2="100%"><stop offset="0.000" stop-color="#93ac69"/><stop offset="0.500" stop-color="#538858"/><stop offset="1.000" stop-color="#305c4b"/></linearGradient>
+<linearGradient id="sap" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0.000" stop-color="#d4d187"/><stop offset="0.500" stop-color="#90aa63"/><stop offset="1.000" stop-color="#538151"/></linearGradient>
+</defs>
+<g stroke-linecap="round" stroke-linejoin="round">
+<g id="contact-shadow">
+<ellipse cx="96" cy="113" rx="12" ry="3.8" fill="#40342a" opacity="0.21"/>
+<ellipse cx="96" cy="112.45" rx="8.64" ry="2.75" fill="#47372a" opacity="0.21"/>
+</g>
+<g id="cotyledons" transform="translate(96 112) scale(1.03)">
+<path d="M0 2Q2-6 0-14 T1-30 M0-10Q-5-17-17-22 M0-13Q7-23 18-26" fill="none" stroke="#3d704f" stroke-width="4"/>
+<path d="M-2-13C-10-12-23-17-26-29 C-14-31-3-26-2-13Z" fill="url(#leaf-warm)" stroke="#2e5748" stroke-width="1.65"/>
+<path d="M2-16C0-25 11-38 24-39 C26-27 12-18 2-16Z" fill="url(#leaf-light)" stroke="#2e5748" stroke-width="1.6"/>
+<path d="M1-17Q-8-25-4-32 L-1-30 Q-3-37 0-41 Q5-37 5-31 L8-34 Q10-25 1-17Z" fill="url(#leaf-cool)" stroke="#2e5748" stroke-width="1.5"/>
+<path d="M-23-27q12 4 20 13m24-22Q10-29 3-18 M0-18l1-16m-1 20 1 14" fill="none" stroke="#d6d794" stroke-width="1.25" opacity="0.73"/>
+<path d="M-20-28q4 1 7 3m28-10 4-2" fill="none" stroke="#f4e1a7" stroke-width="0.76" opacity="0.79"/>
+</g>
+</g>
+</svg>

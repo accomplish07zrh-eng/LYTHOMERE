@@ -6,3 +6,9 @@ collection/characters/**/runtime/*.json text eol=lf
 *.ora binary
 *.webp binary
 *.bin binary
+
+# Retain the calibration bytes embedded in each reproducible artist ZIP.
+tools/godot-residents/fishing/anchors/*.json text eol=lf
+tools/godot-residents/fishing/anchors/doubao.json text eol=crlf
+tools/godot-residents/fishing/anchors/whale-maid.json text eol=crlf
+collection/nature/kitchen-garden-crops/source/*.svg text eol=lf
