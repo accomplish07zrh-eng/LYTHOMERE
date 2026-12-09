@@ -117,7 +117,11 @@ def render_view(args):
         if group == "farm":
             definitions.clear()
         definitions.update(fieldwork.ACTIONS)
+    selected_actions = selection[1] if len(selection) > 1 else None
     for action, (count, _) in definitions.items():
+        if selected_actions and action not in selected_actions:
+            continue
+        art.work_action = action
         dest = out / "runtime" / "clips" / actor / action / view
         port = out / "sequences" / actor / action / view
         if (dest / "clip.json").is_file() and (port / "sequence.json").is_file():
@@ -133,6 +137,11 @@ def render_view(args):
         for i in range(count):
             if action in ACTIONS:
                 pose, breath, ms = sample(action, i, style)
+                if actor == "mistral" and view == "back":
+                    # The basket sits under the palm. Rest the wrist outside its rim.
+                    pose = pose.copy()
+                    pose[2] += .045
+                    pose[3] += .029
                 blink = (
                     {13: 0.25, 14: 1.0, 15: 0.28}.get(i, 0)
                     if action == "fishing-wait"
@@ -209,12 +218,18 @@ def main():
     ap.add_argument("--group", choices=("fishing", "farm", "both"), default="both")
     ap.add_argument("--actors", nargs="+")
     ap.add_argument("--views", nargs="+", choices=DIRECTIONS, default=list(DIRECTIONS))
+    ap.add_argument("--actions", nargs="+", help="Bake only these actions from the selected group")
     ap.add_argument("--workers", type=int, default=4)
     args = ap.parse_args()
+    if args.actions:
+        import fieldwork
+        available = {**ACTIONS, **fieldwork.ACTIONS} if args.group == "both" else ACTIONS if args.group == "fishing" else fieldwork.ACTIONS
+        if set(args.actions) - available.keys():
+            ap.error("--actions must belong to the selected --group")
     actors = args.actors or sorted(p.stem for p in (HERE / "anchors").glob("*.json"))
     args.out.mkdir(parents=True, exist_ok=True)
     jobs = [
-        (args.masters, args.godot, args.out, a, v, args.group)
+        (args.masters, args.godot, args.out, a, v, args.group, args.actions)
         for a in actors
         for v in args.views
     ]

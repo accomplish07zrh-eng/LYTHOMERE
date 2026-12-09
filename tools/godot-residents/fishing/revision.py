@@ -5,9 +5,9 @@ actor/action/direction keys (repeatable), or --list-a / --list-b text files,
 one key per line. All candidates live under work/revision2-exports/ready.
 """
 import argparse
-from collections import Counter
 import json
 from pathlib import Path
+import re
 import shutil
 import subprocess
 import sys
@@ -17,13 +17,13 @@ from zipfile import ZipFile
 import install
 import package_work as packages
 from revision_files import Changes, file_hash, write_json, switch
+from revision_town import TIERS, town_packs
 
 read = install.document
 require = install.require
 HERE = Path(__file__).resolve().parent
 CATALOG = HERE.parents[2]
 COLLECTION = Path('collection/characters/resident-river-and-field')
-TIERS = {'low': 'resident-runtime-web', 'medium': 'resident-runtime-web-medium', 'high': 'resident-runtime-web-high'}
 
 
 def review_keys(release):
@@ -63,7 +63,9 @@ def confirmed(release, group_a, group_b):
             require(key not in owners, f'{name} was assigned twice ({owners.get(key)} and {team})')
             owners[key] = team
     expected = review_keys(release)
-    require(expected and set(owners) == expected,
+    linked = {(actor, companion, view) for actor, action, view in expected
+              if action in install.FISHING_ACTIONS for companion in install.FISHING_ACTIONS}
+    require(expected and expected <= set(owners) <= expected | linked,
             f'Confirmed keys differ from the review: missing={sorted(expected - owners.keys())}, extra={sorted(owners.keys() - expected)}')
     return owners
 
@@ -78,7 +80,7 @@ def named_files(root, key):
     require([f['file'] for f in meta['frames']] == [n.as_posix() for n in names], f'Invalid sequence members: {leaf}')
     require(meta['sheet']['file'] == 'sheet.png' and meta['preview'] == 'preview.png', f'Invalid preview paths: {leaf}')
     atlases = [p['file'] for p in clip['atlases']]
-    require(atlases and len(atlases) == len(set(atlases)) and all(packages.re.fullmatch(r'atlas-[A-Za-z0-9_-]+\.webp', n) for n in atlases), f'Invalid atlas names: {leaf}')
+    require(atlases and len(atlases) == len(set(atlases)) and all(re.fullmatch(r'atlas-[A-Za-z0-9_-]+\.webp', n) for n in atlases), f'Invalid atlas names: {leaf}')
     return {seq / n for n in ['sequence.json', 'sheet.png', 'preview.png', *names]} | {run / n for n in ['clip.json', *atlases]}
 
 
@@ -113,6 +115,18 @@ def copy_selection(release, ready, owners, changes):
             changes.add('release', rel, rel if rel in new else None)
         results['/'.join(key)] = {'team': team, 'source_atlases': old_pages, 'revised_atlases': new_pages,
                                   'checks': detail['checks'], 'frames': detail['metrics']['frames']}
+    # A revised wrist can match every frame locally yet jump when the next clip starts.
+    for actor, view in {(actor, view) for actor, action, view in owners if action in install.FISHING_ACTIONS}:
+        endpoints = {}
+        for action in install.FISHING_ACTIONS:
+            clip, _, _ = verify_clip(ready, (actor, action, view), lambda action, count: ())
+            endpoints[action] = clip['evidence']
+        for first, edge, second in [('fishing-cast', 'end', 'fishing-wait'),
+                                    ('fishing-wait', 'start', 'fishing-reel'),
+                                    ('fishing-reel', 'end', 'fishing-cast')]:
+            for channel in ('pose', 'tip'):
+                require(endpoints[first][channel + '_' + edge] == endpoints[second][channel + '_start'],
+                        f'Fishing transition mismatch: {actor}/{view} {first} to {second} ({channel})')
     return results
 
 
@@ -169,6 +183,14 @@ def build_packages(release, ready, owners, changes, workers):
     handoff = ready / 'handoff'
     subprocess.run([sys.executable, '-B', str(release / 'handoff/build_handoff.py'), '--packages', str(new),
                     '--output', str(handoff), '--workers', str(min(workers, 3)), '--frozen-runtime', str(ready / 'runtime')], check=True)
+    # Keep the production tools in the handoff aligned with the revised pixels.
+    tool_name = 'resident-work-tools.zip'
+    with ZipFile(release / 'handoff' / tool_name) as original, ZipFile(handoff / tool_name, 'w') as updated:
+        names = set(original.namelist()) | {p.relative_to(CATALOG).as_posix() for p in HERE.glob('*.py')}
+        for name in sorted(names):
+            source = CATALOG / name
+            data = source.read_bytes() if name.startswith(('tools/', 'collection/')) else original.read(name)
+            packages.write_member(updated, name, data)
     previous_sums = checksum_entries(release / 'handoff/SHA256SUMS.txt')
     for name, previous in previous_sums.items():
         old_file = release / 'handoff' / name
@@ -180,3 +202,80 @@ def build_packages(release, ready, owners, changes, workers):
         rel = Path('handoff', name)
         changes.add('release', rel, rel)
     return rebuilt
+
+
+def prepare(release, town, out, owners, workers):
+    roots = {'town': town, 'art': CATALOG, 'release': release}
+    target = out / 'ready'
+    require(not target.exists(), f'A prepared revision already exists at {target}')
+    with TemporaryDirectory(dir=out, prefix='.prepare-') as folder:
+        ready = Path(folder).resolve() / 'delivery'
+        ready.mkdir()
+        changes = Changes(roots, ready)
+        checked = copy_selection(release, ready, owners, changes)
+        rebuilt = build_packages(release, ready, owners, changes, workers)
+        tiers = town_packs(release, town, ready, owners, changes, workers)
+        report = {'status': 'passed', 'format': 'lythomere.resident-revision-pack-check/1',
+                  'clips': checked, 'rebuilt_archives': rebuilt, 'town_packs': tiers,
+                  'handoff': read(ready / 'handoff/verification.json'), 'switch_plan_sha256': changes.seal()}
+        write_json(ready / 'pack-check.json', report)
+        tools = {f'tools/godot-residents/fishing/{p}' for p in (
+            'install.py', 'revision.py', 'revision_files.py', 'revision_town.py', 'test_install.py', 'test_revision.py')}
+        for scope in ('art', 'town'):
+            paths = {r['path'] for r in changes.rows if r['scope'] == scope}
+            if scope == 'art':
+                paths.update(tools)
+            else:
+                # Medium/high are generated by the normal build and ignored by town Git.
+                paths = {p for p in paths if not p.startswith(tuple(f'godot/{TIERS[t]}/' for t in ('medium', 'high')))}
+            (ready / f'{scope}-stage.txt').write_bytes(''.join(p + '\n' for p in sorted(paths)).encode('utf-8'))
+        require(ready.is_relative_to(out) and target.parent == out and not target.exists(), f'Invalid delivery destination: {target}')
+        ready.rename(target)
+    return target
+
+
+def list_keys(names, path):
+    if path is None:
+        return names
+    lines = path.read_text(encoding='utf-8-sig').splitlines()
+    return [*names, *(line.strip() for line in lines if line.strip() and not line.lstrip().startswith('#'))]
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument('operation', choices=('inventory', 'prepare', 'apply', 'rollback'))
+    parser.add_argument('--release', required=True, type=Path, help='Formal release containing work/art-fixes-A and B')
+    parser.add_argument('--workspace', type=Path, help='Separate preparation and rollback directory for this revision')
+    parser.add_argument('--town', type=Path, help='Town checkout containing godot/ (required except for inventory)')
+    for group in ('a', 'b'):
+        parser.add_argument(f'--{group}', action='append', default=[], metavar='ACTOR/ACTION/DIRECTION')
+        parser.add_argument(f'--list-{group}', type=Path, metavar='FILE', help='Confirmed exact keys, one per line')
+    parser.add_argument('--workers', type=int, choices=(1, 2, 3, 4), default=3)
+    args = parser.parse_args()
+    try:
+        release = args.release.resolve(strict=True)
+        out = args.workspace.resolve() if args.workspace else release / 'work/revision2-exports'
+        out.mkdir(exist_ok=True, parents=True)
+        if args.operation == 'inventory':
+            report = intake(release)
+            write_json(out / 'intake.json', report)
+            print(json.dumps(report, indent=2))
+            return
+        require(args.town, 'Supply --town for this operation')
+        town = args.town.resolve(strict=True)
+        require((town / 'godot/resident-runtime/index.json').is_file(), f'Missing town master: {town}')
+        if args.operation == 'prepare':
+            owners = confirmed(release, list_keys(args.a, args.list_a), list_keys(args.b, args.list_b))
+            print(prepare(release, town, out, owners, args.workers))
+            return
+        roots = {'town': town, 'art': CATALOG, 'release': release}
+        with install.pack_lock(town / 'godot'):
+            result = switch(roots, out / 'ready', rollback=args.operation == 'rollback')
+            write_json(out / f'{args.operation}.json', result)
+        print(json.dumps(result, ensure_ascii=False))
+    except (OSError, ValueError, KeyError, TypeError, subprocess.CalledProcessError) as exc:
+        parser.exit(1, f'Resident revision failed: {exc}\n')
+
+
+if __name__ == '__main__':
+    main()

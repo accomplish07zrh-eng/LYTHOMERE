@@ -6,13 +6,14 @@ import csv
 from functools import partial
 from hashlib import file_digest, sha256
 from itertools import product
+from inspect import getsource
 import json
 from pathlib import Path
 from time import perf_counter, sleep
 
 from verify_frames import CHECKS, METRICS, official_paths, verify_clip
 from verify_visual import choose_frames, contact_sheet, film_path, html_index, make_film, replace_file, review_row, save_png
-from install import ACTORS, FARM_ACTIONS, FISHING_ACTIONS
+from install import ACTORS, FARM_ACTIONS, FISHING_ACTIONS, lossless_webp, validate_clip
 from motion_io import read_json
 from sources import DIRECTIONS
 
@@ -69,13 +70,15 @@ def record_file(review, group, key):
 
 
 def fingerprint_version(group):
-    files = [HERE/'verify_frames.py', HERE/'verify_visual.py', HERE/'performance.py']
+    files = [HERE/'verify_frames.py', HERE/'performance.py']
     if group == 'farm':
         files.append(HERE/'fieldwork.py')
     digest = sha256()
     for path in files:
         if path.is_file():
             digest.update(path.read_bytes())
+    for rule in (validate_clip, lossless_webp, choose_frames, review_row):
+        digest.update(getsource(rule).encode('utf-8'))
     return digest.hexdigest()
 
 

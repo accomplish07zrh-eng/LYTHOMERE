@@ -27,7 +27,7 @@
     "clips": 728,
     "frames": 11232,
     "atlas_pages": 734,
-    "bytes": 4767602822,
+    "bytes": 4767585482,
     "entries": 14930
   },
   "archives": [
@@ -64,8 +64,8 @@
     {
       "actor_id": "glm",
       "file": "glm.zip",
-      "sha256": "6f00495a5b8d5ac1030ff6d9bd121895989b15f76f4c9b33f5ba80fa3e4178c3",
-      "bytes": 365597575,
+      "sha256": "2577a6264e3e8841223e2c8cb041f9cb5a7b4716cf193f50fdd2ac0867b4467f",
+      "bytes": 365465003,
       "entries": 1148,
       "clips": 56,
       "frames": 864,
@@ -84,8 +84,8 @@
     {
       "actor_id": "grok",
       "file": "grok.zip",
-      "sha256": "4dcf2ae50412ca9c38e1c1342cd333c672fe312ea2276f2cd43bf18b1863feac",
-      "bytes": 385138141,
+      "sha256": "b0b0e4ae01df40f5abc68e7e4638edcb164e3b3a55e79f646c8df249ce71c1fd",
+      "bytes": 385065595,
       "entries": 1148,
       "clips": 56,
       "frames": 864,
@@ -114,8 +114,8 @@
     {
       "actor_id": "mistral",
       "file": "mistral.zip",
-      "sha256": "69e9d306e4aab6666a66ca0518ff7e40da355f215f9c7922aa0aa49b0fe77fbd",
-      "bytes": 458776291,
+      "sha256": "49fdc42200c01a27f5f258c7be10a5c18775437d7b4f434a0f9b6227e71eeacc",
+      "bytes": 458907070,
       "entries": 1152,
       "clips": 56,
       "frames": 864,
@@ -144,8 +144,8 @@
     {
       "actor_id": "wenxin-wheelchair",
       "file": "wenxin-wheelchair.zip",
-      "sha256": "42a11edc03d656620d981cfdc3a2c05e65277688ad8a4e701650b84da8e550a3",
-      "bytes": 324233508,
+      "sha256": "838ad5efa433bf15990c7fa21b6accdc5b3e71de454de373c9da97fed1a67a37",
+      "bytes": 324290507,
       "entries": 1148,
       "clips": 56,
       "frames": 864,

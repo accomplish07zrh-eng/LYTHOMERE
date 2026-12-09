@@ -159,6 +159,20 @@ class InstallTests(unittest.TestCase):
         self.assertIn("0/48", self.cli())
         self.assertEqual(after, snapshot(self.godot))
 
+    def test_exact_keys_do_not_require_or_install_adjacent_directions(self):
+        keys = ['claude/fishing-cast/front', 'wenxin-wheelchair/fishing-reel/left']
+        (self.source / 'clips/claude/fishing-cast/back/clip.json').unlink()
+        flags = ['--clip', keys[0], '--clip', keys[1]]
+        self.assertIn('2/2', self.cli(*flags, actors=()))
+        index = self.read(self.master, 'index.json')['characters']
+        self.assertEqual(set(index['claude']['clips']['fishing-cast']), {'front'})
+        self.assertEqual(set(index['wenxin-wheelchair']['clips']['fishing-reel']), {'left'})
+        self.assertNotIn('fishing-cast', index['wenxin-wheelchair']['clips'])
+        self.assertIn('Verified 2 selected', self.cli(*flags, '--check', actors=()))
+        self.assertIn('0/2', self.cli(*flags, actors=()))
+        self.assertIn('registered actor/action/direction', self.cli('--clip', '../bad/front', actors=(), ok=False))
+        self.assertIn('separately', self.cli('--actor', 'claude', *flags, actors=(), ok=False))
+
     def test_single_rebake_changes_only_its_entry_and_retains_the_previous_hd_url(self):
         self.cli(actors=("claude",))
         path = "clips/claude/fishing-cast/front/clip.json"

@@ -91,6 +91,17 @@ def smooth(v):
     return v * v * (3.0 - 2.0 * v)
 
 
+# Arm silhouettes traced on the registered source paintings. These particular
+# views share pixels with a skirt, tail, basket or wheel. A separate arm keeps
+# the neighbouring outline planted during the strongest reach of the action.
+WORK_ARMS = {
+    ("grok", "front-left"): ((241,267),(242,279),(238,295),(233,308),(226,322),(224,330),(221,336),(218,338),(215,336),(213,336),(213,332),(214,327),(216,323),(215,317),(221,310),(225,300),(230,292),(233,280)),
+    ("glm", "back"): ((337,311),(347,317),(351,322),(358,326),(362,330),(367,334),(370,340),(368,344),(366,344),(364,348),(361,348),(359,351),(355,353),(352,350),(349,346),(347,342),(353,337),(355,330),(348,326),(341,323)),
+    ("mistral", "back"): ((208,322),(214,324),(219,326),(222,328),(223,332),(220,334),(218,337),(215,338),(212,336),(209,337),(207,334),(206,330)),
+    ("wenxin-wheelchair", "right"): ((153,171),(161,169),(167,175),(168,184),(165,194),(159,204),(160,211),(163,220),(161,227),(163,235),(165,239),(171,245),(174,251),(173,255),(170,254),(166,250),(165,257),(163,263),(161,264),(159,261),(157,262),(155,260),(153,260),(152,256),(151,260),(149,257),(150,248),(150,241),(148,236),(147,232),(140,229),(135,225),(133,218),(134,209),(137,199),(143,188),(147,178)),
+}
+
+
 class PaintedView:
     def __init__(self, master, godot, actor, view, joints):
         self.actor = actor
@@ -125,6 +136,23 @@ class PaintedView:
         self.joints = np.array(
             [point(joints[k]) for k in ("shoulder", "elbow", "grip")]
         )
+        self.view = view
+        self.work_action = None
+        self.full_x, self.full_y = np.meshgrid(
+            np.arange(size[0], dtype=np.float32), np.arange(size[1], dtype=np.float32)
+        )
+        outline = WORK_ARMS.get((actor, view))
+        if outline:
+            mask = np.zeros(self.paint.shape[:2], np.uint8)
+            polygon = np.rint([point(p) * 16 for p in outline]).astype(np.int32)
+            cv2.fillPoly(mask, [polygon], 255, lineType=cv2.LINE_AA, shift=4)
+            if actor == "wenxin-wheelchair":
+                # Reconstruct the short arc hidden by the resting fingers from
+                # the opposite side of this painting's same wheel (not the rider).
+                self.wheel_hub = point((137, 304))
+                self.wheel_radii = ratios * [69.5, 70.0]
+            self.work_layers = self.separate_arm(self.paint, mask)
+            self.work_lids = self.separate_arm(self.lids, mask) if self.lids is not None else None
         self.hidden = joints.get("occluded", False)
         self.sign = 1 if self.joints[2, 0] > self.foot[0] else -1
         self.lateral, self.depth = plane(self.yaw, self.sign)
@@ -144,9 +172,6 @@ class PaintedView:
             np.arange(0, size[0] + 3, 3, dtype=np.float32),
             np.arange(0, size[1] + 3, 3, dtype=np.float32),
         )
-        self.full_x, self.full_y = np.meshgrid(
-            np.arange(size[0], dtype=np.float32), np.arange(size[1], dtype=np.float32)
-        )
         self.seated = actor.endswith("-wheelchair")
         self.lift_arm = actor == "doubao" and view in ("left", "right")
         if self.lift_arm:
@@ -154,6 +179,24 @@ class PaintedView:
             self.arm_lids = (
                 self.prepare_toy_arm(self.lids) if self.lids is not None else None
             )
+
+    def separate_arm(self, paint, mask):
+        inside = (mask > 0).astype(np.uint8)
+        # Repair the premultiplied colour and silhouette together. Transparent
+        # gaps around a narrow wrist must remain transparent when it moves.
+        base = np.empty_like(paint)
+        base[..., :3] = cv2.inpaint(np.ascontiguousarray(paint[..., :3]), inside, 3, cv2.INPAINT_TELEA)
+        base[..., 3] = cv2.inpaint(np.ascontiguousarray(paint[..., 3]), inside, 3, cv2.INPAINT_TELEA)
+        base[..., :3] = np.minimum(base[..., :3], base[..., 3:4])
+        if hasattr(self, "wheel_hub"):
+            x, y = self.wheel_hub
+            rx, ry = self.wheel_radii
+            radius = np.hypot((self.full_x - x) / rx, (self.full_y - y) / ry)
+            arc = (inside > 0) & (self.full_y < y) & (radius > .78) & (radius < 1.03)
+            mirrored = cv2.remap(paint, (2 * x - self.full_x).astype(np.float32), self.full_y, cv2.INTER_LINEAR)
+            base[arc] = mirrored[arc]
+        arm = ((paint.astype(np.uint16) * mask[..., None] + 127) // 255).astype(np.uint8)
+        return base, arm
 
     def prepare_toy_arm(self, paint):
         # In profile the toy arm is painted entirely over the golden body. Lift it
@@ -278,12 +321,16 @@ class PaintedView:
             tex, mx, my, cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT
         )
         body = Image.frombytes("RGBa", (w, hp), warped.tobytes()).convert("RGBA")
-        if self.lift_arm:
-            backing, arm = self.arm_parts
-            if self.arm_lids is not None and blink > 0:
-                backing = cv2.addWeighted(
-                    backing, 1 - blink, self.arm_lids[0], blink, 0
-                )
+        isolated = hasattr(self, "work_layers") and self.work_action in {
+            "grok": ("farm-harvest",), "glm": ("fishing-cast", "fishing-wait", "fishing-reel"),
+            "mistral": ("farm-harvest", "fishing-cast", "fishing-wait", "fishing-reel"),
+            "wenxin-wheelchair": ("farm-harvest", "farm-water"),
+        }.get(self.actor, ())
+        if self.lift_arm or isolated:
+            backing, arm = self.work_layers if isolated else self.arm_parts
+            lids = self.work_lids if isolated else self.arm_lids
+            if lids is not None and blink > 0:
+                backing = cv2.addWeighted(backing, 1 - blink, lids[0], blink, 0)
             base = cv2.remap(
                 backing,
                 self.full_x + expand(-tx),

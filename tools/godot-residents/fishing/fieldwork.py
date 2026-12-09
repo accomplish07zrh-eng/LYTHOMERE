@@ -88,6 +88,13 @@ def _pose(art, action, frame, style):
         reach *= .87
         lift *= .71
         lean *= .56
+    if art.actor == 'wenxin-wheelchair' and art.view == 'right' and action == 'farm-water':
+        # Bring the spout in front of the footplate before the first water drops.
+        extension = np.interp(frame, (0, 4, 11, 15), (.015, .16, .16, .015))
+        reach += extension
+        pitch *= .72
+    if art.actor == 'mistral' and art.view == 'back' and action == 'farm-harvest':
+        reach += .035
     if art.actor == 'doubao':
         lean *= .73
     phase = frame / (ACTIONS[action][0] - 1)
