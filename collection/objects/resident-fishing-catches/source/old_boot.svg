@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="144" viewBox="0 0 192 144">
+  <title>旧靴子 · Old boot</title>
+  <defs>
+    <path id="upper" d="M105 35C107 29 112 25 120 23C134 19 151 18 161 22Q167 25 164 33C161 44 163 57 167 68C171 80 173 93 169 101C163 108 153 112 140 113L84 122C64 126 43 124 29 118C21 114 17 109 19 102C21 91 33 84 48 83L67 82C80 80 90 73 96 62C100 54 102 43 105 35Z"/>
+    <path id="sole" d="M20 104C29 113 45 117 64 118C80 117 100 113 118 110C140 107 161 102 170 94L171 106Q166 114 152 117L136 120L123 119L83 128C62 132 42 129 27 123C19 120 16 113 20 104Z"/>
+    <path id="collar" d="M106 31C113 24 133 19 147 20C157 20 163 22 164 25Q163 31 155 34C142 38 126 43 112 43C106 42 103 38 106 31Z"/>
+    <clipPath id="leather-clip"><use href="#upper"/></clipPath>
+    <clipPath id="grain-clip"><use href="#upper"/><use href="#sole"/></clipPath>
+    <linearGradient id="saddle-leather" x1=".32" y1=".24" x2=".67" y2=".95">
+      <stop stop-color="#ba875a"/><stop offset=".27" stop-color="#a46d46"/>
+      <stop offset=".59" stop-color="#8d5b42"/><stop offset=".81" stop-color="#724735"/>
+      <stop offset="1" stop-color="#54362d"/>
+    </linearGradient>
+    <radialGradient id="toe-leather" cx=".28" cy=".28" r=".86">
+      <stop stop-color="#d4a674"/><stop offset=".45" stop-color="#b67e52"/>
+      <stop offset=".73" stop-color="#966145"/><stop offset="1" stop-color="#694136"/>
+    </radialGradient>
+    <linearGradient id="quarter" x1=".11" y1=".21" x2=".94" y2=".86">
+      <stop stop-color="#d7a672"/><stop offset=".37" stop-color="#ab744d"/>
+      <stop offset=".76" stop-color="#86573f"/><stop offset="1" stop-color="#693c32"/>
+    </linearGradient>
+    <linearGradient id="sole-leather" x1=".31" y1=".14" x2=".59" y2=".91">
+      <stop stop-color="#92674e"/><stop offset=".51" stop-color="#604333"/><stop offset="1" stop-color="#372f2a"/>
+    </linearGradient>
+    <linearGradient id="collar-lining" x1=".62" y1="0" x2=".48" y2="1">
+      <stop stop-color="#a37353"/><stop offset=".37" stop-color="#604235"/><stop offset=".68" stop-color="#462f2c"/><stop offset="1" stop-color="#382824"/>
+    </linearGradient>
+    <linearGradient id="cloth" x1=".12" y1=".12" x2=".9" y2=".97">
+      <stop stop-color="#a4a373"/><stop offset=".47" stop-color="#7b805f"/><stop offset="1" stop-color="#62644d"/>
+    </linearGradient>
+    <filter id="granulation" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".71 .58" numOctaves="4" seed="52"/>
+      <feColorMatrix values="0 0 0 0 .25  0 0 0 0 .14  0 0 0 0 .12  0 .97 0 0 -.37"/>
+    </filter>
+  </defs>
+
+  <g id="heel-loop" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M150 25C151 18 157 14 166 13C171 14 172 18 170 22L163 38L157 36L163 21Q161 19 157 26Z" fill="#906347" stroke="#46312d" stroke-width="3.2"/>
+    <path d="M155 21Q160 16 166 16M165 23L161 31" fill="none" stroke="#c69161" stroke-width="1.32"/>
+  </g>
+
+  <g id="upper-leather" stroke-linecap="round" stroke-linejoin="round">
+    <use href="#upper" fill="url(#saddle-leather)" stroke="#3b2b29" stroke-width="5.2"/>
+    <g clip-path="url(#leather-clip)">
+      <path d="M37 85C52 80 67 82 80 79C91 79 99 89 105 109C94 120 79 127 51 123C32 122 17 116 17 104C19 94 26 88 37 85Z" fill="url(#toe-leather)"/>
+      <path d="M105 33C120 36 149 27 160 28C158 42 157 55 164 70C169 82 170 92 165 102L124 112C114 108 110 96 103 92C97 86 87 84 80 81C95 73 97 62 102 48Z" fill="url(#quarter)"/>
+      <path d="M139 36C146 49 145 61 150 70Q157 81 156 96L152 110L172 107L172 69L160 26Z" fill="#69463b" opacity=".54"/>
+      <path d="M23 103C30 112 50 115 69 114C88 114 103 107 122 105C139 102 155 100 167 91L171 106C152 119 122 119 94 124L44 127L18 117Z" fill="#654034" opacity=".59"/>
+      <path d="M26 101C29 91 44 89 58 88C67 86 78 87 85 90C76 93 71 91 62 94C47 94 34 96 26 101Z" fill="#ebbc83" opacity=".73"/>
+      <path d="M24 104C29 100 33 101 40 97C47 97 55 97 61 94C57 99 53 99 48 101C43 100 41 104 35 103L27 107Z" fill="#dcb181" opacity=".77"/>
+      <path d="M35 111C45 109 57 114 70 111C64 115 55 116 51 116Q41 115 35 111Z" fill="#c08d65" opacity=".68"/>
+      <path d="M122 45C125 53 121 68 129 76C120 74 111 76 108 83C106 74 117 65 114 58Z" fill="#cf9866" opacity=".49"/>
+      <path d="M155 57Q163 67 163 77L158 72Q151 65 155 57ZM108 94Q121 90 131 95Q121 95 111 100Z" fill="#4f3931" opacity=".56"/>
+    </g>
+    <path d="M75 83C84 85 91 89 95 96Q101 105 100 114M154 37C155 56 164 68 163 76Q166 85 162 99" fill="none" stroke="#573932" stroke-width="2.04"/>
+    <path d="M78 84C90 88 97 98 99 109M151 39C152 49 153 56 156 62" fill="none" stroke="#c89c70" stroke-width="1.24" opacity=".92"/>
+    <path d="M79 87L82 89M84 90L87 92M88 94L90 96M92 99L93 102M94 104L95 107M96 109L96 111M46 90L53 90M38 94L43 93M32 98L37 97" fill="none" stroke="#efd0a0" stroke-width="1.09" opacity=".94"/>
+    <g id="old-scuffs" fill="none">
+      <path d="M32 104L39 101L42 102L47 101M41 106L46 105M62 96L69 94L72 95L77 94M53 108L57 107M64 107L70 105M105 106L109 105M120 49L124 48M151 49L152 52M152 65L155 69M156 80L159 82" stroke="#edc18b" stroke-width="1.44" opacity=".76"/>
+      <path d="M35 108L37 108M46 109L48 109M59 104L63 102M74 98L77 98M78 102L84 101M69 110L74 108M117 98L122 97M140 54L147 57M159 87L159 90" stroke="#694637" stroke-width="1.15" opacity=".81"/>
+      <path d="M109 77Q118 70 127 72M105 88Q114 81 121 82M113 92Q117 90 122 89" stroke="#674438" stroke-width="1.7" opacity=".85"/>
+      <path d="M111 79Q117 75 124 75M109 88Q114 85 117 85" stroke="#d9a272" stroke-width="1.15" opacity=".85"/>
+    </g>
+  </g>
+
+  <g id="stitched-side-patch" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M135 72L147 69L150 73L153 90L149 95L134 97L130 92L129 78Z" fill="url(#cloth)" stroke="#624836" stroke-width="2"/>
+    <path d="M133 78L135 76L145 73M148 76L150 88L147 92L135 94L133 91" fill="none" stroke="#d3bc87" stroke-width="1.05" stroke-dasharray="2.3 2.6"/>
+    <path d="M137 80L141 78M136 84L144 81M137 89L142 86M143 89L146 87" fill="none" stroke="#aca170" stroke-width="1.16" opacity=".82"/>
+  </g>
+
+  <g id="open-collar-and-laces" stroke-linecap="round" stroke-linejoin="round">
+    <use href="#collar" fill="url(#collar-lining)" stroke="#58372e" stroke-width="3.18"/>
+    <path d="M108 33C119 25 144 20 157 23Q163 24 162 26C151 24 128 29 115 35L110 39Z" fill="#c79766"/>
+    <path d="M112 35C123 28 147 24 160 26M108 34L110 31M140 23L147 22" fill="none" stroke="#ebbf89" stroke-width="1.55"/>
+    <path d="M108 37Q107 41 116 41C129 43 148 34 158 31L160 29L162 29C160 36 146 40 133 43C120 47 109 48 105 42Z" fill="#ad754c"/>
+    <path d="M109 43Q123 47 150 36M126 31L128 34M132 29L134 33M140 28L141 31M146 27L148 29" fill="none" stroke="#d8ab7c" stroke-width="1.24" opacity=".83"/>
+    <path d="M117 48C119 54 117 64 113 71C109 78 101 81 94 81L92 78C100 70 103 63 105 54L108 47Z" fill="#866045" stroke="#684331" stroke-width="1.65"/>
+    <path d="M108 49L105 60L100 71L95 77" fill="none" stroke="#c79769" stroke-width="1.2"/>
+    <g fill="#48322b" stroke="#c59b66" stroke-width="1.24">
+      <circle cx="108" cy="51" r="3.13"/><circle cx="118" cy="48.8" r="3.2"/>
+      <circle cx="103.9" cy="61.5" r="3.1"/><circle cx="115.8" cy="59.5" r="3.18"/>
+      <circle cx="98.7" cy="71.7" r="3.21"/><circle cx="110.3" cy="70.4" r="3.14"/>
+    </g>
+    <path d="M108 50.7Q115 52 118 49M106.4 54.5Q111 56.5 115.6 59.5M104 61.2Q109 61 114.7 61M102 65Q104 67.5 110 70M99 71.4Q103 70.3 109.9 71M109 72Q105 78 108 82Q112 85 117 81" fill="none" stroke="#50332d" stroke-width="3.05"/>
+    <path d="M108 50.25Q115 51 118 48.9M106.4 54Q110 55 115.6 59.5M104 60.9Q109 60.5 114.5 60.5M102 64.8Q104 67 109.4 70.1M99 71.1Q104 70 109.7 70.5M109 72Q105 78 108 81Q111 84 116 81" fill="none" stroke="#c5a279" stroke-width="1.52"/>
+  </g>
+
+  <g id="stained-outsole" stroke-linecap="round" stroke-linejoin="round">
+    <use href="#sole" fill="url(#sole-leather)" stroke="#3b2d28" stroke-width="4.15"/>
+    <path d="M21 106C31 115 46 119 64 119C82 119 101 114 118 111C141 108 160 102 169 96L169 101C157 109 139 112 120 115C103 119 80 124 66 124C46 124 28 120 21 111Z" fill="#a8825d"/>
+    <path d="M24 109C35 117 50 121 66 121C79 121 93 118 106 116C122 112 145 111 160 103" fill="none" stroke="#dbc293" stroke-width="1.46" stroke-dasharray="2.7 3.25"/>
+    <path d="M24 115L24 119M32 120L34 123M42 123L43 126M51 125L53 128M76 125L77 128M88 123L89 126M108 119L110 122M125 115L126 117M147 113L148 116M161 108L164 111" fill="none" stroke="#3b312a" stroke-width="2"/>
+    <path d="M123 116L127 112Q140 114 147 108L145 112L137 115L129 115L126 119Z" fill="#8c8b5c"/>
+    <path d="M27 116Q31 118 39 119L43 121Q34 121 30 119ZM151 109L155 106L161 105L157 108Z" fill="#b29769" opacity=".82"/>
+  </g>
+  <g id="paper-tooth" clip-path="url(#grain-clip)">
+    <rect x="16" y="18" width="158" height="116" filter="url(#granulation)" opacity=".98"/>
+  </g>
+</svg>

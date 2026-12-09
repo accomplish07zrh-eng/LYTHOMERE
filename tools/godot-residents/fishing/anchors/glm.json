@@ -1,0 +1,10 @@
+{
+  "front": {"shoulder": [245, 280], "elbow": [219, 317], "grip": [197, 337]},
+  "front-left": {"shoulder": [293, 280], "elbow": [296, 326], "grip": [299, 357], "note": "取可见左手。"},
+  "left": {"shoulder": [287, 283], "elbow": [287, 325], "grip": [285, 353], "note": "取可见左手。"},
+  "back-left": {"shoulder": [222, 284], "elbow": [201, 328], "grip": [194, 347], "note": "取可见左手，肩部在长发下。"},
+  "back": {"shoulder": [318, 282], "elbow": [341, 324], "grip": [362, 345], "note": "右掌从发隙露出，肩部及部分袖子被长发覆盖。"},
+  "back-right": {"shoulder": [338, 281], "elbow": [355, 326], "grip": [368, 346], "note": "右肩在长发下，右掌可见。"},
+  "right": {"shoulder": [276, 285], "elbow": [275, 334], "grip": [276, 361]},
+  "front-right": {"shoulder": [237, 285], "elbow": [220, 331], "grip": [205, 356]}
+}

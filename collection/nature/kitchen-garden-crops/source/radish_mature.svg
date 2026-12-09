@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="160" viewBox="0 0 192 160">
+<title>红白萝卜 · 成熟</title>
+<desc>宽波边叶和露土的珊瑚红根肩。拔起后可见白尖。</desc>
+<defs>
+<linearGradient id="leaf-light" x1="0%" y1="0%" x2="82%" y2="100%"><stop offset="0.000" stop-color="#d0d48a"/><stop offset="0.500" stop-color="#83aa67"/><stop offset="1.000" stop-color="#4c8054"/></linearGradient>
+<linearGradient id="leaf-warm" x1="0%" y1="5%" x2="90%" y2="100%"><stop offset="0.000" stop-color="#adc370"/><stop offset="0.500" stop-color="#6b9752"/><stop offset="1.000" stop-color="#395f49"/></linearGradient>
+<linearGradient id="leaf-cool" x1="10%" y1="25%" x2="90%" y2="100%"><stop offset="0.000" stop-color="#93ac69"/><stop offset="0.500" stop-color="#538858"/><stop offset="1.000" stop-color="#305c4b"/></linearGradient>
+<linearGradient id="sap" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0.000" stop-color="#d4d187"/><stop offset="0.500" stop-color="#90aa63"/><stop offset="1.000" stop-color="#538151"/></linearGradient>
+<linearGradient id="radish-green" x1="0%" y1="0%" x2="75%" y2="100%"><stop offset="0.000" stop-color="#cbd08b"/><stop offset="0.500" stop-color="#88a164"/><stop offset="1.000" stop-color="#4b7650"/></linearGradient>
+<linearGradient id="radish-deep" x1="5%" y1="0%" x2="90%" y2="100%"><stop offset="0.000" stop-color="#a9b275"/><stop offset="0.500" stop-color="#6f965c"/><stop offset="1.000" stop-color="#3d674b"/></linearGradient>
+<linearGradient id="radish-red" x1="0%" y1="0%" x2="100%" y2="88%"><stop offset="0.000" stop-color="#f5ab94"/><stop offset="0.333" stop-color="#d77470"/><stop offset="0.667" stop-color="#ae5260"/><stop offset="1.000" stop-color="#863e51"/></linearGradient>
+<linearGradient id="radish-ivory" x1="0%" y1="0%" x2="87%" y2="100%"><stop offset="0.000" stop-color="#ffe8c7"/><stop offset="0.500" stop-color="#e6bea2"/><stop offset="1.000" stop-color="#c18f7f"/></linearGradient>
+<linearGradient id="radish-seed" x1="0%" y1="0%" x2="90%" y2="100%"><stop offset="0.000" stop-color="#d4a889"/><stop offset="0.500" stop-color="#ac795e"/><stop offset="1.000" stop-color="#7a5346"/></linearGradient>
+</defs>
+<g stroke-linecap="round" stroke-linejoin="round">
+<g id="contact-shadow">
+<ellipse cx="96" cy="115" rx="29" ry="3.8" fill="#40342a" opacity="0.21"/>
+<ellipse cx="96" cy="114.45" rx="20.88" ry="2.75" fill="#47372a" opacity="0.21"/>
+</g>
+<g id="mature-radish-leaves">
+<g id="leaves-far-left" transform="translate(92 107) rotate(-75) scale(0.79)">
+<path d="M0 3Q-3-11 4-34" fill="none" stroke="#42634a" stroke-width="4.7"/>
+<path d="M0 1 Q-4-11-17-22 Q-22-26-21-32 Q-29-37-23-46 Q-30-54-23-60 Q-24-68-17-70 Q-18-78-10-80 Q-8-89 0-89 Q8-96 16-91 Q25-90 24-82 Q33-78 27-70 Q29-64 22-60 Q29-53 20-47 Q24-41 15-37 Q18-31 10-26 Q0-15 0 1Z" fill="url(#radish-deep)" stroke="#385948" stroke-width="1.65"/>
+<path d="M-3-18Q-3-34-13-43Q-22-57-18-66Q-15-76-7-81Q-4-87 5-90Q-5-83-3-75Q-11-72-10-63Q-9-58-4-53Q-8-49-3-44Q-5-39 1-34Z" fill="#dfd598" opacity="0.23"/>
+<path d="M0-2Q-3-17 3-41 Q9-65 13-84 M2-34q-7-4-16-12m18 6q8-5 12-12 M5-47q-10-3-21-11m23 3q8-3 14-9 M9-64q-10-6-17-14m18 7q7-3 10-7 M12-78l-4-6" fill="none" stroke="#d7d595" stroke-width="1.28" opacity="0.72"/>
+<path d="M-19-53q0-2 1-4m7-17 4-4m8-7 4-1m13 27 1-3m-37 17 3 1" fill="none" stroke="#ece0ad" stroke-width="0.92" opacity="0.65"/>
+</g>
+<g id="leaves-far-right" transform="translate(100 104) rotate(66) scale(0.81)">
+<path d="M0 3Q-3-11 4-34" fill="none" stroke="#42634a" stroke-width="4.7"/>
+<path d="M0 1 Q-4-11-17-22 Q-22-26-21-32 Q-29-37-23-46 Q-30-54-23-60 Q-24-68-17-70 Q-18-78-10-80 Q-8-89 0-89 Q8-96 16-91 Q25-90 24-82 Q33-78 27-70 Q29-64 22-60 Q29-53 20-47 Q24-41 15-37 Q18-31 10-26 Q0-15 0 1Z" fill="url(#radish-deep)" stroke="#385948" stroke-width="1.65"/>
+<path d="M-3-18Q-3-34-13-43Q-22-57-18-66Q-15-76-7-81Q-4-87 5-90Q-5-83-3-75Q-11-72-10-63Q-9-58-4-53Q-8-49-3-44Q-5-39 1-34Z" fill="#dfd598" opacity="0.23"/>
+<path d="M0-2Q-3-17 3-41 Q9-65 13-84 M2-34q-7-4-16-12m18 6q8-5 12-12 M5-47q-10-3-21-11m23 3q8-3 14-9 M9-64q-10-6-17-14m18 7q7-3 10-7 M12-78l-4-6" fill="none" stroke="#d7d595" stroke-width="1.28" opacity="0.72"/>
+<path d="M-19-53q0-2 1-4m7-17 4-4m8-7 4-1m13 27 1-3m-37 17 3 1" fill="none" stroke="#ece0ad" stroke-width="0.92" opacity="0.65"/>
+</g>
+<g id="leaves-upper-left" transform="translate(95 104) rotate(-35) scale(0.93)">
+<path d="M0 3Q-3-11 4-34" fill="none" stroke="#42634a" stroke-width="4.7"/>
+<path d="M0 1 Q-4-11-17-22 Q-22-26-21-32 Q-29-37-23-46 Q-30-54-23-60 Q-24-68-17-70 Q-18-78-10-80 Q-8-89 0-89 Q8-96 16-91 Q25-90 24-82 Q33-78 27-70 Q29-64 22-60 Q29-53 20-47 Q24-41 15-37 Q18-31 10-26 Q0-15 0 1Z" fill="url(#radish-green)" stroke="#385948" stroke-width="1.65"/>
+<path d="M-3-18Q-3-34-13-43Q-22-57-18-66Q-15-76-7-81Q-4-87 5-90Q-5-83-3-75Q-11-72-10-63Q-9-58-4-53Q-8-49-3-44Q-5-39 1-34Z" fill="#dfd598" opacity="0.23"/>
+<path d="M0-2Q-3-17 3-41 Q9-65 13-84 M2-34q-7-4-16-12m18 6q8-5 12-12 M5-47q-10-3-21-11m23 3q8-3 14-9 M9-64q-10-6-17-14m18 7q7-3 10-7 M12-78l-4-6" fill="none" stroke="#d7d595" stroke-width="1.28" opacity="0.72"/>
+<path d="M-19-53q0-2 1-4m7-17 4-4m8-7 4-1m13 27 1-3m-37 17 3 1" fill="none" stroke="#ece0ad" stroke-width="0.92" opacity="0.65"/>
+</g>
+<g id="leaves-upper-right" transform="translate(96 104) rotate(16) scale(0.99)">
+<path d="M0 3Q-3-11 4-34" fill="none" stroke="#42634a" stroke-width="4.7"/>
+<path d="M0 1 Q-4-11-17-22 Q-22-26-21-32 Q-29-37-23-46 Q-30-54-23-60 Q-24-68-17-70 Q-18-78-10-80 Q-8-89 0-89 Q8-96 16-91 Q25-90 24-82 Q33-78 27-70 Q29-64 22-60 Q29-53 20-47 Q24-41 15-37 Q18-31 10-26 Q0-15 0 1Z" fill="url(#radish-green)" stroke="#385948" stroke-width="1.65"/>
+<path d="M-3-18Q-3-34-13-43Q-22-57-18-66Q-15-76-7-81Q-4-87 5-90Q-5-83-3-75Q-11-72-10-63Q-9-58-4-53Q-8-49-3-44Q-5-39 1-34Z" fill="#dfd598" opacity="0.23"/>
+<path d="M0-2Q-3-17 3-41 Q9-65 13-84 M2-34q-7-4-16-12m18 6q8-5 12-12 M5-47q-10-3-21-11m23 3q8-3 14-9 M9-64q-10-6-17-14m18 7q7-3 10-7 M12-78l-4-6" fill="none" stroke="#d7d595" stroke-width="1.28" opacity="0.72"/>
+<path d="M-19-53q0-2 1-4m7-17 4-4m8-7 4-1m13 27 1-3m-37 17 3 1" fill="none" stroke="#ece0ad" stroke-width="0.92" opacity="0.65"/>
+</g>
+<g id="leaves-front" transform="translate(104 106) rotate(49) scale(0.56)">
+<path d="M0 3Q-3-11 4-34" fill="none" stroke="#42634a" stroke-width="4.7"/>
+<path d="M0 1 Q-4-11-17-22 Q-22-26-21-32 Q-29-37-23-46 Q-30-54-23-60 Q-24-68-17-70 Q-18-78-10-80 Q-8-89 0-89 Q8-96 16-91 Q25-90 24-82 Q33-78 27-70 Q29-64 22-60 Q29-53 20-47 Q24-41 15-37 Q18-31 10-26 Q0-15 0 1Z" fill="url(#radish-green)" stroke="#385948" stroke-width="1.65"/>
+<path d="M-3-18Q-3-34-13-43Q-22-57-18-66Q-15-76-7-81Q-4-87 5-90Q-5-83-3-75Q-11-72-10-63Q-9-58-4-53Q-8-49-3-44Q-5-39 1-34Z" fill="#dfd598" opacity="0.23"/>
+<path d="M0-2Q-3-17 3-41 Q9-65 13-84 M2-34q-7-4-16-12m18 6q8-5 12-12 M5-47q-10-3-21-11m23 3q8-3 14-9 M9-64q-10-6-17-14m18 7q7-3 10-7 M12-78l-4-6" fill="none" stroke="#d7d595" stroke-width="1.28" opacity="0.72"/>
+<path d="M-19-53q0-2 1-4m7-17 4-4m8-7 4-1m13 27 1-3m-37 17 3 1" fill="none" stroke="#ece0ad" stroke-width="0.92" opacity="0.65"/>
+</g>
+</g>
+<g id="shoulder-at-soil">
+<path d="M73 110 Q75 104 84 101 Q89 97 98 98 Q107 99 115 103 Q120 105 121 110 Q121 116 114 117 Q108 120 100 117 Q90 121 83 118 Q73 118 73 110Z" fill="url(#radish-red)" stroke="#71464a" stroke-width="2.05"/>
+<path d="M75 111Q86 112 93 111 Q104 114 116 111 L119 113 Q117 117 111 117 L102 117 Q92 119 84 117 Q77 117 75 115Z" fill="url(#radish-ivory)" opacity="0.93"/>
+<path d="M79 108q6-3 10-4l6 1m7 2 6 1" fill="none" stroke="#f7be9d" stroke-width="1.28" opacity="0.85"/>
+<path d="M85 112l5 0m14 2 7-1" fill="none" stroke="#984f54" stroke-width="0.92" opacity="0.73"/>
+<path d="M87 103q7-2 8-7l4 3 5-3q1 3-1 7-6 4-16 0Z" fill="url(#sap)" stroke="#506744" stroke-width="1.55"/>
+</g>
+</g>
+</svg>

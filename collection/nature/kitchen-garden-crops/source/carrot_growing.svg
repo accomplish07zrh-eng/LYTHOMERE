@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="160" viewBox="0 0 192 160">
+<title>胡萝卜 · 生长</title>
+<desc>根还在土里，三支羽状叶已经展开。</desc>
+<defs>
+<linearGradient id="leaf-light" x1="0%" y1="0%" x2="82%" y2="100%"><stop offset="0.000" stop-color="#d0d48a"/><stop offset="0.500" stop-color="#83aa67"/><stop offset="1.000" stop-color="#4c8054"/></linearGradient>
+<linearGradient id="leaf-warm" x1="0%" y1="5%" x2="90%" y2="100%"><stop offset="0.000" stop-color="#adc370"/><stop offset="0.500" stop-color="#6b9752"/><stop offset="1.000" stop-color="#395f49"/></linearGradient>
+<linearGradient id="leaf-cool" x1="10%" y1="25%" x2="90%" y2="100%"><stop offset="0.000" stop-color="#93ac69"/><stop offset="0.500" stop-color="#538858"/><stop offset="1.000" stop-color="#305c4b"/></linearGradient>
+<linearGradient id="sap" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0.000" stop-color="#d4d187"/><stop offset="0.500" stop-color="#90aa63"/><stop offset="1.000" stop-color="#538151"/></linearGradient>
+</defs>
+<g stroke-linecap="round" stroke-linejoin="round">
+<g id="contact-shadow">
+<ellipse cx="96" cy="113" rx="20" ry="3.8" fill="#40342a" opacity="0.21"/>
+<ellipse cx="96" cy="112.45" rx="14.399999999999999" ry="2.75" fill="#47372a" opacity="0.21"/>
+</g>
+<g id="growing-fronds">
+<g id="left-frond" transform="translate(96 111) rotate(-54) scale(0.66)">
+<path d="M0 2Q2-12 1-24 Q0-39 1-51 Q1-62 4-76" fill="none" stroke="#365b45" stroke-width="4.5"/>
+<path d="M0-14 C-3-19-13-19-15-27 Q-10-28-7-25 L-9-31 Q-3-30 0-26 L2-32 Q5-27 4-22 Q3-16 0-14Z" fill="url(#leaf-cool)" stroke="#2e5748" stroke-width="1.35"/>
+<path d="M0-24 C7-32 19-28 20-42 Q15-40 12-42 L13-47 Q8-43 6-44 Q1-39 0-34Z" fill="url(#leaf-cool)" stroke="#2e5748" stroke-width="1.35"/>
+<path d="M0-33 C-5-34-15-36-19-48 Q-14-46-11-49 L-14-55 Q-8-54-6-50 L-5-56 Q1-51 2-44Z" fill="url(#leaf-cool)" stroke="#2e5748" stroke-width="1.35"/>
+<path d="M1-43 C6-46 16-52 16-62 Q13-60 10-61 L9-65 Q4-61 4-57 L2-59 Q-1-52 1-43Z" fill="url(#leaf-warm)" stroke="#2e5748" stroke-width="1.35"/>
+<path d="M1-53 C-5-54-11-60-13-68 Q-9-67-6-69 L-7-74 Q1-72 3-65Z" fill="url(#leaf-cool)" stroke="#2e5748" stroke-width="1.35"/>
+<path d="M1-60 Q-6-69-2-76 L0-75 Q1-79 4-83 Q9-77 8-72 L11-73 Q11-64 1-60Z" fill="url(#leaf-cool)" stroke="#2e5748" stroke-width="1.35"/>
+<path d="M0 1Q2-12 1-24 Q0-39 1-51 Q1-62 4-77 M0-18q-5-4-10-7m11-4 14-10m-14 0q-9-3-14-11m14 2 11-11m-11 1-8-10" fill="none" stroke="#d6d794" stroke-width="1.05" opacity="0.63"/>
+<path d="M-12-43q-2-2-3-4m28 8 3-2m-12-29 1-5m-12 49 3 1" fill="none" stroke="#ebdfa3" stroke-width="0.9" opacity="0.55"/>
+</g>
+<g id="right-frond" transform="translate(96 111) rotate(40) scale(0.72)">
+<path d="M0 2Q2-12 1-24 Q0-39 1-51 Q1-62 4-76" fill="none" stroke="#365b45" stroke-width="4.5"/>
+<path d="M0-14 C-3-19-13-19-15-27 Q-10-28-7-25 L-9-31 Q-3-30 0-26 L2-32 Q5-27 4-22 Q3-16 0-14Z" fill="url(#leaf-cool)" stroke="#2e5748" stroke-width="1.35"/>
+<path d="M0-24 C7-32 19-28 20-42 Q15-40 12-42 L13-47 Q8-43 6-44 Q1-39 0-34Z" fill="url(#leaf-light)" stroke="#2e5748" stroke-width="1.35"/>
+<path d="M0-33 C-5-34-15-36-19-48 Q-14-46-11-49 L-14-55 Q-8-54-6-50 L-5-56 Q1-51 2-44Z" fill="url(#leaf-light)" stroke="#2e5748" stroke-width="1.35"/>
+<path d="M1-43 C6-46 16-52 16-62 Q13-60 10-61 L9-65 Q4-61 4-57 L2-59 Q-1-52 1-43Z" fill="url(#leaf-warm)" stroke="#2e5748" stroke-width="1.35"/>
+<path d="M1-53 C-5-54-11-60-13-68 Q-9-67-6-69 L-7-74 Q1-72 3-65Z" fill="url(#leaf-cool)" stroke="#2e5748" stroke-width="1.35"/>
+<path d="M1-60 Q-6-69-2-76 L0-75 Q1-79 4-83 Q9-77 8-72 L11-73 Q11-64 1-60Z" fill="url(#leaf-light)" stroke="#2e5748" stroke-width="1.35"/>
+<path d="M0 1Q2-12 1-24 Q0-39 1-51 Q1-62 4-77 M0-18q-5-4-10-7m11-4 14-10m-14 0q-9-3-14-11m14 2 11-11m-11 1-8-10" fill="none" stroke="#d6d794" stroke-width="1.05" opacity="0.63"/>
+<path d="M-12-43q-2-2-3-4m28 8 3-2m-12-29 1-5m-12 49 3 1" fill="none" stroke="#ebdfa3" stroke-width="0.9" opacity="0.55"/>
+</g>
+<g id="middle-frond" transform="translate(96 112) rotate(-8) scale(0.84)">
+<path d="M0 2Q2-12 1-24 Q0-39 1-51 Q1-62 4-76" fill="none" stroke="#365b45" stroke-width="4.5"/>
+<path d="M0-14 C-3-19-13-19-15-27 Q-10-28-7-25 L-9-31 Q-3-30 0-26 L2-32 Q5-27 4-22 Q3-16 0-14Z" fill="url(#leaf-cool)" stroke="#2e5748" stroke-width="1.35"/>
+<path d="M0-24 C7-32 19-28 20-42 Q15-40 12-42 L13-47 Q8-43 6-44 Q1-39 0-34Z" fill="url(#leaf-warm)" stroke="#2e5748" stroke-width="1.35"/>
+<path d="M0-33 C-5-34-15-36-19-48 Q-14-46-11-49 L-14-55 Q-8-54-6-50 L-5-56 Q1-51 2-44Z" fill="url(#leaf-warm)" stroke="#2e5748" stroke-width="1.35"/>
+<path d="M1-43 C6-46 16-52 16-62 Q13-60 10-61 L9-65 Q4-61 4-57 L2-59 Q-1-52 1-43Z" fill="url(#leaf-warm)" stroke="#2e5748" stroke-width="1.35"/>
+<path d="M1-53 C-5-54-11-60-13-68 Q-9-67-6-69 L-7-74 Q1-72 3-65Z" fill="url(#leaf-cool)" stroke="#2e5748" stroke-width="1.35"/>
+<path d="M1-60 Q-6-69-2-76 L0-75 Q1-79 4-83 Q9-77 8-72 L11-73 Q11-64 1-60Z" fill="url(#leaf-warm)" stroke="#2e5748" stroke-width="1.35"/>
+<path d="M0 1Q2-12 1-24 Q0-39 1-51 Q1-62 4-77 M0-18q-5-4-10-7m11-4 14-10m-14 0q-9-3-14-11m14 2 11-11m-11 1-8-10" fill="none" stroke="#d6d794" stroke-width="1.05" opacity="0.63"/>
+<path d="M-12-43q-2-2-3-4m28 8 3-2m-12-29 1-5m-12 49 3 1" fill="none" stroke="#ebdfa3" stroke-width="0.9" opacity="0.55"/>
+</g>
+<path d="M91 109q3 4 10 0l1 4q-5 4-11 1Z" fill="#688450" stroke="#2e5748" stroke-width="1.25"/>
+</g>
+</g>
+</svg>

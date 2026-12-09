@@ -62,6 +62,14 @@ Light, weather, sky, particles and environmental motion.
 
 [Manifest](collection/characters/first-residents-r3/asset.json)
 
+### [河岸与田间 · 居民生活动作](collection/characters/resident-river-and-field)
+
+十二位居民和文心的手动轮椅造型。钓竿从手腕甩出，锄尖翻起湿土，水滴从搪瓷壶嘴落下。每个朝向保有原画、足底或轮椅着地点和独立的工具轨迹。
+
+*character · animation · fishing · farming · accession-record*
+
+[Manifest](collection/characters/resident-river-and-field/asset.json)
+
 ### [初来者 · 鲸鱼娘](collection/characters/whale-maid)
 
 一位佩戴耳鳍蓝结、着鲸纹围裙的居民。八幅斜俯视转面、可编辑画层、加权网格和角色动作可独立使用。
@@ -94,6 +102,14 @@ Land, water, plants and organic forms.
 
 [Preview](collection/nature/brumere-river-gardens/preview.jpg) · [Manifest](collection/nature/brumere-river-gardens/asset.json)
 
+### [浮岛小镇 · 田间作物](collection/nature/kitchen-garden-crops)
+
+胡萝卜、小麦、红白萝卜从种子到收获物的原创绘画，配共用落地点的斜俯视地块和独立透明贴图。
+
+*floating-isle-town · crops · soil · game-sprites · svg*
+
+[Preview](collection/nature/kitchen-garden-crops/previews/contact-sheet.png) · [Manifest](collection/nature/kitchen-garden-crops/asset.json)
+
 ## Objects · 物件
 
 Everyday things, furnishings and crafted pieces.
@@ -113,6 +129,14 @@ Everyday things, furnishings and crafted pieces.
 *sculpture · fountain · threejs*
 
 [Preview](collection/objects/brumere-orbital-fountain/preview.jpg) · [Manifest](collection/objects/brumere-orbital-fountain/asset.json)
+
+### [浮岛小镇 · 渔获图标](collection/objects/resident-fishing-catches)
+
+小银鱼、青鳞、浮岛鲈、月光鲤和旧靴子。五枚原创渔获图标，含分层 SVG 源图、透明 PNG、游戏尺寸接触表与 32 像素预览。
+
+*floating-isle-town · fishing · game-icons · svg*
+
+[Preview](collection/objects/resident-fishing-catches/previews/contact-sheet.png) · [Manifest](collection/objects/resident-fishing-catches/asset.json)
 
 ---
 

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="160" viewBox="0 0 192 160">
+<title>红白萝卜 · 种子</title>
+<desc>一小撮圆润的褐红种子。</desc>
+<defs>
+<linearGradient id="leaf-light" x1="0%" y1="0%" x2="82%" y2="100%"><stop offset="0.000" stop-color="#d0d48a"/><stop offset="0.500" stop-color="#83aa67"/><stop offset="1.000" stop-color="#4c8054"/></linearGradient>
+<linearGradient id="leaf-warm" x1="0%" y1="5%" x2="90%" y2="100%"><stop offset="0.000" stop-color="#adc370"/><stop offset="0.500" stop-color="#6b9752"/><stop offset="1.000" stop-color="#395f49"/></linearGradient>
+<linearGradient id="leaf-cool" x1="10%" y1="25%" x2="90%" y2="100%"><stop offset="0.000" stop-color="#93ac69"/><stop offset="0.500" stop-color="#538858"/><stop offset="1.000" stop-color="#305c4b"/></linearGradient>
+<linearGradient id="sap" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0.000" stop-color="#d4d187"/><stop offset="0.500" stop-color="#90aa63"/><stop offset="1.000" stop-color="#538151"/></linearGradient>
+<linearGradient id="radish-green" x1="0%" y1="0%" x2="75%" y2="100%"><stop offset="0.000" stop-color="#cbd08b"/><stop offset="0.500" stop-color="#88a164"/><stop offset="1.000" stop-color="#4b7650"/></linearGradient>
+<linearGradient id="radish-deep" x1="5%" y1="0%" x2="90%" y2="100%"><stop offset="0.000" stop-color="#a9b275"/><stop offset="0.500" stop-color="#6f965c"/><stop offset="1.000" stop-color="#3d674b"/></linearGradient>
+<linearGradient id="radish-red" x1="0%" y1="0%" x2="100%" y2="88%"><stop offset="0.000" stop-color="#f5ab94"/><stop offset="0.333" stop-color="#d77470"/><stop offset="0.667" stop-color="#ae5260"/><stop offset="1.000" stop-color="#863e51"/></linearGradient>
+<linearGradient id="radish-ivory" x1="0%" y1="0%" x2="87%" y2="100%"><stop offset="0.000" stop-color="#ffe8c7"/><stop offset="0.500" stop-color="#e6bea2"/><stop offset="1.000" stop-color="#c18f7f"/></linearGradient>
+<linearGradient id="radish-seed" x1="0%" y1="0%" x2="90%" y2="100%"><stop offset="0.000" stop-color="#d4a889"/><stop offset="0.500" stop-color="#ac795e"/><stop offset="1.000" stop-color="#7a5346"/></linearGradient>
+</defs>
+<g stroke-linecap="round" stroke-linejoin="round">
+<g id="contact-shadow">
+<ellipse cx="96" cy="113" rx="23" ry="3.8" fill="#40342a" opacity="0.21"/>
+<ellipse cx="96" cy="112.45" rx="16.56" ry="2.75" fill="#47372a" opacity="0.21"/>
+</g>
+<g id="rounded-seeds">
+<g id="pip-1" transform="translate(80 110) rotate(-34) scale(0.9)">
+<path d="M-5 1 Q-5-3-2-5 Q1-6 4-4 Q7-2 5 1 Q4 5 0 5 Q-4 5-5 1Z" fill="url(#radish-seed)" stroke="#63463b" stroke-width="1.05"/>
+<path d="M-3 1q.5-4 4-4q2 0 3 1" fill="none" stroke="#ead1ae" stroke-width="0.96" opacity="0.82"/>
+<path d="M-2 3q2 .7 4 0" fill="none" stroke="#815344" stroke-width="0.75"/>
+</g>
+<g id="pip-2" transform="translate(90 104) rotate(17) scale(0.87)">
+<path d="M-5 1 Q-5-3-2-5 Q1-6 4-4 Q7-2 5 1 Q4 5 0 5 Q-4 5-5 1Z" fill="url(#radish-seed)" stroke="#63463b" stroke-width="1.05"/>
+<path d="M-3 1q.5-4 4-4q2 0 3 1" fill="none" stroke="#ead1ae" stroke-width="0.96" opacity="0.82"/>
+<path d="M-2 3q2 .7 4 0" fill="none" stroke="#815344" stroke-width="0.75"/>
+</g>
+<g id="pip-3" transform="translate(93 115) rotate(-16) scale(0.97)">
+<path d="M-5 1 Q-5-3-2-5 Q1-6 4-4 Q7-2 5 1 Q4 5 0 5 Q-4 5-5 1Z" fill="url(#radish-seed)" stroke="#63463b" stroke-width="1.05"/>
+<path d="M-3 1q.5-4 4-4q2 0 3 1" fill="none" stroke="#ead1ae" stroke-width="0.96" opacity="0.82"/>
+<path d="M-2 3q2 .7 4 0" fill="none" stroke="#815344" stroke-width="0.75"/>
+</g>
+<g id="pip-4" transform="translate(106 107) rotate(30) scale(1.07)">
+<path d="M-5 1 Q-5-3-2-5 Q1-6 4-4 Q7-2 5 1 Q4 5 0 5 Q-4 5-5 1Z" fill="url(#radish-seed)" stroke="#63463b" stroke-width="1.05"/>
+<path d="M-3 1q.5-4 4-4q2 0 3 1" fill="none" stroke="#ead1ae" stroke-width="0.96" opacity="0.82"/>
+<path d="M-2 3q2 .7 4 0" fill="none" stroke="#815344" stroke-width="0.75"/>
+</g>
+<g id="pip-5" transform="translate(110 117) rotate(66) scale(0.87)">
+<path d="M-5 1 Q-5-3-2-5 Q1-6 4-4 Q7-2 5 1 Q4 5 0 5 Q-4 5-5 1Z" fill="url(#radish-seed)" stroke="#63463b" stroke-width="1.05"/>
+<path d="M-3 1q.5-4 4-4q2 0 3 1" fill="none" stroke="#ead1ae" stroke-width="0.96" opacity="0.82"/>
+<path d="M-2 3q2 .7 4 0" fill="none" stroke="#815344" stroke-width="0.75"/>
+</g>
+<g id="pip-6" transform="translate(119 111) rotate(-8) scale(0.65)">
+<path d="M-5 1 Q-5-3-2-5 Q1-6 4-4 Q7-2 5 1 Q4 5 0 5 Q-4 5-5 1Z" fill="url(#radish-seed)" stroke="#63463b" stroke-width="1.05"/>
+<path d="M-3 1q.5-4 4-4q2 0 3 1" fill="none" stroke="#ead1ae" stroke-width="0.96" opacity="0.82"/>
+<path d="M-2 3q2 .7 4 0" fill="none" stroke="#815344" stroke-width="0.75"/>
+</g>
+</g>
+</g>
+</svg>

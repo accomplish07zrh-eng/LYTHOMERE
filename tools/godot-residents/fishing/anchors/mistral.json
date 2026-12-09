@@ -1,0 +1,10 @@
+{
+  "front": {"shoulder": [328, 266], "elbow": [336, 285], "grip": [361, 326]},
+  "front-left": {"shoulder": [298, 268], "elbow": [301, 290], "grip": [303, 344]},
+  "left": {"shoulder": [260, 269], "elbow": [261, 288], "grip": [253, 343]},
+  "back-left": {"shoulder": [231, 266], "elbow": [217, 290], "grip": [192, 329]},
+  "back": {"shoulder": [235, 267], "elbow": [224, 295], "grip": [215, 332], "note": "左掌部分露在发尾和提篮之间，肩肘按露出的手臂位置推定。"},
+  "back-right": {"shoulder": [329, 261], "elbow": [344, 284], "grip": [375, 326], "note": "取可见右手。"},
+  "right": {"shoulder": [300, 274], "elbow": [312, 295], "grip": [334, 338], "note": "远侧左掌露在裙边，肩部在躯干后。"},
+  "front-right": {"shoulder": [315, 275], "elbow": [320, 296], "grip": [344, 338], "note": "远侧左掌露在裙边和发尾之间。"}
+}

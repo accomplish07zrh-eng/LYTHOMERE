@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="160" viewBox="0 0 192 160">
+<title>红白萝卜 · 幼苗</title>
+<desc>一对圆心形子叶，以及微红的幼苗茎。</desc>
+<defs>
+<linearGradient id="leaf-light" x1="0%" y1="0%" x2="82%" y2="100%"><stop offset="0.000" stop-color="#d0d48a"/><stop offset="0.500" stop-color="#83aa67"/><stop offset="1.000" stop-color="#4c8054"/></linearGradient>
+<linearGradient id="leaf-warm" x1="0%" y1="5%" x2="90%" y2="100%"><stop offset="0.000" stop-color="#adc370"/><stop offset="0.500" stop-color="#6b9752"/><stop offset="1.000" stop-color="#395f49"/></linearGradient>
+<linearGradient id="leaf-cool" x1="10%" y1="25%" x2="90%" y2="100%"><stop offset="0.000" stop-color="#93ac69"/><stop offset="0.500" stop-color="#538858"/><stop offset="1.000" stop-color="#305c4b"/></linearGradient>
+<linearGradient id="sap" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0.000" stop-color="#d4d187"/><stop offset="0.500" stop-color="#90aa63"/><stop offset="1.000" stop-color="#538151"/></linearGradient>
+<linearGradient id="radish-green" x1="0%" y1="0%" x2="75%" y2="100%"><stop offset="0.000" stop-color="#cbd08b"/><stop offset="0.500" stop-color="#88a164"/><stop offset="1.000" stop-color="#4b7650"/></linearGradient>
+<linearGradient id="radish-deep" x1="5%" y1="0%" x2="90%" y2="100%"><stop offset="0.000" stop-color="#a9b275"/><stop offset="0.500" stop-color="#6f965c"/><stop offset="1.000" stop-color="#3d674b"/></linearGradient>
+<linearGradient id="radish-red" x1="0%" y1="0%" x2="100%" y2="88%"><stop offset="0.000" stop-color="#f5ab94"/><stop offset="0.333" stop-color="#d77470"/><stop offset="0.667" stop-color="#ae5260"/><stop offset="1.000" stop-color="#863e51"/></linearGradient>
+<linearGradient id="radish-ivory" x1="0%" y1="0%" x2="87%" y2="100%"><stop offset="0.000" stop-color="#ffe8c7"/><stop offset="0.500" stop-color="#e6bea2"/><stop offset="1.000" stop-color="#c18f7f"/></linearGradient>
+<linearGradient id="radish-seed" x1="0%" y1="0%" x2="90%" y2="100%"><stop offset="0.000" stop-color="#d4a889"/><stop offset="0.500" stop-color="#ac795e"/><stop offset="1.000" stop-color="#7a5346"/></linearGradient>
+</defs>
+<g stroke-linecap="round" stroke-linejoin="round">
+<g id="contact-shadow">
+<ellipse cx="96" cy="113" rx="15" ry="3.8" fill="#40342a" opacity="0.21"/>
+<ellipse cx="96" cy="112.45" rx="10.799999999999999" ry="2.75" fill="#47372a" opacity="0.21"/>
+</g>
+<g id="heart-cotyledons">
+<path d="M96 114Q94 102 98 88 M96 105Q88 93 76 89 M97 102Q109 89 122 87" fill="none" stroke="#476447" stroke-width="3.7"/>
+<path d="M96 112q-.7-5 .6-8" fill="none" stroke="#c57a6e" stroke-width="2.2"/>
+<path d="M87 100 C77 98 62 92 61 83 Q59 75 67 75 Q74 76 76 81 Q81 73 87 79 Q94 85 87 100Z" fill="url(#radish-deep)" stroke="#395949" stroke-width="1.7"/>
+<path d="M104 99Q100 89 104 79 Q108 71 115 76 Q119 62 129 70 Q136 77 126 86 Q115 95 104 99Z" fill="url(#radish-green)" stroke="#3e5e46" stroke-width="1.7"/>
+<path d="M96 88Q89 82 90 74 Q92 68 97 70 Q103 64 106 70 Q110 76 103 80Z" fill="url(#radish-deep)" stroke="#3e5e46" stroke-width="1.55"/>
+<path d="M65 81q8 7 21 14m36-23q-4 10-17 22M97 84l3-10" fill="none" stroke="#dcd796" stroke-width="1.23" opacity="0.8"/>
+<path d="M65 79l3-1m53-8 3-1" fill="none" stroke="#eff1af" stroke-width="1.05" opacity="0.73"/>
+</g>
+</g>
+</svg>

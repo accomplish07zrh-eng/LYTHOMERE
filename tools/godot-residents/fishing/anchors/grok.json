@@ -1,0 +1,10 @@
+{
+  "front": {"shoulder": [241, 269], "elbow": [221, 297], "grip": [205, 326]},
+  "front-left": {"shoulder": [241, 268], "elbow": [230, 300], "grip": [220, 329], "note": "远侧右手仍露出掌心，右肩按发缘和袖子位置推定。"},
+  "left": {"shoulder": [290, 268], "elbow": [287, 302], "grip": [285, 341], "note": "右手被躯干挡住，取可见左手。"},
+  "back-left": {"shoulder": [311, 267], "elbow": [322, 297], "grip": [335, 325], "note": "远侧右手在发尾内侧露出。"},
+  "back": {"shoulder": [321, 265], "elbow": [337, 297], "grip": [355, 331]},
+  "back-right": {"shoulder": [312, 266], "elbow": [322, 298], "grip": [337, 336]},
+  "right": {"shoulder": [269, 267], "elbow": [268, 302], "grip": [271, 345]},
+  "front-right": {"shoulder": [258, 272], "elbow": [238, 306], "grip": [221, 342]}
+}

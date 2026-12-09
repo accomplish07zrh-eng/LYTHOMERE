@@ -1,0 +1,165 @@
+{
+  "format": "lythomere.resident-work-archives",
+  "version": 1,
+  "release": "resident-fishing-20261209",
+  "compression": "ZIP_STORED",
+  "actions": [
+    "fishing-cast",
+    "fishing-wait",
+    "fishing-reel",
+    "farm-till",
+    "farm-sow",
+    "farm-water",
+    "farm-harvest"
+  ],
+  "directions": [
+    "front",
+    "front-right",
+    "right",
+    "back-right",
+    "back",
+    "back-left",
+    "left",
+    "front-left"
+  ],
+  "archive_count": 13,
+  "totals": {
+    "clips": 728,
+    "frames": 11232,
+    "atlas_pages": 734,
+    "bytes": 4767602822,
+    "entries": 14930
+  },
+  "archives": [
+    {
+      "actor_id": "claude",
+      "file": "claude.zip",
+      "sha256": "02b2e6fe7808c6f683957c8fccd972e5f30fd04fc78d6e97de4a50a2ca0d4351",
+      "bytes": 378169019,
+      "entries": 1148,
+      "clips": 56,
+      "frames": 864,
+      "atlas_pages": 56
+    },
+    {
+      "actor_id": "doubao",
+      "file": "doubao.zip",
+      "sha256": "b534d57c0374a48da7cf9543af01d573aa5ef0b4dac58fd1d2a40f9882f5c325",
+      "bytes": 226292458,
+      "entries": 1148,
+      "clips": 56,
+      "frames": 864,
+      "atlas_pages": 56
+    },
+    {
+      "actor_id": "gemini",
+      "file": "gemini.zip",
+      "sha256": "87d74532759d7ddd26d7b00c96ce32e94107496505e3660f0416438ab6052540",
+      "bytes": 401669774,
+      "entries": 1148,
+      "clips": 56,
+      "frames": 864,
+      "atlas_pages": 56
+    },
+    {
+      "actor_id": "glm",
+      "file": "glm.zip",
+      "sha256": "6f00495a5b8d5ac1030ff6d9bd121895989b15f76f4c9b33f5ba80fa3e4178c3",
+      "bytes": 365597575,
+      "entries": 1148,
+      "clips": 56,
+      "frames": 864,
+      "atlas_pages": 56
+    },
+    {
+      "actor_id": "gpt",
+      "file": "gpt.zip",
+      "sha256": "cc3d962c379f71e2fc6fec99e7ceed4f16d8900d1af13f31706a7beb4d317827",
+      "bytes": 389657757,
+      "entries": 1149,
+      "clips": 56,
+      "frames": 864,
+      "atlas_pages": 57
+    },
+    {
+      "actor_id": "grok",
+      "file": "grok.zip",
+      "sha256": "4dcf2ae50412ca9c38e1c1342cd333c672fe312ea2276f2cd43bf18b1863feac",
+      "bytes": 385138141,
+      "entries": 1148,
+      "clips": 56,
+      "frames": 864,
+      "atlas_pages": 56
+    },
+    {
+      "actor_id": "kimi",
+      "file": "kimi.zip",
+      "sha256": "c0b772a747a90a571b3740c93bb1018557c0e5ed01c136d00ef4aeddb688c44b",
+      "bytes": 414129572,
+      "entries": 1148,
+      "clips": 56,
+      "frames": 864,
+      "atlas_pages": 56
+    },
+    {
+      "actor_id": "minimax",
+      "file": "minimax.zip",
+      "sha256": "ac79614374555c25e0eb7f6154d80d6ecaddcd82ae5c3b5286aaf51f879e88e3",
+      "bytes": 294891596,
+      "entries": 1148,
+      "clips": 56,
+      "frames": 864,
+      "atlas_pages": 56
+    },
+    {
+      "actor_id": "mistral",
+      "file": "mistral.zip",
+      "sha256": "69e9d306e4aab6666a66ca0518ff7e40da355f215f9c7922aa0aa49b0fe77fbd",
+      "bytes": 458776291,
+      "entries": 1152,
+      "clips": 56,
+      "frames": 864,
+      "atlas_pages": 60
+    },
+    {
+      "actor_id": "qwen",
+      "file": "qwen.zip",
+      "sha256": "075cf79da4690bea2df6d47538b187c9925ccd62d483cbef0cb9b90dacb15f76",
+      "bytes": 400403193,
+      "entries": 1149,
+      "clips": 56,
+      "frames": 864,
+      "atlas_pages": 57
+    },
+    {
+      "actor_id": "wenxin",
+      "file": "wenxin.zip",
+      "sha256": "a0c99eaa2ae6b85c4f992e17bc734d01b16d82e31faf06c436397e93a3e1e011",
+      "bytes": 353558340,
+      "entries": 1148,
+      "clips": 56,
+      "frames": 864,
+      "atlas_pages": 56
+    },
+    {
+      "actor_id": "wenxin-wheelchair",
+      "file": "wenxin-wheelchair.zip",
+      "sha256": "42a11edc03d656620d981cfdc3a2c05e65277688ad8a4e701650b84da8e550a3",
+      "bytes": 324233508,
+      "entries": 1148,
+      "clips": 56,
+      "frames": 864,
+      "atlas_pages": 56
+    },
+    {
+      "actor_id": "whale-maid",
+      "file": "whale-maid.zip",
+      "sha256": "7f8bf85036156b2c2177871c5e637768e9297a970916bff1526b1f888b1c708f",
+      "bytes": 375085598,
+      "entries": 1148,
+      "clips": 56,
+      "frames": 864,
+      "atlas_pages": 56
+    }
+  ]
+}
