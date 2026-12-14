@@ -130,7 +130,7 @@ export function fitBarometer(scene, materials, lot) {
   return pressure => {hand.rotation.z=-mix(-2.34,2.34,clamp((pressure-983)/54,0,1))}
 }
 
-function chartRoom(m) {
+function chartDesk(m) {
   // Low plan drawers double as the map-reading counter. Paper ends stay inside the room.
   m.box(.49,.53,.67,1.66,.90,.62,'#b19572','outsidewood')
   for(let i=0;i<5;i++) {
@@ -146,6 +146,12 @@ function chartRoom(m) {
   })
   for(let j=0;j<3;j++)m.rod([.84+j*.07,1.110,.48],[.88+j*.07,1.111,.95],.036,'#d1c6ac','paper',12)
   cup(m,1.19,1.066,.76,.68)
+}
+
+function chartRoom(m) {
+  // Clear the original survey stop between the chair and the drawers. Keep the
+  // cup, charts and handles on the same local frame as the desk.
+  m.at(.56,0,0,0,chartDesk)
   chair(m,-.86,.125,.05,.77,.79)
   m.at(-.70,1.60,-1.495,0,a=>surveySheet(a,1.88,1.06))
   recorder(m)
