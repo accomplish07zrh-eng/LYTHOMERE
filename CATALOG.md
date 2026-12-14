@@ -104,7 +104,7 @@ Land, water, plants and organic forms.
 
 ### [浮岛小镇 · 田间作物](collection/nature/kitchen-garden-crops)
 
-胡萝卜、小麦、红白萝卜从种子到收获物的原创绘画，配共用落地点的斜俯视地块和独立透明贴图。
+胡萝卜、小麦、红白萝卜和水稻，从种子到收获物。旱地与浅水田共用锚点，另附可独立种在立体梯田上的四幅稻株。
 
 *floating-isle-town · crops · soil · game-sprites · svg*
 

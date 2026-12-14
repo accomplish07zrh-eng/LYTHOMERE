@@ -1,7 +1,7 @@
 {
   "id": "kitchen-garden-crops",
   "title": "浮岛小镇 · 田间作物",
-  "summary": "胡萝卜、小麦、红白萝卜从种子到收获物的原创绘画，配共用落地点的斜俯视地块和独立透明贴图。",
+  "summary": "胡萝卜、小麦、红白萝卜和水稻，从种子到收获物。旱地与浅水田共用锚点，另附可独立种在立体梯田上的四幅稻株。",
   "tags": [
     "floating-isle-town",
     "crops",
@@ -47,7 +47,29 @@
     "radish_mature-source": "source/radish_mature.svg",
     "radish_mature-png": "exports/radish_mature.png",
     "radish_harvest-source": "source/radish_harvest.svg",
-    "radish_harvest-png": "exports/radish_harvest.png"
+    "radish_harvest-png": "exports/radish_harvest.png",
+    "plant-only-rice_growing-source": "source/plant-only/rice_growing.svg",
+    "plant-only-rice_growing-png": "exports/plant-only/rice_growing.png",
+    "plant-only-rice_mature-source": "source/plant-only/rice_mature.svg",
+    "plant-only-rice_mature-png": "exports/plant-only/rice_mature.png",
+    "plant-only-rice_seed-source": "source/plant-only/rice_seed.svg",
+    "plant-only-rice_seed-png": "exports/plant-only/rice_seed.png",
+    "plant-only-rice_sprout-source": "source/plant-only/rice_sprout.svg",
+    "plant-only-rice_sprout-png": "exports/plant-only/rice_sprout.png",
+    "rice_growing-source": "source/rice_growing.svg",
+    "rice_growing-png": "exports/rice_growing.png",
+    "rice_harvest-source": "source/rice_harvest.svg",
+    "rice_harvest-png": "exports/rice_harvest.png",
+    "rice_mature-source": "source/rice_mature.svg",
+    "rice_mature-png": "exports/rice_mature.png",
+    "rice_paddy-source": "source/rice_paddy.svg",
+    "rice_paddy-png": "exports/rice_paddy.png",
+    "rice_seed-source": "source/rice_seed.svg",
+    "rice_seed-png": "exports/rice_seed.png",
+    "rice_sprout-source": "source/rice_sprout.svg",
+    "rice_sprout-png": "exports/rice_sprout.png",
+    "rice-placement-guide": "previews/rice-placement-guide.png",
+    "rice-ui-size": "previews/rice-ui-size.png"
   },
   "rights": {
     "status": "unspecified",
@@ -56,7 +78,12 @@
   "provenance": {
     "source": "浮岛小镇 · 田间作物绘制",
     "date": "2026-12-09",
-    "note": "作物、地块与摆放示意均取自本次原创绘画。源图包含可编辑路径、渐变、裁切和笔触。"
+    "note": "作物、地块与摆放示意均取自本次原创绘画。源图包含可编辑路径、渐变、裁切和笔触。",
+    "rice": {
+      "source": "雾汀镇 · 水稻与浅水田",
+      "date": "2026-12-14",
+      "note": "追加原创自包含矢量画稿与无地面分层。"
+    }
   },
   "gameExport": {
     "format": "PNG RGBA8",
@@ -114,6 +141,23 @@
           "mature": "radish_mature",
           "harvest": "radish_harvest"
         }
+      },
+      "rice": {
+        "title": "水稻",
+        "stages": {
+          "seed": "rice_seed",
+          "sprout": "rice_sprout",
+          "growing": "rice_growing",
+          "mature": "rice_mature",
+          "harvest": "rice_harvest"
+        },
+        "plantOnly": {
+          "seed": "plant-only/rice_seed",
+          "sprout": "plant-only/rice_sprout",
+          "growing": "plant-only/rice_growing",
+          "mature": "plant-only/rice_mature"
+        },
+        "surface": "rice_paddy"
       }
     },
     "validationSizesPx": {
@@ -418,12 +462,180 @@
           84,
           49
         ]
+      },
+      "plant-only/rice_growing": {
+        "title": "水稻 · 分蘖 · 纯作物",
+        "source": "source/plant-only/rice_growing.svg",
+        "png": "exports/plant-only/rice_growing.png",
+        "godotPath": "res://assets/crops/rice_growing.png",
+        "groundAnchorPx": [
+          96,
+          112
+        ],
+        "sha256": "961e341c8c3d298925ecae797f97e7ad448d2a808d67d883089183d6371414c3",
+        "contentBoundsPx": [
+          32,
+          20,
+          127,
+          96
+        ]
+      },
+      "plant-only/rice_mature": {
+        "title": "水稻 · 垂穗 · 纯作物",
+        "source": "source/plant-only/rice_mature.svg",
+        "png": "exports/plant-only/rice_mature.png",
+        "godotPath": "res://assets/crops/rice_mature.png",
+        "groundAnchorPx": [
+          96,
+          112
+        ],
+        "sha256": "c1bb6093ae3a4a90171ff03122fa1dad447e4f4328911dc492602d26182f5c74",
+        "contentBoundsPx": [
+          14,
+          10,
+          164,
+          107
+        ]
+      },
+      "plant-only/rice_seed": {
+        "title": "水稻 · 浸种 · 纯作物",
+        "source": "source/plant-only/rice_seed.svg",
+        "png": "exports/plant-only/rice_seed.png",
+        "godotPath": "res://assets/crops/rice_seed.png",
+        "groundAnchorPx": [
+          96,
+          112
+        ],
+        "sha256": "d0fc29f19e1dd38f0238ac50bdbc4c7f40da93df45653d2dd10226021d0a9153",
+        "contentBoundsPx": [
+          66,
+          91,
+          59,
+          35
+        ]
+      },
+      "plant-only/rice_sprout": {
+        "title": "水稻 · 新秧 · 纯作物",
+        "source": "source/plant-only/rice_sprout.svg",
+        "png": "exports/plant-only/rice_sprout.png",
+        "godotPath": "res://assets/crops/rice_sprout.png",
+        "groundAnchorPx": [
+          96,
+          112
+        ],
+        "sha256": "afb8bdd9a4bd3ea690df60f1606dc871ec90787e20f8908e847e1133adfff8c9",
+        "contentBoundsPx": [
+          60,
+          53,
+          74,
+          63
+        ]
+      },
+      "rice_growing": {
+        "title": "水稻 · 分蘖",
+        "source": "source/rice_growing.svg",
+        "png": "exports/rice_growing.png",
+        "groundAnchorPx": [
+          96,
+          112
+        ],
+        "sha256": "717971df724dc16bd6aaa399d6c22c4baa6f56cf15ed19545c4dcc271505e58f",
+        "contentBoundsPx": [
+          19,
+          20,
+          154,
+          116
+        ]
+      },
+      "rice_harvest": {
+        "title": "水稻 · 稻捆",
+        "source": "source/rice_harvest.svg",
+        "png": "exports/rice_harvest.png",
+        "godotPath": "res://assets/crops/rice_harvest.png",
+        "gripPx": [
+          67,
+          113
+        ],
+        "handScale": 0.66,
+        "sha256": "62621fc68792882a7566e863e17bd84e1a1fbdc295063446edda193e939667b5",
+        "contentBoundsPx": [
+          23,
+          14,
+          147,
+          139
+        ]
+      },
+      "rice_mature": {
+        "title": "水稻 · 垂穗",
+        "source": "source/rice_mature.svg",
+        "png": "exports/rice_mature.png",
+        "groundAnchorPx": [
+          96,
+          112
+        ],
+        "sha256": "827cdf72f695324f9010a0f35347e0969c0173317076f51f49d2c1a104e64375",
+        "contentBoundsPx": [
+          14,
+          10,
+          164,
+          126
+        ]
+      },
+      "rice_paddy": {
+        "title": "水稻 · 单独稻田浅水层",
+        "source": "source/rice_paddy.svg",
+        "png": "exports/rice_paddy.png",
+        "groundAnchorPx": [
+          96,
+          112
+        ],
+        "sha256": "ad3506d5a3575adfd0c2fb803d6d16f55414cc05275dce6446542e8efaf67242",
+        "contentBoundsPx": [
+          19,
+          69,
+          154,
+          67
+        ]
+      },
+      "rice_seed": {
+        "title": "水稻 · 浸种",
+        "source": "source/rice_seed.svg",
+        "png": "exports/rice_seed.png",
+        "groundAnchorPx": [
+          96,
+          112
+        ],
+        "sha256": "f8b05bee1926b687de42a0651baf1f87bb7c983262bd3a3303525710c58ba123",
+        "contentBoundsPx": [
+          19,
+          69,
+          154,
+          67
+        ]
+      },
+      "rice_sprout": {
+        "title": "水稻 · 新秧",
+        "source": "source/rice_sprout.svg",
+        "png": "exports/rice_sprout.png",
+        "groundAnchorPx": [
+          96,
+          112
+        ],
+        "sha256": "00a04075fbbcb891f0d8060964a991f0777e468a154c465e7310b72157ae3614",
+        "contentBoundsPx": [
+          19,
+          53,
+          154,
+          83
+        ]
       }
     }
   },
   "previewChecksums": {
-    "previews/contact-sheet.png": "0069c7d9c76257bb1ffef01db8d179014e48fdfbe4cee668fc7b8879eb2ce382",
+    "previews/contact-sheet.png": "bd8f5a3a2be5ec7df16ab4aacd12ea526d5f9ddec8daf5fa8036f559af51b224",
     "previews/placement-guide.png": "ba1ce5b01d71f4283bdf05a15d8550b5d3cd4b9c61b92924e6707220baa11880",
-    "previews/ui-size.png": "6776dfb7eecd1f7f56016e0e26a2123ae1ec4adcaca91f18d32c2d53f8ced0c7"
+    "previews/ui-size.png": "6776dfb7eecd1f7f56016e0e26a2123ae1ec4adcaca91f18d32c2d53f8ced0c7",
+    "previews/rice-placement-guide.png": "be234aff4518fd25ff38599451933c18745faf0275751e7f3a63a697f42ff4f2",
+    "previews/rice-ui-size.png": "ba5db16488760a50ed57486e24edff3ad412384684de221a70272c62be30364c"
   }
 }

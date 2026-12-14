@@ -551,6 +551,14 @@
           "exporter": "export.py",
           "notes": "README.md",
           "placement-guide": "previews/placement-guide.png",
+          "plant-only-rice_growing-png": "exports/plant-only/rice_growing.png",
+          "plant-only-rice_growing-source": "source/plant-only/rice_growing.svg",
+          "plant-only-rice_mature-png": "exports/plant-only/rice_mature.png",
+          "plant-only-rice_mature-source": "source/plant-only/rice_mature.svg",
+          "plant-only-rice_seed-png": "exports/plant-only/rice_seed.png",
+          "plant-only-rice_seed-source": "source/plant-only/rice_seed.svg",
+          "plant-only-rice_sprout-png": "exports/plant-only/rice_sprout.png",
+          "plant-only-rice_sprout-source": "source/plant-only/rice_sprout.svg",
           "radish_growing-png": "exports/radish_growing.png",
           "radish_growing-source": "source/radish_growing.svg",
           "radish_harvest-png": "exports/radish_harvest.png",
@@ -561,6 +569,20 @@
           "radish_seed-source": "source/radish_seed.svg",
           "radish_sprout-png": "exports/radish_sprout.png",
           "radish_sprout-source": "source/radish_sprout.svg",
+          "rice-placement-guide": "previews/rice-placement-guide.png",
+          "rice-ui-size": "previews/rice-ui-size.png",
+          "rice_growing-png": "exports/rice_growing.png",
+          "rice_growing-source": "source/rice_growing.svg",
+          "rice_harvest-png": "exports/rice_harvest.png",
+          "rice_harvest-source": "source/rice_harvest.svg",
+          "rice_mature-png": "exports/rice_mature.png",
+          "rice_mature-source": "source/rice_mature.svg",
+          "rice_paddy-png": "exports/rice_paddy.png",
+          "rice_paddy-source": "source/rice_paddy.svg",
+          "rice_seed-png": "exports/rice_seed.png",
+          "rice_seed-source": "source/rice_seed.svg",
+          "rice_sprout-png": "exports/rice_sprout.png",
+          "rice_sprout-source": "source/rice_sprout.svg",
           "soil_plot-png": "exports/soil_plot.png",
           "soil_plot-source": "source/soil_plot.svg",
           "ui-size": "previews/ui-size.png",
@@ -614,6 +636,23 @@
                 "sprout": "radish_sprout"
               },
               "title": "红白萝卜"
+            },
+            "rice": {
+              "plantOnly": {
+                "growing": "plant-only/rice_growing",
+                "mature": "plant-only/rice_mature",
+                "seed": "plant-only/rice_seed",
+                "sprout": "plant-only/rice_sprout"
+              },
+              "stages": {
+                "growing": "rice_growing",
+                "harvest": "rice_harvest",
+                "mature": "rice_mature",
+                "seed": "rice_seed",
+                "sprout": "rice_sprout"
+              },
+              "surface": "rice_paddy",
+              "title": "水稻"
             },
             "wheat": {
               "stages": {
@@ -712,6 +751,74 @@
               "source": "source/carrot_sprout.svg",
               "title": "胡萝卜 · 幼苗"
             },
+            "plant-only/rice_growing": {
+              "contentBoundsPx": [
+                32,
+                20,
+                127,
+                96
+              ],
+              "godotPath": "res://assets/crops/rice_growing.png",
+              "groundAnchorPx": [
+                96,
+                112
+              ],
+              "png": "exports/plant-only/rice_growing.png",
+              "sha256": "961e341c8c3d298925ecae797f97e7ad448d2a808d67d883089183d6371414c3",
+              "source": "source/plant-only/rice_growing.svg",
+              "title": "水稻 · 分蘖 · 纯作物"
+            },
+            "plant-only/rice_mature": {
+              "contentBoundsPx": [
+                14,
+                10,
+                164,
+                107
+              ],
+              "godotPath": "res://assets/crops/rice_mature.png",
+              "groundAnchorPx": [
+                96,
+                112
+              ],
+              "png": "exports/plant-only/rice_mature.png",
+              "sha256": "c1bb6093ae3a4a90171ff03122fa1dad447e4f4328911dc492602d26182f5c74",
+              "source": "source/plant-only/rice_mature.svg",
+              "title": "水稻 · 垂穗 · 纯作物"
+            },
+            "plant-only/rice_seed": {
+              "contentBoundsPx": [
+                66,
+                91,
+                59,
+                35
+              ],
+              "godotPath": "res://assets/crops/rice_seed.png",
+              "groundAnchorPx": [
+                96,
+                112
+              ],
+              "png": "exports/plant-only/rice_seed.png",
+              "sha256": "d0fc29f19e1dd38f0238ac50bdbc4c7f40da93df45653d2dd10226021d0a9153",
+              "source": "source/plant-only/rice_seed.svg",
+              "title": "水稻 · 浸种 · 纯作物"
+            },
+            "plant-only/rice_sprout": {
+              "contentBoundsPx": [
+                60,
+                53,
+                74,
+                63
+              ],
+              "godotPath": "res://assets/crops/rice_sprout.png",
+              "groundAnchorPx": [
+                96,
+                112
+              ],
+              "png": "exports/plant-only/rice_sprout.png",
+              "sha256": "afb8bdd9a4bd3ea690df60f1606dc871ec90787e20f8908e847e1133adfff8c9",
+              "source": "source/plant-only/rice_sprout.svg",
+              "title": "水稻 · 新秧 · 纯作物"
+            },
             "radish_growing": {
               "contentBoundsPx": [
                 30,
@@ -796,6 +903,104 @@
               "sha256": "474ebc495d494ff3a9f45c4e61956563095a39647c2b16ab552344d26c2604e0",
               "source": "source/radish_sprout.svg",
               "title": "红白萝卜 · 幼苗"
+            },
+            "rice_growing": {
+              "contentBoundsPx": [
+                19,
+                20,
+                154,
+                116
+              ],
+              "groundAnchorPx": [
+                96,
+                112
+              ],
+              "png": "exports/rice_growing.png",
+              "sha256": "717971df724dc16bd6aaa399d6c22c4baa6f56cf15ed19545c4dcc271505e58f",
+              "source": "source/rice_growing.svg",
+              "title": "水稻 · 分蘖"
+            },
+            "rice_harvest": {
+              "contentBoundsPx": [
+                23,
+                14,
+                147,
+                139
+              ],
+              "godotPath": "res://assets/crops/rice_harvest.png",
+              "gripPx": [
+                67,
+                113
+              ],
+              "handScale": 0.66,
+              "png": "exports/rice_harvest.png",
+              "sha256": "62621fc68792882a7566e863e17bd84e1a1fbdc295063446edda193e939667b5",
+              "source": "source/rice_harvest.svg",
+              "title": "水稻 · 稻捆"
+            },
+            "rice_mature": {
+              "contentBoundsPx": [
+                14,
+                10,
+                164,
+                126
+              ],
+              "groundAnchorPx": [
+                96,
+                112
+              ],
+              "png": "exports/rice_mature.png",
+              "sha256": "827cdf72f695324f9010a0f35347e0969c0173317076f51f49d2c1a104e64375",
+              "source": "source/rice_mature.svg",
+              "title": "水稻 · 垂穗"
+            },
+            "rice_paddy": {
+              "contentBoundsPx": [
+                19,
+                69,
+                154,
+                67
+              ],
+              "groundAnchorPx": [
+                96,
+                112
+              ],
+              "png": "exports/rice_paddy.png",
+              "sha256": "ad3506d5a3575adfd0c2fb803d6d16f55414cc05275dce6446542e8efaf67242",
+              "source": "source/rice_paddy.svg",
+              "title": "水稻 · 单独稻田浅水层"
+            },
+            "rice_seed": {
+              "contentBoundsPx": [
+                19,
+                69,
+                154,
+                67
+              ],
+              "groundAnchorPx": [
+                96,
+                112
+              ],
+              "png": "exports/rice_seed.png",
+              "sha256": "f8b05bee1926b687de42a0651baf1f87bb7c983262bd3a3303525710c58ba123",
+              "source": "source/rice_seed.svg",
+              "title": "水稻 · 浸种"
+            },
+            "rice_sprout": {
+              "contentBoundsPx": [
+                19,
+                53,
+                154,
+                83
+              ],
+              "groundAnchorPx": [
+                96,
+                112
+              ],
+              "png": "exports/rice_sprout.png",
+              "sha256": "00a04075fbbcb891f0d8060964a991f0777e468a154c465e7310b72157ae3614",
+              "source": "source/rice_sprout.svg",
+              "title": "水稻 · 新秧"
             },
             "soil_plot": {
               "contentBoundsPx": [
@@ -941,20 +1146,27 @@
         "id": "kitchen-garden-crops",
         "preview": "previews/contact-sheet.png",
         "previewChecksums": {
-          "previews/contact-sheet.png": "0069c7d9c76257bb1ffef01db8d179014e48fdfbe4cee668fc7b8879eb2ce382",
+          "previews/contact-sheet.png": "bd8f5a3a2be5ec7df16ab4aacd12ea526d5f9ddec8daf5fa8036f559af51b224",
           "previews/placement-guide.png": "ba1ce5b01d71f4283bdf05a15d8550b5d3cd4b9c61b92924e6707220baa11880",
+          "previews/rice-placement-guide.png": "be234aff4518fd25ff38599451933c18745faf0275751e7f3a63a697f42ff4f2",
+          "previews/rice-ui-size.png": "ba5db16488760a50ed57486e24edff3ad412384684de221a70272c62be30364c",
           "previews/ui-size.png": "6776dfb7eecd1f7f56016e0e26a2123ae1ec4adcaca91f18d32c2d53f8ced0c7"
         },
         "provenance": {
           "date": "2026-12-09",
           "note": "作物、地块与摆放示意均取自本次原创绘画。源图包含可编辑路径、渐变、裁切和笔触。",
+          "rice": {
+            "date": "2026-12-14",
+            "note": "追加原创自包含矢量画稿与无地面分层。",
+            "source": "雾汀镇 · 水稻与浅水田"
+          },
           "source": "浮岛小镇 · 田间作物绘制"
         },
         "rights": {
           "note": "为浮岛小镇原创绘制。公开再授权由项目维护者确认。",
           "status": "unspecified"
         },
-        "summary": "胡萝卜、小麦、红白萝卜从种子到收获物的原创绘画，配共用落地点的斜俯视地块和独立透明贴图。",
+        "summary": "胡萝卜、小麦、红白萝卜和水稻，从种子到收获物。旱地与浅水田共用锚点，另附可独立种在立体梯田上的四幅稻株。",
         "tags": [
           "floating-isle-town",
           "crops",
