@@ -1,0 +1,12 @@
+{
+  "lamp_haze.gdshader": "7d7baa2d378b14330fe2dce127f481270de2e99eec8cc2623588ca08e803b827",
+  "reflected_sky.gdshaderinc": "a9dbadde1cb3c50b97157c8c0b7c9fe7fa96da698457988007b097e8b48f85f9",
+  "river_flow.gdshader": "23f25f89a7cd197db07197db7f3f3ae2a2d818502e4f7f7f11a6a8e4793729bb",
+  "river_flow_cpu.gdshader": "6e211b1245249a4ea665cf37c1a757c3953786ed3aba1bc1c84f7e9b11adba20",
+  "room_light.gdshaderinc": "f58ca579e71f27a8d5c0ac08c740a08e76a29d4adfc771a5bd8b21d37caf7564",
+  "town_finish_array.gdshader": "ff299eb5fd40cc065ec512f426bcf2e0135484fb2f38f7caa6f7271cb8ed0b1b",
+  "town_finish_array_cut.gdshader": "2d4e5b96947a40ac602d00e0ee5e197e6e4655762c02e2d0cfb22ad9961c2391",
+  "valley_mist.gdshader": "4985f37579ac03a060e6b24babdc68c759f94ba410774e817d9461a8a51ee12c",
+  "valley_mist_core.gdshaderinc": "973df59ada24b969190b9067cd2d77dee48f649b0a0d486e948c521d52fe2933",
+  "valley_mist_fast.gdshader": "2dd0cb19dd45d9e34d6b2077978871f56378f13a092c6158af722aebca8e2015"
+}

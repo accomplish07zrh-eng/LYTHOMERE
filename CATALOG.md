@@ -58,6 +58,14 @@ Light, weather, sky, particles and environmental motion.
 
 [Preview](collection/atmosphere/brumere-surface-finishes/preview.jpg) · [Manifest](collection/atmosphere/brumere-surface-finishes/asset.json)
 
+### [雨过河埠 · 沿岸光色与街石](collection/atmosphere/quays-after-rain)
+
+车辙间的薄雪，湿石上的天光，雾中断续的琥珀色灯影。保留两档河流、分层雾、剖切街面、岸柳与三节车厢的移动光。
+
+*godot4 · gl-compatibility · water · lighting · weather · riverbank*
+
+[Manifest](collection/atmosphere/quays-after-rain/asset.json)
+
 ## Characters · 人物
 
 可独立演出、具有自身形体和动作语言的角色。
