@@ -1,0 +1,394 @@
+{
+  "parts": [
+    {
+      "number": 1,
+      "id": "casement",
+      "file": "exports/casement.glb",
+      "pivot": "window",
+      "minMM": [
+        -505.0,
+        -628.0,
+        0.0
+      ],
+      "maxMM": [
+        505.0,
+        620.0,
+        112.0
+      ],
+      "sizeMM": [
+        1010.0,
+        1248.0,
+        112.0
+      ],
+      "vertices": 168,
+      "triangles": 84,
+      "sha256": "433ab0d7b705a0bf39481bfdda42dea1dd9f4ead50516ec40317c44a3db37980"
+    },
+    {
+      "number": 2,
+      "id": "shutter",
+      "file": "exports/shutter.glb",
+      "pivot": "window",
+      "minMM": [
+        -505.0,
+        -628.0,
+        0.0
+      ],
+      "maxMM": [
+        712.0,
+        620.0,
+        112.0
+      ],
+      "sizeMM": [
+        1217.0,
+        1248.0,
+        112.0
+      ],
+      "vertices": 264,
+      "triangles": 132,
+      "sha256": "30cba3c9af44fec562add84d98ff2259e4cbcb8d1338b916f0e9a1b7bfc32817"
+    },
+    {
+      "number": 3,
+      "id": "gable-vent",
+      "file": "exports/gable-vent.glb",
+      "pivot": "wall",
+      "minMM": [
+        -304.0,
+        -265.5,
+        0.0
+      ],
+      "maxMM": [
+        304.0,
+        215.0,
+        71.0
+      ],
+      "sizeMM": [
+        608.0,
+        480.5,
+        71.0
+      ],
+      "vertices": 168,
+      "triangles": 84,
+      "sha256": "6d02fd29aa8f41cc0ab3071fa1a83be5049f97461235f1815ab70b6fb8c13ed1"
+    },
+    {
+      "number": 4,
+      "id": "eave-stay",
+      "file": "exports/eave-stay.glb",
+      "pivot": "wall",
+      "minMM": [
+        -68.5,
+        -69.5,
+        0.0
+      ],
+      "maxMM": [
+        68.5,
+        189.5,
+        532.0
+      ],
+      "sizeMM": [
+        137.0,
+        259.0,
+        532.0
+      ],
+      "vertices": 72,
+      "triangles": 36,
+      "sha256": "1d8b2b72441ee6d1fd52fa55fd230ab10a8bb4621eb86bcf498906b1ba2d63ff"
+    },
+    {
+      "number": 5,
+      "id": "ridge-finial",
+      "file": "exports/ridge-finial.glb",
+      "pivot": "base",
+      "minMM": [
+        -169.31,
+        0.0,
+        -169.31
+      ],
+      "maxMM": [
+        169.31,
+        459.832,
+        169.31
+      ],
+      "sizeMM": [
+        338.619,
+        459.832,
+        338.619
+      ],
+      "vertices": 72,
+      "triangles": 36,
+      "sha256": "1fd88a118ec9fc1845a6a4a658938efe71f1ee6984cfc1f534a15f4059b04c26"
+    },
+    {
+      "number": 6,
+      "id": "clock-ring",
+      "file": "exports/clock-ring.glb",
+      "pivot": "wall",
+      "minMM": [
+        -633.0,
+        -633.0,
+        0.0
+      ],
+      "maxMM": [
+        633.0,
+        633.0,
+        79.0
+      ],
+      "sizeMM": [
+        1266.0,
+        1266.0,
+        79.0
+      ],
+      "vertices": 384,
+      "triangles": 192,
+      "sha256": "35a1ff75f9bb4bcfc0deaefdfad5cc497e419a05e4c55e0da0632775be67a975"
+    },
+    {
+      "number": 7,
+      "id": "station-arch",
+      "file": "exports/station-arch.glb",
+      "pivot": "spring",
+      "minMM": [
+        -2275.0,
+        0.0,
+        0.0
+      ],
+      "maxMM": [
+        2275.0,
+        1703.0,
+        108.0
+      ],
+      "sizeMM": [
+        4550.0,
+        1703.0,
+        108.0
+      ],
+      "vertices": 520,
+      "triangles": 260,
+      "sha256": "3ce351c9f2d7be675d14bd092467fb89ad301ab7b47b42cdc9ea23b1f0dda049"
+    },
+    {
+      "number": 8,
+      "id": "enamel-star",
+      "file": "exports/enamel-star.glb",
+      "pivot": "wall",
+      "minMM": [
+        -248.0,
+        -248.0,
+        0.0
+      ],
+      "maxMM": [
+        248.0,
+        248.0,
+        87.0
+      ],
+      "sizeMM": [
+        496.0,
+        496.0,
+        87.0
+      ],
+      "vertices": 200,
+      "triangles": 100,
+      "sha256": "0129db6f0981e370b7aa6319230f55695990db26ab1b9406ac2ac19f23983f20"
+    },
+    {
+      "number": 9,
+      "id": "signal-window",
+      "file": "exports/signal-window.glb",
+      "pivot": "window",
+      "minMM": [
+        -1034.0,
+        -660.5,
+        0.0
+      ],
+      "maxMM": [
+        1034.0,
+        644.5,
+        126.0
+      ],
+      "sizeMM": [
+        2068.0,
+        1305.0,
+        126.0
+      ],
+      "vertices": 168,
+      "triangles": 84,
+      "sha256": "dd0caf72fb6af53cd84cb133216cafa9837f9d570000bda49fdccb502c3b2f5f"
+    },
+    {
+      "number": 10,
+      "id": "canopy-fan",
+      "file": "exports/canopy-fan.glb",
+      "pivot": "chord",
+      "minMM": [
+        -1419.019,
+        -37.932,
+        -45.5
+      ],
+      "maxMM": [
+        1419.019,
+        455.0,
+        82.0
+      ],
+      "sizeMM": [
+        2838.037,
+        492.932,
+        127.5
+      ],
+      "vertices": 328,
+      "triangles": 164,
+      "sha256": "77b03744ab8a49e60b33102852cd258ee2f726b5de5149fa1fc1ce4780a792f3"
+    },
+    {
+      "number": 11,
+      "id": "platform-sign",
+      "file": "exports/platform-sign.glb",
+      "pivot": "wall",
+      "minMM": [
+        -1057.5,
+        -232.5,
+        0.0
+      ],
+      "maxMM": [
+        1057.5,
+        232.5,
+        68.0
+      ],
+      "sizeMM": [
+        2115.0,
+        465.0,
+        68.0
+      ],
+      "vertices": 272,
+      "triangles": 136,
+      "sha256": "71ce959c004d3e91120ef8d2d5940b4ae757cfca2455e38bea7ee951433e8391"
+    },
+    {
+      "number": 12,
+      "id": "portal-tablet",
+      "file": "exports/portal-tablet.glb",
+      "pivot": "wall",
+      "minMM": [
+        -408.0,
+        -114.5,
+        0.0
+      ],
+      "maxMM": [
+        408.0,
+        114.5,
+        91.0
+      ],
+      "sizeMM": [
+        816.0,
+        229.0,
+        91.0
+      ],
+      "vertices": 144,
+      "triangles": 72,
+      "sha256": "8ee8bf241df84f766b27a0c75498a88541c20af32a5c70789f150e2a3f02650d"
+    },
+    {
+      "number": 13,
+      "id": "bridge-key",
+      "file": "exports/bridge-key.glb",
+      "pivot": "wall",
+      "minMM": [
+        -247.0,
+        -127.0,
+        0.0
+      ],
+      "maxMM": [
+        247.0,
+        183.0,
+        156.0
+      ],
+      "sizeMM": [
+        494.0,
+        310.0,
+        156.0
+      ],
+      "vertices": 72,
+      "triangles": 36,
+      "sha256": "72a4f2988f99d22a38ae0ab10e0f6385b447c271d536173a301dc8f8d8e2006c"
+    },
+    {
+      "number": 14,
+      "id": "bridge-impost",
+      "file": "exports/bridge-impost.glb",
+      "pivot": "wall",
+      "minMM": [
+        -1281.0,
+        -386.0,
+        0.0
+      ],
+      "maxMM": [
+        509.0,
+        459.0,
+        116.0
+      ],
+      "sizeMM": [
+        1790.0,
+        845.0,
+        116.0
+      ],
+      "vertices": 120,
+      "triangles": 60,
+      "sha256": "8d2efe2f2d395bf7cd0be9883573bd291936b72563962fe9b836e170c9789b45"
+    },
+    {
+      "number": 15,
+      "id": "girder-strap",
+      "file": "exports/girder-strap.glb",
+      "pivot": "wall",
+      "minMM": [
+        -121.5,
+        -202.0,
+        0.0
+      ],
+      "maxMM": [
+        121.5,
+        198.5,
+        90.0
+      ],
+      "sizeMM": [
+        243.0,
+        400.5,
+        90.0
+      ],
+      "vertices": 72,
+      "triangles": 36,
+      "sha256": "6589421098a3e01b5438558e314173600141fd19a40dc20216624246dd3a88f8"
+    },
+    {
+      "number": 16,
+      "id": "sleeper-clip",
+      "file": "exports/sleeper-clip.glb",
+      "pivot": "base",
+      "minMM": [
+        -58.0,
+        0.0,
+        -61.0
+      ],
+      "maxMM": [
+        58.0,
+        35.0,
+        61.0
+      ],
+      "sizeMM": [
+        116.0,
+        35.0,
+        122.0
+      ],
+      "vertices": 48,
+      "triangles": 24,
+      "sha256": "5c3bc60444d13c67a5aa32af2336a4250f166d6e72372357867986383b5fc195"
+    }
+  ],
+  "assembly": {
+    "file": "exports/joinery.glb",
+    "sha256": "0b57b92df4d098be513c3992517098a366621af65f97e348643deacb197cd119",
+    "triangles": 1536,
+    "vertices": 3072
+  }
+}

@@ -22,6 +22,14 @@ Built spaces and their structural details.
 
 [Preview](collection/architecture/brumere-houses-and-shops/preview.jpg) · [Manifest](collection/architecture/brumere-houses-and-shops/asset.json)
 
+### [雾汀镇的窗、星拱与桥饰](collection/architecture/brumere-river-joinery)
+
+从河街的侧窗到山口的铜牌，十六件可拆用的建筑与铁路饰件。附独立 GLB、原比例合展、可编辑立面图和毫米制绘制源。
+
+*brumere · architecture · railway · joinery · gltf · svg*
+
+[Preview](collection/architecture/brumere-river-joinery/plates/joinery.png) · [Manifest](collection/architecture/brumere-river-joinery/asset.json)
+
 ## Atmosphere · 氛围
 
 Light, weather, sky, particles and environmental motion.

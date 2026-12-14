@@ -155,6 +155,70 @@
       "path": "collection/architecture/brumere-houses-and-shops"
     },
     {
+      "collection": "architecture",
+      "manifest": {
+        "dependencies": {
+          "rebuild": "Python 3.10+ standard library",
+          "runtime": []
+        },
+        "files": {
+          "assembly": "exports/joinery.glb",
+          "bridge-impost": "exports/bridge-impost.glb",
+          "bridge-key": "exports/bridge-key.glb",
+          "canopy-fan": "exports/canopy-fan.glb",
+          "casement": "exports/casement.glb",
+          "clock-ring": "exports/clock-ring.glb",
+          "eave-stay": "exports/eave-stay.glb",
+          "elevations": "source/elevations.svg",
+          "enamel-star": "exports/enamel-star.glb",
+          "gable-vent": "exports/gable-vent.glb",
+          "geometry": "source/forms.py",
+          "girder-strap": "exports/girder-strap.glb",
+          "guide": "README.md",
+          "illustration": "source/plate.py",
+          "inventory": "exports/inventory.json",
+          "platform-sign": "exports/platform-sign.glb",
+          "portal-tablet": "exports/portal-tablet.glb",
+          "reader": "source/readback.py",
+          "rebuild": "rebuild.py",
+          "ridge-finial": "exports/ridge-finial.glb",
+          "shutter": "exports/shutter.glb",
+          "signal-window": "exports/signal-window.glb",
+          "sleeper-clip": "exports/sleeper-clip.glb",
+          "source": "source/joinery.py",
+          "station-arch": "exports/station-arch.glb",
+          "tests": "check.py",
+          "writer": "source/gltf.py"
+        },
+        "format": "glTF 2.0 binary",
+        "frontAxis": "+Z",
+        "id": "brumere-river-joinery",
+        "preview": "plates/joinery.png",
+        "provenance": {
+          "author": "Brumère · 雾汀镇项目组",
+          "note": "项目原创的建筑外饰与铁路固定饰件。依照原饰件造型、局部尺寸和色板独立重绘，补齐背面、镶层厚度和接缝。立面图为手绘矢量，立体图从本目录的十六份单件 GLB 正交投影生成。",
+          "source": "Brumère · 雾汀镇"
+        },
+        "rights": {
+          "scope": "项目原创的十六件建筑与铁路局部饰件、独立绘制源文件和展图。公开陈列不授予第三方再分发许可。",
+          "status": "project-publication-only"
+        },
+        "summary": "从河街的侧窗到山口的铜牌，十六件可拆用的建筑与铁路饰件。附独立 GLB、原比例合展、可编辑立面图和毫米制绘制源。",
+        "tags": [
+          "brumere",
+          "architecture",
+          "railway",
+          "joinery",
+          "gltf",
+          "svg"
+        ],
+        "title": "雾汀镇的窗、星拱与桥饰",
+        "units": "metres",
+        "upAxis": "+Y"
+      },
+      "path": "collection/architecture/brumere-river-joinery"
+    },
+    {
       "collection": "atmosphere",
       "manifest": {
         "engine": "Godot 4.7.2 (gl_compatibility / Forward Mobile D3D12 & Vulkan / OpenGL 3.3 / WebGL 2.0)",

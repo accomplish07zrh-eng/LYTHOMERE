@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1320" width="1600" height="1320" role="img" aria-labelledby="title desc">
+  <title id="title">Brumère · River joinery</title>
+  <desc id="desc">Sixteen original building and railway ornaments in elevation, with a profile of the eave bracket and a plan of the sleeper clip. The drawings are individually scaled.</desc>
+  <defs>
+    <style>
+      .ink { fill:#354845 }
+      .jade { fill:#41645e }
+      .brass { fill:#ae8451 }
+      .copper { fill:#68867c }
+      .stone { fill:#b9a589 }
+      .label { font: 16px Georgia,serif; letter-spacing:1px; text-anchor:middle; fill:#344a44 }
+      .small { font: 13px sans-serif; letter-spacing:3px; fill:#786446 }
+      .num { fill:#9a533f; font-style:italic }
+    </style>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#5b6d6a"/><stop offset="1" stop-color="#91a19a"/>
+    </linearGradient>
+    <linearGradient id="ochre" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#777664"/><stop offset="1" stop-color="#afad94"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#5d655c"/><stop offset="1" stop-color="#94a092"/>
+    </linearGradient>
+    <!-- Full-size local drawings. Positive SVG y points down. -->
+    <g id="window-stock">
+      <rect x="-440" y="-565" width="880" height="1130" fill="#403b35"/>
+      <rect x="-417" y="-542.5" width="834" height="1085"/>
+    </g>
+    <path id="bars" d="M-21-497.5H21V497.5H-21Z M-377.5-186.3H377.5V-143.3H-377.5Z"/>
+    <path id="ledges" d="M-475-620H475V-538H-475Z M-505 540H505V628H-505Z"/>
+    <g id="casement" fill="#49655e">
+      <use href="#window-stock"/>
+      <rect x="-366" y="-486" width="732" height="972" fill="url(#sky)"/>
+      <use href="#bars"/><use href="#ledges" class="stone"/>
+    </g>
+    <g id="shutter" fill="#714d42">
+      <use href="#window-stock"/>
+      <rect x="-366" y="-486" width="732" height="972" fill="url(#ochre)"/>
+      <use href="#bars"/><use href="#ledges" fill="#aa9577"/>
+      <path d="M454-515H712V515H454Z"/>
+      <path d="M583-495V495" stroke="#83645b" stroke-width="15"/>
+      <path d="M477.5-329.6h211M477.5 329.6h211" stroke="#403b35" stroke-width="48"/>
+    </g>
+    <g id="gable-vent">
+      <rect x="-265" y="-215" width="530" height="430" fill="#49655e"/>
+      <rect x="-225.5" y="-180" width="451" height="360" fill="#403b35"/>
+      <path d="M-218.5-118.5h437M-218.5-39.5h437M-218.5 39.5h437M-218.5 118.5h437" stroke="#728c85" stroke-width="42"/>
+      <rect x="-304" y="198.5" width="608" height="67" class="stone"/>
+    </g>
+    <g id="eave-stay" fill="#394544">
+      <path d="M18-150 466 0" stroke="#67837c" stroke-width="50"/>
+      <path d="M0-189.5H49V69.5H0Z M1-66.5H532V66.5H1Z"/>
+    </g>
+    <g id="ridge-finial" transform="scale(1.46)">
+      <rect x="-39.598" y="-218.5" width="79.196" height="145" fill="#67837c"/>
+      <rect x="0" y="-218.5" width="39.598" height="145" fill="#59746c"/>
+      <path d="M-115.966 0V-98H115.966V0Z" fill="#394544"/>
+      <path d="M0 0V-98H115.966V0Z" fill="#303c3b"/>
+      <rect x="-53" y="-53" width="106" height="106" transform="translate(0 -240) rotate(45)" fill="#c0985d"/>
+    </g>
+    <path id="facet" d="M-83.336-633H83.336L76.49-581H-76.49Z"/>
+    <g id="quarter">
+      <use href="#facet" fill="#c0985d"/>
+      <use href="#facet" transform="rotate(15)"/><use href="#facet" transform="rotate(30)"/>
+      <use href="#facet" transform="rotate(45)"/><use href="#facet" transform="rotate(60)"/>
+      <use href="#facet" transform="rotate(75)"/>
+    </g>
+    <g id="clock-ring" fill="#67837c" stroke="#f3ecdc" stroke-width="1.75">
+      <use href="#quarter"/><use href="#quarter" transform="rotate(90)"/>
+      <use href="#quarter" transform="rotate(180)"/><use href="#quarter" transform="rotate(270)"/>
+    </g>
+    <path id="dodecagon" d="M100 0 86.6025 50 50 86.6025 0 100-50 86.6025-86.6025 50-100 0-86.6025-50-50-86.6025 0-100 50-86.6025 86.6025-50Z"/>
+    <g id="medallion">
+      <use href="#dodecagon" fill="#c0985d"/>
+      <use href="#dodecagon" transform="scale(.81)"/>
+      <path d="M0-72 16.5-16.5 72 0 16.5 16.5 0 72-16.5 16.5-72 0-16.5-16.5Z" fill="#d9c69d"/>
+    </g>
+    <use id="enamel-star" href="#medallion" class="jade" transform="scale(2.48)"/>
+    <g id="half-arch">
+      <path class="jade" d="M2275 0 2240.44-270.03 2137.8-531.84 1970.21-777.5 1742.75-999.53 1462.34-1191.2 1137.5-1346.67 778.1-1461.22 395.05-1531.38 0-1555V-1509L387.06-1486.08 762.35-1418.0 1114.5-1306.83 1432.77-1155.96 1707.51-969.97 1930.37-754.5 2094.58-516.11 2195.14-262.04 2229 0Z"/>
+      <path class="brass" d="M2137.8-531.84 1970.21-777.5 1742.75-999.53 1707.51-969.97 1930.37-754.5 2094.58-516.11Z M395.05-1531.38 0-1555V-1509L387.06-1486.08Z"/>
+    </g>
+    <g id="station-arch">
+      <use href="#half-arch"/><use href="#half-arch" transform="scale(-1 1)"/>
+      <rect x="-109" y="-1635" width="218" height="300" class="stone"/>
+      <use href="#enamel-star" y="-1455"/>
+    </g>
+    <g id="signal-window">
+      <rect x="-986.5" y="-607" width="1973" height="1214" fill="#865c44"/>
+      <rect x="-929" y="-549.5" width="1858" height="1099" fill="url(#glass)"/>
+      <path d="M-309.667-548.5v1097M309.667-548.5v1097" stroke="#41645e" stroke-width="47"/>
+      <path d="M-928-212.107h1856" stroke="#41645e" stroke-width="46"/>
+      <rect x="-1009" y="-644.5" width="2018" height="76" class="jade"/>
+      <rect x="-1034" y="558.5" width="2068" height="102" class="copper"/>
+    </g>
+    <g id="canopy-fan" fill="none">
+      <path d="M-770 0 0-382 770 0" stroke="#68867c" stroke-width="47" stroke-linejoin="miter"/>
+      <path d="M0 31V-455" stroke="#68867c" stroke-width="65"/>
+      <path d="M-1408 0 0-409 1408 0" stroke="#41645e" stroke-width="79" stroke-linejoin="miter"/>
+      <path d="M-1401 0H1401" stroke="#41645e" stroke-width="74"/>
+      <use href="#medallion" transform="translate(0 -163) scale(1.17)" fill="#864f42"/>
+    </g>
+    <g id="platform-sign">
+      <rect x="-1057.5" y="-232.5" width="2115" height="465" class="jade"/>
+      <path d="M-935.5 0h687M248.5 0h687" stroke="#ae8451" stroke-width="21"/>
+      <use href="#medallion" transform="scale(1.7)" fill="#864f42"/>
+    </g>
+    <g id="portal-tablet">
+      <rect x="-408" y="-114.5" width="816" height="229" class="jade"/>
+      <path d="M-364 0H364" stroke="#ae8451" stroke-width="25"/>
+      <path d="M-339.5-40.5h81v81h-81Z M258.5-40.5h81v81h-81Z M-92.5-61.5h185v123h-185Z" class="brass"/>
+      <rect x="-58.5" y="-37.5" width="117" height="75" fill="#864f42"/>
+    </g>
+    <g id="bridge-key">
+      <rect x="-188" y="-127" width="376" height="254" fill="#b39775"/>
+      <rect x="-247" y="-183" width="494" height="86" class="stone"/>
+      <rect x="-43" y="-68" width="86" height="128" fill="#864f42"/>
+    </g>
+    <g id="bridge-impost">
+      <rect x="-1281" y="-459" width="1790" height="144" fill="#ac8a68"/>
+      <rect x="-206.5" y="-315" width="413" height="630" fill="#b7a387"/>
+      <rect x="-255.5" y="264" width="511" height="122" class="stone"/>
+      <rect x="-123.5" y="-210.5" width="247" height="351" fill="#967e65"/>
+      <rect x="-79" y="-155.5" width="158" height="241" fill="#ab987e"/>
+    </g>
+    <g id="girder-strap">
+      <rect x="-64.5" y="-198.5" width="129" height="397" class="jade"/>
+      <rect x="-121.5" y="124" width="243" height="78" class="copper"/>
+      <rect x="-26.5" y="-106.5" width="53" height="49" class="brass"/>
+    </g>
+    <g id="sleeper-clip">
+      <rect x="-58" y="-61" width="116" height="122" fill="#626965"/>
+      <rect x="-28.5" y="-18.5" width="57" height="63" class="brass"/>
+    </g>
+  </defs>
+  <rect width="1600" height="1320" fill="#f5efdf"/>
+  <path d="M36 36H1564V1284H36Z M68 141H1532M68 536H1532M68 919H1532M68 1221H1532" stroke="#bfa880" fill="none"/>
+  <use href="#medallion" transform="translate(99 90) scale(.274)" class="jade"/>
+  <text x="153" y="103" class="ink" font-family="Georgia,serif" font-size="47">Brumère <tspan fill="#99604c" font-style="italic">· River joinery</tspan></text>
+  <text x="1527" y="92" text-anchor="end" class="small">LYTHOMERE  /  ARCHITECTURE  ·  01 — 16</text>
+  <path d="M953 171V506" fill="none" stroke="#d8ccb1"/>
+  <use href="#station-arch" transform="translate(510 460) scale(.167)"/>
+  <use href="#canopy-fan" transform="translate(510 451) scale(.195)"/>
+  <use href="#platform-sign" transform="translate(1243 236) scale(.222)"/>
+  <use href="#portal-tablet" transform="translate(1243 409) scale(.422)"/>
+  <g class="label">
+    <text x="510" y="321"><tspan class="num">07</tspan>　Station arch</text>
+    <text x="510" y="498"><tspan class="num">10</tspan>　Canopy fan</text>
+    <text x="1243" y="322"><tspan class="num">11</tspan>　Platform sign</text>
+    <text x="1243" y="498"><tspan class="num">12</tspan>　Portal tablet</text>
+  </g>
+  <use href="#casement" transform="translate(181 705) scale(.193)"/>
+  <use href="#shutter" transform="translate(418 705) scale(.193)"/>
+  <use href="#signal-window" transform="translate(790 702) scale(.172)"/>
+  <use href="#gable-vent" transform="translate(1120 700) scale(.292)"/>
+  <use href="#clock-ring" transform="translate(1397 705) scale(.176)"/>
+  <g class="label">
+    <text x="181" y="881"><tspan class="num">01</tspan>　Casement</text>
+    <text x="438" y="881"><tspan class="num">02</tspan>　Shutter</text>
+    <text x="790" y="881"><tspan class="num">09</tspan>　Signal window</text>
+    <text x="1120" y="881"><tspan class="num">03</tspan>　Gable vent</text>
+    <text x="1397" y="881"><tspan class="num">06</tspan>　Clock ring</text>
+  </g>
+  <use href="#eave-stay" transform="translate(79 1083) scale(.32)"/>
+  <use href="#ridge-finial" transform="translate(351 1144) scale(.37)"/>
+  <use href="#enamel-star" transform="translate(540 1058) scale(.3)"/>
+  <use href="#bridge-key" transform="translate(739 1066) scale(.335)"/>
+  <use href="#bridge-impost" transform="translate(1042 1063) scale(.158)"/>
+  <use href="#girder-strap" transform="translate(1245 1058) scale(.405)"/>
+  <use href="#sleeper-clip" transform="translate(1442 1058) scale(1.02)"/>
+  <g class="label">
+    <text x="164" y="1187"><tspan class="num">04</tspan>　Eave stay</text>
+    <text x="351" y="1187"><tspan class="num">05</tspan>　Ridge finial</text>
+    <text x="540" y="1187"><tspan class="num">08</tspan>　Enamel star</text>
+    <text x="739" y="1187"><tspan class="num">13</tspan>　Bridge key</text>
+    <text x="981" y="1187"><tspan class="num">14</tspan>　Bridge impost</text>
+    <text x="1245" y="1187"><tspan class="num">15</tspan>　Girder strap</text>
+    <text x="1442" y="1187"><tspan class="num">16</tspan>　Sleeper clip</text>
+  </g>
+  <text x="73" y="1258" class="small">ELEVATIONS   /   04 IN PROFILE   /   16 IN PLAN</text>
+  <text x="1527" y="1258" text-anchor="end" class="small">INDIVIDUAL SCALES</text>
+</svg>
