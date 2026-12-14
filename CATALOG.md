@@ -110,6 +110,14 @@ Land, water, plants and organic forms.
 
 [Preview](collection/nature/brumere-river-gardens/preview.jpg) · [Manifest](collection/nature/brumere-river-gardens/asset.json)
 
+### [雾汀镇的垂柳与水岸花草](collection/nature/brumere-willow-sprays)
+
+一冠六枝，一枝两叉，一缕柳丝。附三朵小花的低灌、香蒲等五件地被，八份独立折面图、单件 GLB、原比例合展与透明矢量图。
+
+*brumere · nature · willow · wildflowers · reeds · gltf · svg*
+
+[Preview](collection/nature/brumere-willow-sprays/plates/plate.png) · [Manifest](collection/nature/brumere-willow-sprays/asset.json)
+
 ### [浮岛小镇 · 田间作物](collection/nature/kitchen-garden-crops)
 
 胡萝卜、小麦、红白萝卜和水稻，从种子到收获物。旱地与浅水田共用锚点，另附可独立种在立体梯田上的四幅稻株。
@@ -137,6 +145,14 @@ Everyday things, furnishings and crafted pieces.
 *sculpture · fountain · threejs*
 
 [Preview](collection/objects/brumere-orbital-fountain/preview.jpg) · [Manifest](collection/objects/brumere-orbital-fountain/asset.json)
+
+### [雾汀镇的书帖、面包与木刻](collection/objects/brumere-workshop-keepsakes)
+
+从针脚留着线尾的书帖，到新割的十字圆包和还沾着漆的扁刷。九件可拆用的小物，附毫米图样、单件 GLB、原比例合展和分层矢量图。
+
+*brumere · objects · bookbinding · bakery · printmaking · gltf · svg*
+
+[Preview](collection/objects/brumere-workshop-keepsakes/plates/plate.png) · [Manifest](collection/objects/brumere-workshop-keepsakes/asset.json)
 
 ### [浮岛小镇 · 渔获图标](collection/objects/resident-fishing-catches)
 

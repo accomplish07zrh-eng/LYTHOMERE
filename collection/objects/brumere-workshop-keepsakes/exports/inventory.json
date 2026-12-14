@@ -1,0 +1,226 @@
+{
+  "parts": [
+    {
+      "number": 1,
+      "id": "sewn-section",
+      "file": "exports/sewn-section.glb",
+      "origin": "table",
+      "minMM": [
+        -201.5,
+        0.0,
+        -151.5
+      ],
+      "maxMM": [
+        201.5,
+        36.5,
+        151.5
+      ],
+      "sizeMM": [
+        403.0,
+        36.5,
+        303.0
+      ],
+      "vertices": 308,
+      "triangles": 132,
+      "sha256": "f08b21e8f5b3f3a85a25a13af6beb7f7aa0782c1d005f76e5973ac3dae603382"
+    },
+    {
+      "number": 2,
+      "id": "cross-loaf",
+      "file": "exports/cross-loaf.glb",
+      "origin": "table",
+      "minMM": [
+        -168.5,
+        0.0,
+        -125.0
+      ],
+      "maxMM": [
+        168.5,
+        213.5,
+        125.0
+      ],
+      "sizeMM": [
+        337.0,
+        213.5,
+        250.0
+      ],
+      "vertices": 1080,
+      "triangles": 360,
+      "sha256": "4cc3a28c19294e0e37772d03a60f42f123a3cfc757a0597832e38487d395377f"
+    },
+    {
+      "number": 3,
+      "id": "dough-board",
+      "file": "exports/dough-board.glb",
+      "origin": "table",
+      "minMM": [
+        -133.0,
+        0.0,
+        -181.0
+      ],
+      "maxMM": [
+        133.0,
+        130.0,
+        181.0
+      ],
+      "sizeMM": [
+        266.0,
+        130.0,
+        362.0
+      ],
+      "vertices": 388,
+      "triangles": 132,
+      "sha256": "d29fca9af50f361ce7d60d40e7015612cdf4c663f4e0020b4f2af50737a5ec0a"
+    },
+    {
+      "number": 4,
+      "id": "wet-brush",
+      "file": "exports/wet-brush.glb",
+      "origin": "table",
+      "minMM": [
+        -242.5,
+        0.0,
+        -46.5
+      ],
+      "maxMM": [
+        242.5,
+        41.0,
+        46.5
+      ],
+      "sizeMM": [
+        485.0,
+        41.0,
+        93.0
+      ],
+      "vertices": 112,
+      "triangles": 48,
+      "sha256": "ed4c74031db4672adc7fbf6169b240dff6e85deaa05b4f08b200cec1611988e1"
+    },
+    {
+      "number": 5,
+      "id": "hill-print",
+      "file": "exports/hill-print.glb",
+      "origin": "rail",
+      "minMM": [
+        -289.0,
+        -229.0,
+        0.0
+      ],
+      "maxMM": [
+        289.0,
+        260.0,
+        63.5
+      ],
+      "sizeMM": [
+        578.0,
+        489.0,
+        63.5
+      ],
+      "vertices": 324,
+      "triangles": 136,
+      "sha256": "e8f89e321654bafc3a561b06091a366d398f0c1efd18d609a2437d1ec1d3bd70"
+    },
+    {
+      "number": 6,
+      "id": "sail-print",
+      "file": "exports/sail-print.glb",
+      "origin": "rail",
+      "minMM": [
+        -289.0,
+        -229.0,
+        0.0
+      ],
+      "maxMM": [
+        289.0,
+        260.0,
+        63.5
+      ],
+      "sizeMM": [
+        578.0,
+        489.0,
+        63.5
+      ],
+      "vertices": 204,
+      "triangles": 88,
+      "sha256": "ea2260727f69137307c449232250e6f996e5a200347b46c2c899299f2beba43c"
+    },
+    {
+      "number": 7,
+      "id": "ink-brayer",
+      "file": "exports/ink-brayer.glb",
+      "origin": "table",
+      "minMM": [
+        -173.5,
+        0.0,
+        -205.5
+      ],
+      "maxMM": [
+        173.5,
+        119.0,
+        205.5
+      ],
+      "sizeMM": [
+        347.0,
+        119.0,
+        411.0
+      ],
+      "vertices": 276,
+      "triangles": 116,
+      "sha256": "d4958c252ede5c21c9f662b58031bb8963e0faa00964b16924fff444ed0b4e75"
+    },
+    {
+      "number": 8,
+      "id": "route-board",
+      "file": "exports/route-board.glb",
+      "origin": "wall",
+      "minMM": [
+        -833.5,
+        -373.5,
+        0.0
+      ],
+      "maxMM": [
+        833.5,
+        373.5,
+        101.0
+      ],
+      "sizeMM": [
+        1667.0,
+        747.0,
+        101.0
+      ],
+      "vertices": 1060,
+      "triangles": 436,
+      "sha256": "5c7fe8b020f8a3c42de36f3e14acc0b79716bb312c26d9aaf041db0a32822256"
+    },
+    {
+      "number": 9,
+      "id": "red-ticket",
+      "file": "exports/red-ticket.glb",
+      "origin": "table",
+      "minMM": [
+        -104.151,
+        0.0,
+        -62.347
+      ],
+      "maxMM": [
+        104.151,
+        9.5,
+        62.347
+      ],
+      "sizeMM": [
+        208.301,
+        9.5,
+        124.694
+      ],
+      "vertices": 164,
+      "triangles": 68,
+      "sha256": "0d3a61f56a1ecfbc1beec29aac94dd153ee9e59958f2be0d995d524d1ac446c0"
+    }
+  ],
+  "assembly": {
+    "file": "exports/studies.glb",
+    "sha256": "2e9b889ada6d20bcb678dc5c7ddbcb3d0aaaaa8841804c4c3fc3ee9e549106b0",
+    "triangles": 1516,
+    "vertices": 3916
+  }
+}

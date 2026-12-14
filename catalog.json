@@ -600,6 +600,69 @@
     {
       "collection": "nature",
       "manifest": {
+        "dependencies": {
+          "rebuild": "Python 3.10+ standard library",
+          "runtime": []
+        },
+        "files": {
+          "assembly": "exports/studies.glb",
+          "bank-rush": "exports/bank-rush.glb",
+          "bank-rush-drawing": "source/bank-rush.json",
+          "cattail": "exports/cattail.glb",
+          "cattail-drawing": "source/cattail.json",
+          "guide": "README.md",
+          "illustration": "source/plate.py",
+          "inventory": "exports/inventory.json",
+          "lilac-spray": "exports/lilac-spray.glb",
+          "lilac-spray-drawing": "source/lilac-spray.json",
+          "path-grass": "exports/path-grass.glb",
+          "path-grass-drawing": "source/path-grass.json",
+          "reader": "source/readback.py",
+          "rebuild": "rebuild.py",
+          "sage-mound": "exports/sage-mound.glb",
+          "sage-mound-drawing": "source/sage-mound.json",
+          "source": "source/studies.py",
+          "tests": "check.py",
+          "vectors": "plates/shapes.svg",
+          "willow-crown": "exports/willow-crown.glb",
+          "willow-crown-drawing": "source/willow-crown.json",
+          "willow-fork": "exports/willow-fork.glb",
+          "willow-fork-drawing": "source/willow-fork.json",
+          "willow-tassel": "exports/willow-tassel.glb",
+          "willow-tassel-drawing": "source/willow-tassel.json",
+          "writer": "source/gltf.py"
+        },
+        "format": "glTF 2.0 binary",
+        "id": "brumere-willow-sprays",
+        "preview": "plates/plate.png",
+        "provenance": {
+          "author": "雾汀镇项目组",
+          "note": "本轮原创的柳树接枝与草本折面。按单件提取局部形状与颜色，木枝补足端面。未收录树干、树冠贴片、地形或布点。图版由本件模型生成。",
+          "source": "Brumère · 雾汀镇"
+        },
+        "rights": {
+          "note": "公开阅览。另行使用或分发须取得权利人许可。",
+          "status": "unspecified"
+        },
+        "summary": "一冠六枝，一枝两叉，一缕柳丝。附三朵小花的低灌、香蒲等五件地被，八份独立折面图、单件 GLB、原比例合展与透明矢量图。",
+        "tags": [
+          "brumere",
+          "nature",
+          "willow",
+          "wildflowers",
+          "reeds",
+          "gltf",
+          "svg"
+        ],
+        "title": "雾汀镇的垂柳与水岸花草",
+        "units": "metres",
+        "upAxis": "+Y"
+      },
+      "path": "collection/nature/brumere-willow-sprays"
+    },
+    {
+      "collection": "nature",
+      "manifest": {
         "files": {
           "carrot_growing-png": "exports/carrot_growing.png",
           "carrot_growing-source": "source/carrot_growing.svg",
@@ -1309,6 +1372,64 @@
         "upAxis": "+Y"
       },
       "path": "collection/objects/brumere-orbital-fountain"
+    },
+    {
+      "collection": "objects",
+      "manifest": {
+        "dependencies": {
+          "rebuild": "Python 3.10+ standard library",
+          "runtime": []
+        },
+        "files": {
+          "assembly": "exports/studies.glb",
+          "cross-loaf": "exports/cross-loaf.glb",
+          "dough-board": "exports/dough-board.glb",
+          "guide": "README.md",
+          "hill-print": "exports/hill-print.glb",
+          "illustration": "source/plate.py",
+          "ink-brayer": "exports/ink-brayer.glb",
+          "inventory": "exports/inventory.json",
+          "patterns": "source/patterns.json",
+          "reader": "source/readback.py",
+          "rebuild": "rebuild.py",
+          "red-ticket": "exports/red-ticket.glb",
+          "route-board": "exports/route-board.glb",
+          "sail-print": "exports/sail-print.glb",
+          "sewn-section": "exports/sewn-section.glb",
+          "source": "source/studies.py",
+          "tests": "check.py",
+          "vectors": "plates/shapes.svg",
+          "wet-brush": "exports/wet-brush.glb",
+          "writer": "source/gltf.py"
+        },
+        "format": "glTF 2.0 binary",
+        "frontAxis": "+Z",
+        "id": "brumere-workshop-keepsakes",
+        "preview": "plates/plate.png",
+        "provenance": {
+          "author": "雾汀镇项目组",
+          "note": "按本轮新增小物的局部尺寸与轮廓独立重绘，另配纸、木、铜等七色。保留圆包的焦皮与面粉色。未收录原有陈设、房间或场景布局。图版由本件模型与图样生成。",
+          "source": "Brumère · 雾汀镇"
+        },
+        "rights": {
+          "note": "公开阅览。另行使用或分发须取得权利人许可。",
+          "status": "unspecified"
+        },
+        "summary": "从针脚留着线尾的书帖，到新割的十字圆包和还沾着漆的扁刷。九件可拆用的小物，附毫米图样、单件 GLB、原比例合展和分层矢量图。",
+        "tags": [
+          "brumere",
+          "objects",
+          "bookbinding",
+          "bakery",
+          "printmaking",
+          "gltf",
+          "svg"
+        ],
+        "title": "雾汀镇的书帖、面包与木刻",
+        "units": "metres",
+        "upAxis": "+Y"
+      },
+      "path": "collection/objects/brumere-workshop-keepsakes"
     },
     {
       "collection": "objects",
