@@ -1,0 +1,54 @@
+{
+  "id": "brumere-workshop-keepsakes",
+  "title": "雾汀镇的书帖、面包与木刻",
+  "summary": "从针脚留着线尾的书帖，到新割的十字圆包和还沾着漆的扁刷。九件可拆用的小物，附毫米图样、单件 GLB、原比例合展和分层矢量图。",
+  "tags": [
+    "brumere",
+    "objects",
+    "bookbinding",
+    "bakery",
+    "printmaking",
+    "gltf",
+    "svg"
+  ],
+  "files": {
+    "guide": "README.md",
+    "source": "source/studies.py",
+    "writer": "source/gltf.py",
+    "reader": "source/readback.py",
+    "illustration": "source/plate.py",
+    "vectors": "plates/shapes.svg",
+    "rebuild": "rebuild.py",
+    "tests": "check.py",
+    "inventory": "exports/inventory.json",
+    "assembly": "exports/studies.glb",
+    "patterns": "source/patterns.json",
+    "sewn-section": "exports/sewn-section.glb",
+    "cross-loaf": "exports/cross-loaf.glb",
+    "dough-board": "exports/dough-board.glb",
+    "wet-brush": "exports/wet-brush.glb",
+    "hill-print": "exports/hill-print.glb",
+    "sail-print": "exports/sail-print.glb",
+    "ink-brayer": "exports/ink-brayer.glb",
+    "route-board": "exports/route-board.glb",
+    "red-ticket": "exports/red-ticket.glb"
+  },
+  "preview": "plates/plate.png",
+  "rights": {
+    "status": "unspecified",
+    "note": "公开阅览。另行使用或分发须取得权利人许可。"
+  },
+  "provenance": {
+    "source": "Brumère · 雾汀镇",
+    "author": "雾汀镇项目组",
+    "note": "按本轮新增小物的局部尺寸与轮廓独立重绘，另配纸、木、铜等七色。保留圆包的焦皮与面粉色。未收录原有陈设、房间或场景布局。图版由本件模型与图样生成。"
+  },
+  "units": "metres",
+  "upAxis": "+Y",
+  "format": "glTF 2.0 binary",
+  "dependencies": {
+    "runtime": [],
+    "rebuild": "Python 3.10+ standard library"
+  },
+  "frontAxis": "+Z"
+}

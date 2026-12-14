@@ -155,6 +155,70 @@
       "path": "collection/architecture/brumere-houses-and-shops"
     },
     {
+      "collection": "architecture",
+      "manifest": {
+        "dependencies": {
+          "rebuild": "Python 3.10+ standard library",
+          "runtime": []
+        },
+        "files": {
+          "assembly": "exports/joinery.glb",
+          "bridge-impost": "exports/bridge-impost.glb",
+          "bridge-key": "exports/bridge-key.glb",
+          "canopy-fan": "exports/canopy-fan.glb",
+          "casement": "exports/casement.glb",
+          "clock-ring": "exports/clock-ring.glb",
+          "eave-stay": "exports/eave-stay.glb",
+          "elevations": "source/elevations.svg",
+          "enamel-star": "exports/enamel-star.glb",
+          "gable-vent": "exports/gable-vent.glb",
+          "geometry": "source/forms.py",
+          "girder-strap": "exports/girder-strap.glb",
+          "guide": "README.md",
+          "illustration": "source/plate.py",
+          "inventory": "exports/inventory.json",
+          "platform-sign": "exports/platform-sign.glb",
+          "portal-tablet": "exports/portal-tablet.glb",
+          "reader": "source/readback.py",
+          "rebuild": "rebuild.py",
+          "ridge-finial": "exports/ridge-finial.glb",
+          "shutter": "exports/shutter.glb",
+          "signal-window": "exports/signal-window.glb",
+          "sleeper-clip": "exports/sleeper-clip.glb",
+          "source": "source/joinery.py",
+          "station-arch": "exports/station-arch.glb",
+          "tests": "check.py",
+          "writer": "source/gltf.py"
+        },
+        "format": "glTF 2.0 binary",
+        "frontAxis": "+Z",
+        "id": "brumere-river-joinery",
+        "preview": "plates/joinery.png",
+        "provenance": {
+          "author": "Brumère · 雾汀镇项目组",
+          "note": "项目原创的建筑外饰与铁路固定饰件。依照原饰件造型、局部尺寸和色板独立重绘，补齐背面、镶层厚度和接缝。立面图为手绘矢量，立体图从本目录的十六份单件 GLB 正交投影生成。",
+          "source": "Brumère · 雾汀镇"
+        },
+        "rights": {
+          "scope": "项目原创的十六件建筑与铁路局部饰件、独立绘制源文件和展图。公开陈列不授予第三方再分发许可。",
+          "status": "project-publication-only"
+        },
+        "summary": "从河街的侧窗到山口的铜牌，十六件可拆用的建筑与铁路饰件。附独立 GLB、原比例合展、可编辑立面图和毫米制绘制源。",
+        "tags": [
+          "brumere",
+          "architecture",
+          "railway",
+          "joinery",
+          "gltf",
+          "svg"
+        ],
+        "title": "雾汀镇的窗、星拱与桥饰",
+        "units": "metres",
+        "upAxis": "+Y"
+      },
+      "path": "collection/architecture/brumere-river-joinery"
+    },
+    {
       "collection": "atmosphere",
       "manifest": {
         "engine": "Godot 4.7.2 (gl_compatibility / Forward Mobile D3D12 & Vulkan / OpenGL 3.3 / WebGL 2.0)",
@@ -334,6 +398,72 @@
         "upAxis": "+Y"
       },
       "path": "collection/atmosphere/brumere-surface-finishes"
+    },
+    {
+      "collection": "atmosphere",
+      "manifest": {
+        "files": {
+          "basis": "rev3.json",
+          "canopy": "shaders/canopy.gdshaderinc",
+          "coach-light": "shaders/coach_light.gdshaderinc",
+          "guide": "README.md",
+          "lamp-haze": "shaders/lamp_haze.gdshader",
+          "reflected-sky": "shaders/reflected_sky.gdshaderinc",
+          "river-flora": "shaders/river_flora.gdshader",
+          "river-flow": "shaders/river_flow.gdshader",
+          "river-flow-cpu": "shaders/river_flow_cpu.gdshader",
+          "room-light": "shaders/room_light.gdshaderinc",
+          "street-finish": "shaders/street_finish.gdshaderinc",
+          "town-finish-array": "shaders/town_finish_array.gdshader",
+          "town-finish-array-cut": "shaders/town_finish_array_cut.gdshader",
+          "valley-mist": "shaders/valley_mist.gdshader",
+          "valley-mist-core": "shaders/valley_mist_core.gdshaderinc",
+          "valley-mist-fast": "shaders/valley_mist_fast.gdshader",
+          "valley-mist-vertex": "shaders/valley_mist_vertex.gdshaderinc",
+          "valley-section": "shaders/valley_section.gdshaderinc",
+          "verify": "check.py"
+        },
+        "id": "quays-after-rain",
+        "provenance": {
+          "note": "rev3.json 记录原馆藏十份文本的 SHA-256。车灯与枝梢两个 .gdshaderinc 是为此套件另写的可独立移动的光源与风场。",
+          "referenceCommit": "b85c386e6f5f8c4cdf1d29da3897d4fc494581da",
+          "referenceRepository": "https://github.com/accomplish07zrh-eng/brumere-river-town",
+          "source": "LYTHOMERE / brumere-godot-optics · Rev-3, baseline c311ded20407a43deba8d11388a1b1f0b1bcd031"
+        },
+        "rights": {
+          "scope": "本馆项目展示及经授权的工程迁移。沿用原馆藏的使用范围。无居民、账户或第三方素材。",
+          "status": "project-publication-only"
+        },
+        "sha256LF": {
+          "canopy.gdshaderinc": "897c609c63a631472dbfd1112e9ad05f1736454bf398adb8f8f943fa1ccf1da9",
+          "coach_light.gdshaderinc": "cd98ccccb1ee5b45ffb19a9c86870914c65ca67f781965571f094970812afeb6",
+          "lamp_haze.gdshader": "32c53d1a571e26783fc3e47d5a05e8b228e1a067b9c3ccbe10234b68c1b67438",
+          "reflected_sky.gdshaderinc": "a9dbadde1cb3c50b97157c8c0b7c9fe7fa96da698457988007b097e8b48f85f9",
+          "river_flora.gdshader": "f07e7d9035fd78e161dfa502618b9432ea838e48f7cde3a4806304ccaf3d8f8d",
+          "river_flow.gdshader": "f8081e864802b36898549dabc6c6b83fe7717655917de6fe2f4e47c8e3f49fb6",
+          "river_flow_cpu.gdshader": "e54344f85c1d18de0ce51547b3eb01f98acf4c115d6bdeb3ded02d59d61dfe0e",
+          "room_light.gdshaderinc": "f58ca579e71f27a8d5c0ac08c740a08e76a29d4adfc771a5bd8b21d37caf7564",
+          "street_finish.gdshaderinc": "906c7519435f4ea0d658d4230bfbbb644703758d8515a86e9623712286617a8d",
+          "town_finish_array.gdshader": "6c1e03b32199c79f32a67d1232c391932ce30b37241f3022febcad2b2ec7ee95",
+          "town_finish_array_cut.gdshader": "339641eb6de9bb392f51d3ccf4f91a5c66af614f67174fc8f937f7c4598cd15f",
+          "valley_mist.gdshader": "94070e4753a1158809d87e29d97ad90b76f7674ccce2fdb05c5d5bc91f8bdc98",
+          "valley_mist_core.gdshaderinc": "35cc242cb0d38121f96465550f66fe8e0ff19ad3da67256584f85f13e773e97c",
+          "valley_mist_fast.gdshader": "75ee1fed8bf88ef65f7f257059a95534664a4ea432f4c5d45cfcb95a8baca5d3",
+          "valley_mist_vertex.gdshaderinc": "0eaf809952c5571b5f9525eb2beae4a170a4858aef1300e0d646d74e0fd5dbf5",
+          "valley_section.gdshaderinc": "9b2e7664ef77d2dff1987880e2a4982e5ae373565e520073c30e41a1048cd332"
+        },
+        "summary": "车辙间的薄雪，湿石上的天光，雾中断续的琥珀色灯影。保留两档河流、分层雾、剖切街面、岸柳与三节车厢的移动光。",
+        "tags": [
+          "godot4",
+          "gl-compatibility",
+          "water",
+          "lighting",
+          "weather",
+          "riverbank"
+        ],
+        "title": "雨过河埠 · 沿岸光色与街石"
+      },
+      "path": "collection/atmosphere/quays-after-rain"
     },
     {
       "collection": "characters",
@@ -536,6 +666,69 @@
     {
       "collection": "nature",
       "manifest": {
+        "dependencies": {
+          "rebuild": "Python 3.10+ standard library",
+          "runtime": []
+        },
+        "files": {
+          "assembly": "exports/studies.glb",
+          "bank-rush": "exports/bank-rush.glb",
+          "bank-rush-drawing": "source/bank-rush.json",
+          "cattail": "exports/cattail.glb",
+          "cattail-drawing": "source/cattail.json",
+          "guide": "README.md",
+          "illustration": "source/plate.py",
+          "inventory": "exports/inventory.json",
+          "lilac-spray": "exports/lilac-spray.glb",
+          "lilac-spray-drawing": "source/lilac-spray.json",
+          "path-grass": "exports/path-grass.glb",
+          "path-grass-drawing": "source/path-grass.json",
+          "reader": "source/readback.py",
+          "rebuild": "rebuild.py",
+          "sage-mound": "exports/sage-mound.glb",
+          "sage-mound-drawing": "source/sage-mound.json",
+          "source": "source/studies.py",
+          "tests": "check.py",
+          "vectors": "plates/shapes.svg",
+          "willow-crown": "exports/willow-crown.glb",
+          "willow-crown-drawing": "source/willow-crown.json",
+          "willow-fork": "exports/willow-fork.glb",
+          "willow-fork-drawing": "source/willow-fork.json",
+          "willow-tassel": "exports/willow-tassel.glb",
+          "willow-tassel-drawing": "source/willow-tassel.json",
+          "writer": "source/gltf.py"
+        },
+        "format": "glTF 2.0 binary",
+        "id": "brumere-willow-sprays",
+        "preview": "plates/plate.png",
+        "provenance": {
+          "author": "雾汀镇项目组",
+          "note": "本轮原创的柳树接枝与草本折面。按单件提取局部形状与颜色，木枝补足端面。未收录树干、树冠贴片、地形或布点。图版由本件模型生成。",
+          "source": "Brumère · 雾汀镇"
+        },
+        "rights": {
+          "note": "公开阅览。另行使用或分发须取得权利人许可。",
+          "status": "unspecified"
+        },
+        "summary": "一冠六枝，一枝两叉，一缕柳丝。附三朵小花的低灌、香蒲等五件地被，八份独立折面图、单件 GLB、原比例合展与透明矢量图。",
+        "tags": [
+          "brumere",
+          "nature",
+          "willow",
+          "wildflowers",
+          "reeds",
+          "gltf",
+          "svg"
+        ],
+        "title": "雾汀镇的垂柳与水岸花草",
+        "units": "metres",
+        "upAxis": "+Y"
+      },
+      "path": "collection/nature/brumere-willow-sprays"
+    },
+    {
+      "collection": "nature",
+      "manifest": {
         "files": {
           "carrot_growing-png": "exports/carrot_growing.png",
           "carrot_growing-source": "source/carrot_growing.svg",
@@ -551,6 +744,14 @@
           "exporter": "export.py",
           "notes": "README.md",
           "placement-guide": "previews/placement-guide.png",
+          "plant-only-rice_growing-png": "exports/plant-only/rice_growing.png",
+          "plant-only-rice_growing-source": "source/plant-only/rice_growing.svg",
+          "plant-only-rice_mature-png": "exports/plant-only/rice_mature.png",
+          "plant-only-rice_mature-source": "source/plant-only/rice_mature.svg",
+          "plant-only-rice_seed-png": "exports/plant-only/rice_seed.png",
+          "plant-only-rice_seed-source": "source/plant-only/rice_seed.svg",
+          "plant-only-rice_sprout-png": "exports/plant-only/rice_sprout.png",
+          "plant-only-rice_sprout-source": "source/plant-only/rice_sprout.svg",
           "radish_growing-png": "exports/radish_growing.png",
           "radish_growing-source": "source/radish_growing.svg",
           "radish_harvest-png": "exports/radish_harvest.png",
@@ -561,6 +762,20 @@
           "radish_seed-source": "source/radish_seed.svg",
           "radish_sprout-png": "exports/radish_sprout.png",
           "radish_sprout-source": "source/radish_sprout.svg",
+          "rice-placement-guide": "previews/rice-placement-guide.png",
+          "rice-ui-size": "previews/rice-ui-size.png",
+          "rice_growing-png": "exports/rice_growing.png",
+          "rice_growing-source": "source/rice_growing.svg",
+          "rice_harvest-png": "exports/rice_harvest.png",
+          "rice_harvest-source": "source/rice_harvest.svg",
+          "rice_mature-png": "exports/rice_mature.png",
+          "rice_mature-source": "source/rice_mature.svg",
+          "rice_paddy-png": "exports/rice_paddy.png",
+          "rice_paddy-source": "source/rice_paddy.svg",
+          "rice_seed-png": "exports/rice_seed.png",
+          "rice_seed-source": "source/rice_seed.svg",
+          "rice_sprout-png": "exports/rice_sprout.png",
+          "rice_sprout-source": "source/rice_sprout.svg",
           "soil_plot-png": "exports/soil_plot.png",
           "soil_plot-source": "source/soil_plot.svg",
           "ui-size": "previews/ui-size.png",
@@ -614,6 +829,23 @@
                 "sprout": "radish_sprout"
               },
               "title": "红白萝卜"
+            },
+            "rice": {
+              "plantOnly": {
+                "growing": "plant-only/rice_growing",
+                "mature": "plant-only/rice_mature",
+                "seed": "plant-only/rice_seed",
+                "sprout": "plant-only/rice_sprout"
+              },
+              "stages": {
+                "growing": "rice_growing",
+                "harvest": "rice_harvest",
+                "mature": "rice_mature",
+                "seed": "rice_seed",
+                "sprout": "rice_sprout"
+              },
+              "surface": "rice_paddy",
+              "title": "水稻"
             },
             "wheat": {
               "stages": {
@@ -712,6 +944,74 @@
               "source": "source/carrot_sprout.svg",
               "title": "胡萝卜 · 幼苗"
             },
+            "plant-only/rice_growing": {
+              "contentBoundsPx": [
+                32,
+                20,
+                127,
+                96
+              ],
+              "godotPath": "res://assets/crops/rice_growing.png",
+              "groundAnchorPx": [
+                96,
+                112
+              ],
+              "png": "exports/plant-only/rice_growing.png",
+              "sha256": "961e341c8c3d298925ecae797f97e7ad448d2a808d67d883089183d6371414c3",
+              "source": "source/plant-only/rice_growing.svg",
+              "title": "水稻 · 分蘖 · 纯作物"
+            },
+            "plant-only/rice_mature": {
+              "contentBoundsPx": [
+                14,
+                10,
+                164,
+                107
+              ],
+              "godotPath": "res://assets/crops/rice_mature.png",
+              "groundAnchorPx": [
+                96,
+                112
+              ],
+              "png": "exports/plant-only/rice_mature.png",
+              "sha256": "c1bb6093ae3a4a90171ff03122fa1dad447e4f4328911dc492602d26182f5c74",
+              "source": "source/plant-only/rice_mature.svg",
+              "title": "水稻 · 垂穗 · 纯作物"
+            },
+            "plant-only/rice_seed": {
+              "contentBoundsPx": [
+                66,
+                91,
+                59,
+                35
+              ],
+              "godotPath": "res://assets/crops/rice_seed.png",
+              "groundAnchorPx": [
+                96,
+                112
+              ],
+              "png": "exports/plant-only/rice_seed.png",
+              "sha256": "d0fc29f19e1dd38f0238ac50bdbc4c7f40da93df45653d2dd10226021d0a9153",
+              "source": "source/plant-only/rice_seed.svg",
+              "title": "水稻 · 浸种 · 纯作物"
+            },
+            "plant-only/rice_sprout": {
+              "contentBoundsPx": [
+                60,
+                53,
+                74,
+                63
+              ],
+              "godotPath": "res://assets/crops/rice_sprout.png",
+              "groundAnchorPx": [
+                96,
+                112
+              ],
+              "png": "exports/plant-only/rice_sprout.png",
+              "sha256": "afb8bdd9a4bd3ea690df60f1606dc871ec90787e20f8908e847e1133adfff8c9",
+              "source": "source/plant-only/rice_sprout.svg",
+              "title": "水稻 · 新秧 · 纯作物"
+            },
             "radish_growing": {
               "contentBoundsPx": [
                 30,
@@ -796,6 +1096,104 @@
               "sha256": "474ebc495d494ff3a9f45c4e61956563095a39647c2b16ab552344d26c2604e0",
               "source": "source/radish_sprout.svg",
               "title": "红白萝卜 · 幼苗"
+            },
+            "rice_growing": {
+              "contentBoundsPx": [
+                19,
+                20,
+                154,
+                116
+              ],
+              "groundAnchorPx": [
+                96,
+                112
+              ],
+              "png": "exports/rice_growing.png",
+              "sha256": "717971df724dc16bd6aaa399d6c22c4baa6f56cf15ed19545c4dcc271505e58f",
+              "source": "source/rice_growing.svg",
+              "title": "水稻 · 分蘖"
+            },
+            "rice_harvest": {
+              "contentBoundsPx": [
+                23,
+                14,
+                147,
+                139
+              ],
+              "godotPath": "res://assets/crops/rice_harvest.png",
+              "gripPx": [
+                67,
+                113
+              ],
+              "handScale": 0.66,
+              "png": "exports/rice_harvest.png",
+              "sha256": "62621fc68792882a7566e863e17bd84e1a1fbdc295063446edda193e939667b5",
+              "source": "source/rice_harvest.svg",
+              "title": "水稻 · 稻捆"
+            },
+            "rice_mature": {
+              "contentBoundsPx": [
+                14,
+                10,
+                164,
+                126
+              ],
+              "groundAnchorPx": [
+                96,
+                112
+              ],
+              "png": "exports/rice_mature.png",
+              "sha256": "827cdf72f695324f9010a0f35347e0969c0173317076f51f49d2c1a104e64375",
+              "source": "source/rice_mature.svg",
+              "title": "水稻 · 垂穗"
+            },
+            "rice_paddy": {
+              "contentBoundsPx": [
+                19,
+                69,
+                154,
+                67
+              ],
+              "groundAnchorPx": [
+                96,
+                112
+              ],
+              "png": "exports/rice_paddy.png",
+              "sha256": "ad3506d5a3575adfd0c2fb803d6d16f55414cc05275dce6446542e8efaf67242",
+              "source": "source/rice_paddy.svg",
+              "title": "水稻 · 单独稻田浅水层"
+            },
+            "rice_seed": {
+              "contentBoundsPx": [
+                19,
+                69,
+                154,
+                67
+              ],
+              "groundAnchorPx": [
+                96,
+                112
+              ],
+              "png": "exports/rice_seed.png",
+              "sha256": "f8b05bee1926b687de42a0651baf1f87bb7c983262bd3a3303525710c58ba123",
+              "source": "source/rice_seed.svg",
+              "title": "水稻 · 浸种"
+            },
+            "rice_sprout": {
+              "contentBoundsPx": [
+                19,
+                53,
+                154,
+                83
+              ],
+              "groundAnchorPx": [
+                96,
+                112
+              ],
+              "png": "exports/rice_sprout.png",
+              "sha256": "00a04075fbbcb891f0d8060964a991f0777e468a154c465e7310b72157ae3614",
+              "source": "source/rice_sprout.svg",
+              "title": "水稻 · 新秧"
             },
             "soil_plot": {
               "contentBoundsPx": [
@@ -941,20 +1339,27 @@
         "id": "kitchen-garden-crops",
         "preview": "previews/contact-sheet.png",
         "previewChecksums": {
-          "previews/contact-sheet.png": "0069c7d9c76257bb1ffef01db8d179014e48fdfbe4cee668fc7b8879eb2ce382",
+          "previews/contact-sheet.png": "bd8f5a3a2be5ec7df16ab4aacd12ea526d5f9ddec8daf5fa8036f559af51b224",
           "previews/placement-guide.png": "ba1ce5b01d71f4283bdf05a15d8550b5d3cd4b9c61b92924e6707220baa11880",
+          "previews/rice-placement-guide.png": "be234aff4518fd25ff38599451933c18745faf0275751e7f3a63a697f42ff4f2",
+          "previews/rice-ui-size.png": "ba5db16488760a50ed57486e24edff3ad412384684de221a70272c62be30364c",
           "previews/ui-size.png": "6776dfb7eecd1f7f56016e0e26a2123ae1ec4adcaca91f18d32c2d53f8ced0c7"
         },
         "provenance": {
           "date": "2026-12-09",
           "note": "作物、地块与摆放示意均取自本次原创绘画。源图包含可编辑路径、渐变、裁切和笔触。",
+          "rice": {
+            "date": "2026-12-14",
+            "note": "追加原创自包含矢量画稿与无地面分层。",
+            "source": "雾汀镇 · 水稻与浅水田"
+          },
           "source": "浮岛小镇 · 田间作物绘制"
         },
         "rights": {
           "note": "为浮岛小镇原创绘制。公开再授权由项目维护者确认。",
           "status": "unspecified"
         },
-        "summary": "胡萝卜、小麦、红白萝卜从种子到收获物的原创绘画，配共用落地点的斜俯视地块和独立透明贴图。",
+        "summary": "胡萝卜、小麦、红白萝卜和水稻，从种子到收获物。旱地与浅水田共用锚点，另附可独立种在立体梯田上的四幅稻株。",
         "tags": [
           "floating-isle-town",
           "crops",
@@ -1033,6 +1438,64 @@
         "upAxis": "+Y"
       },
       "path": "collection/objects/brumere-orbital-fountain"
+    },
+    {
+      "collection": "objects",
+      "manifest": {
+        "dependencies": {
+          "rebuild": "Python 3.10+ standard library",
+          "runtime": []
+        },
+        "files": {
+          "assembly": "exports/studies.glb",
+          "cross-loaf": "exports/cross-loaf.glb",
+          "dough-board": "exports/dough-board.glb",
+          "guide": "README.md",
+          "hill-print": "exports/hill-print.glb",
+          "illustration": "source/plate.py",
+          "ink-brayer": "exports/ink-brayer.glb",
+          "inventory": "exports/inventory.json",
+          "patterns": "source/patterns.json",
+          "reader": "source/readback.py",
+          "rebuild": "rebuild.py",
+          "red-ticket": "exports/red-ticket.glb",
+          "route-board": "exports/route-board.glb",
+          "sail-print": "exports/sail-print.glb",
+          "sewn-section": "exports/sewn-section.glb",
+          "source": "source/studies.py",
+          "tests": "check.py",
+          "vectors": "plates/shapes.svg",
+          "wet-brush": "exports/wet-brush.glb",
+          "writer": "source/gltf.py"
+        },
+        "format": "glTF 2.0 binary",
+        "frontAxis": "+Z",
+        "id": "brumere-workshop-keepsakes",
+        "preview": "plates/plate.png",
+        "provenance": {
+          "author": "雾汀镇项目组",
+          "note": "按本轮新增小物的局部尺寸与轮廓独立重绘，另配纸、木、铜等七色。保留圆包的焦皮与面粉色。未收录原有陈设、房间或场景布局。图版由本件模型与图样生成。",
+          "source": "Brumère · 雾汀镇"
+        },
+        "rights": {
+          "note": "公开阅览。另行使用或分发须取得权利人许可。",
+          "status": "unspecified"
+        },
+        "summary": "从针脚留着线尾的书帖，到新割的十字圆包和还沾着漆的扁刷。九件可拆用的小物，附毫米图样、单件 GLB、原比例合展和分层矢量图。",
+        "tags": [
+          "brumere",
+          "objects",
+          "bookbinding",
+          "bakery",
+          "printmaking",
+          "gltf",
+          "svg"
+        ],
+        "title": "雾汀镇的书帖、面包与木刻",
+        "units": "metres",
+        "upAxis": "+Y"
+      },
+      "path": "collection/objects/brumere-workshop-keepsakes"
     },
     {
       "collection": "objects",

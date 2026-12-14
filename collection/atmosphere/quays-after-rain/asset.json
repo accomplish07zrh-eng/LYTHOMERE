@@ -1,0 +1,62 @@
+{
+  "id": "quays-after-rain",
+  "title": "雨过河埠 · 沿岸光色与街石",
+  "summary": "车辙间的薄雪，湿石上的天光，雾中断续的琥珀色灯影。保留两档河流、分层雾、剖切街面、岸柳与三节车厢的移动光。",
+  "tags": [
+    "godot4",
+    "gl-compatibility",
+    "water",
+    "lighting",
+    "weather",
+    "riverbank"
+  ],
+  "files": {
+    "guide": "README.md",
+    "verify": "check.py",
+    "basis": "rev3.json",
+    "canopy": "shaders/canopy.gdshaderinc",
+    "coach-light": "shaders/coach_light.gdshaderinc",
+    "lamp-haze": "shaders/lamp_haze.gdshader",
+    "reflected-sky": "shaders/reflected_sky.gdshaderinc",
+    "river-flora": "shaders/river_flora.gdshader",
+    "river-flow": "shaders/river_flow.gdshader",
+    "river-flow-cpu": "shaders/river_flow_cpu.gdshader",
+    "room-light": "shaders/room_light.gdshaderinc",
+    "street-finish": "shaders/street_finish.gdshaderinc",
+    "town-finish-array": "shaders/town_finish_array.gdshader",
+    "town-finish-array-cut": "shaders/town_finish_array_cut.gdshader",
+    "valley-mist": "shaders/valley_mist.gdshader",
+    "valley-mist-core": "shaders/valley_mist_core.gdshaderinc",
+    "valley-mist-fast": "shaders/valley_mist_fast.gdshader",
+    "valley-mist-vertex": "shaders/valley_mist_vertex.gdshaderinc",
+    "valley-section": "shaders/valley_section.gdshaderinc"
+  },
+  "rights": {
+    "status": "project-publication-only",
+    "scope": "本馆项目展示及经授权的工程迁移。沿用原馆藏的使用范围。无居民、账户或第三方素材。"
+  },
+  "provenance": {
+    "source": "LYTHOMERE / brumere-godot-optics · Rev-3, baseline c311ded20407a43deba8d11388a1b1f0b1bcd031",
+    "referenceRepository": "https://github.com/accomplish07zrh-eng/brumere-river-town",
+    "referenceCommit": "b85c386e6f5f8c4cdf1d29da3897d4fc494581da",
+    "note": "rev3.json 记录原馆藏十份文本的 SHA-256。车灯与枝梢两个 .gdshaderinc 是为此套件另写的可独立移动的光源与风场。"
+  },
+  "sha256LF": {
+    "canopy.gdshaderinc": "897c609c63a631472dbfd1112e9ad05f1736454bf398adb8f8f943fa1ccf1da9",
+    "coach_light.gdshaderinc": "cd98ccccb1ee5b45ffb19a9c86870914c65ca67f781965571f094970812afeb6",
+    "lamp_haze.gdshader": "32c53d1a571e26783fc3e47d5a05e8b228e1a067b9c3ccbe10234b68c1b67438",
+    "reflected_sky.gdshaderinc": "a9dbadde1cb3c50b97157c8c0b7c9fe7fa96da698457988007b097e8b48f85f9",
+    "river_flora.gdshader": "f07e7d9035fd78e161dfa502618b9432ea838e48f7cde3a4806304ccaf3d8f8d",
+    "river_flow.gdshader": "f8081e864802b36898549dabc6c6b83fe7717655917de6fe2f4e47c8e3f49fb6",
+    "river_flow_cpu.gdshader": "e54344f85c1d18de0ce51547b3eb01f98acf4c115d6bdeb3ded02d59d61dfe0e",
+    "room_light.gdshaderinc": "f58ca579e71f27a8d5c0ac08c740a08e76a29d4adfc771a5bd8b21d37caf7564",
+    "street_finish.gdshaderinc": "906c7519435f4ea0d658d4230bfbbb644703758d8515a86e9623712286617a8d",
+    "town_finish_array.gdshader": "6c1e03b32199c79f32a67d1232c391932ce30b37241f3022febcad2b2ec7ee95",
+    "town_finish_array_cut.gdshader": "339641eb6de9bb392f51d3ccf4f91a5c66af614f67174fc8f937f7c4598cd15f",
+    "valley_mist.gdshader": "94070e4753a1158809d87e29d97ad90b76f7674ccce2fdb05c5d5bc91f8bdc98",
+    "valley_mist_core.gdshaderinc": "35cc242cb0d38121f96465550f66fe8e0ff19ad3da67256584f85f13e773e97c",
+    "valley_mist_fast.gdshader": "75ee1fed8bf88ef65f7f257059a95534664a4ea432f4c5d45cfcb95a8baca5d3",
+    "valley_mist_vertex.gdshaderinc": "0eaf809952c5571b5f9525eb2beae4a170a4858aef1300e0d646d74e0fd5dbf5",
+    "valley_section.gdshaderinc": "9b2e7664ef77d2dff1987880e2a4982e5ae373565e520073c30e41a1048cd332"
+  }
+}

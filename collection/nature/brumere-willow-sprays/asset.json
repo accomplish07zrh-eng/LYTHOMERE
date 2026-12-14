@@ -1,0 +1,59 @@
+{
+  "id": "brumere-willow-sprays",
+  "title": "雾汀镇的垂柳与水岸花草",
+  "summary": "一冠六枝，一枝两叉，一缕柳丝。附三朵小花的低灌、香蒲等五件地被，八份独立折面图、单件 GLB、原比例合展与透明矢量图。",
+  "tags": [
+    "brumere",
+    "nature",
+    "willow",
+    "wildflowers",
+    "reeds",
+    "gltf",
+    "svg"
+  ],
+  "files": {
+    "guide": "README.md",
+    "source": "source/studies.py",
+    "writer": "source/gltf.py",
+    "reader": "source/readback.py",
+    "illustration": "source/plate.py",
+    "vectors": "plates/shapes.svg",
+    "rebuild": "rebuild.py",
+    "tests": "check.py",
+    "inventory": "exports/inventory.json",
+    "assembly": "exports/studies.glb",
+    "willow-crown": "exports/willow-crown.glb",
+    "willow-crown-drawing": "source/willow-crown.json",
+    "willow-fork": "exports/willow-fork.glb",
+    "willow-fork-drawing": "source/willow-fork.json",
+    "willow-tassel": "exports/willow-tassel.glb",
+    "willow-tassel-drawing": "source/willow-tassel.json",
+    "lilac-spray": "exports/lilac-spray.glb",
+    "lilac-spray-drawing": "source/lilac-spray.json",
+    "sage-mound": "exports/sage-mound.glb",
+    "sage-mound-drawing": "source/sage-mound.json",
+    "cattail": "exports/cattail.glb",
+    "cattail-drawing": "source/cattail.json",
+    "bank-rush": "exports/bank-rush.glb",
+    "bank-rush-drawing": "source/bank-rush.json",
+    "path-grass": "exports/path-grass.glb",
+    "path-grass-drawing": "source/path-grass.json"
+  },
+  "preview": "plates/plate.png",
+  "rights": {
+    "status": "unspecified",
+    "note": "公开阅览。另行使用或分发须取得权利人许可。"
+  },
+  "provenance": {
+    "source": "Brumère · 雾汀镇",
+    "author": "雾汀镇项目组",
+    "note": "本轮原创的柳树接枝与草本折面。按单件提取局部形状与颜色，木枝补足端面。未收录树干、树冠贴片、地形或布点。图版由本件模型生成。"
+  },
+  "units": "metres",
+  "upAxis": "+Y",
+  "format": "glTF 2.0 binary",
+  "dependencies": {
+    "runtime": [],
+    "rebuild": "Python 3.10+ standard library"
+  }
+}

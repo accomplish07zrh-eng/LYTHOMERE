@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="160" viewBox="0 0 192 160">
+<title>水稻 · 单独稻田浅水层</title>
+<desc>斜俯视水田，用于地表档案。与原地块画布左上对齐。</desc>
+<defs>
+<linearGradient id="pool" x1="5%" y1="4%" x2="24%" y2="100%"><stop offset="0.000" stop-color="#8a997a"/><stop offset="0.250" stop-color="#78a79a"/><stop offset="0.500" stop-color="#9cc1b2"/><stop offset="0.750" stop-color="#81a89a"/><stop offset="1.000" stop-color="#60857b"/></linearGradient>
+<linearGradient id="shoal" x1="5%" y1="4%" x2="92%" y2="90%"><stop offset="0.000" stop-color="#847454"/><stop offset="0.333" stop-color="#88875b"/><stop offset="0.667" stop-color="#62816b"/><stop offset="1.000" stop-color="#657760"/></linearGradient>
+<linearGradient id="reflect" x1="5%" y1="4%" x2="92%" y2="90%"><stop offset="0.000" stop-color="#cce2cd"/><stop offset="0.500" stop-color="#98c8bb"/><stop offset="1.000" stop-color="#639b98"/></linearGradient>
+</defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+<g id="paddy">
+<g id="silt-and-bank">
+<path d="M23 99 Q23 96 33 93 L45 87 Q51 85 57 85 L72 80 Q79 77 88 75 Q95 71 102 74 L118 79 Q125 79 129 83 Q137 86 144 86 L159 92 Q169 94 170 100 Q168 104 159 107 L145 114 L127 121 Q123 124 117 124 L103 130 Q94 135 80 129 L62 124 L51 119 Q39 117 34 112 Q23 108 23 99Z" fill="url(#shoal)" stroke="#594636" stroke-width="1.8" opacity="0.98"/>
+<path d="M25 98 Q37 90 49 87 M59 85 L70 81 M78 79 Q86 78 93 74 M104 75 L117 79 M142 88 Q155 90 159 93 M36 112 Q46 116 51 117 M59 121 L68 124 M80 128 L90 131 M117 124 L128 120 M153 110 L165 104" fill="none" stroke="#d1a877" stroke-width="1.4" opacity="0.75"/>
+<path d="M26 99 Q31 95 40 94 L57 88 Q65 88 77 81 L93 77 Q99 76 108 79 L122 83 Q130 87 141 88 Q150 92 160 95 Q168 98 166 101 Q164 104 153 107 L139 114 L124 118 Q117 124 109 124 L99 129 Q94 130 85 127 L73 123 Q59 121 52 116 L36 110 Q28 108 26 103Z" fill="url(#pool)" stroke="#485e50" stroke-width="1.25"/>
+<path d="M28 101Q44 96 49 93 L59 90Q69 90 76 84 L92 79 Q101 77 116 83 L126 87 L141 90 L159 96 Q137 92 133 93 L119 89 Q110 87 99 85 Q89 84 74 89 L60 93 L51 94 Q43 99 28 101Z" fill="#375947" opacity="0.48"/>
+<path d="M29 101L39 98 M47 95L61 90 M69 89L80 84 M117 85L127 89 M143 91L152 94" fill="none" stroke="#736940" stroke-width="1.9" opacity="0.6"/>
+</g>
+<g id="shallow-light">
+<path d="M36 104 Q46 98 63 98 Q81 95 90 89 Q97 87 109 88 L96 93 L116 92 Q99 97 84 97 Q92 98 97 99 L72 101 Q64 100 52 103L60 103Q53 106 36 104Z" fill="url(#reflect)" opacity="0.73"/>
+<path d="M89 119 Q102 116 111 110 Q128 109 135 105 L158 100 Q151 105 142 105 Q149 105 153 105 L128 114 L130 112 Q120 117 103 119Z" fill="#c0d8b8" opacity="0.46"/>
+<path d="M45 108 Q59 109 69 105 Q78 106 83 107 L69 110 L76 111 Q66 113 57 112Z M77 121 Q90 125 104 123 L100 127 Q89 127 77 121Z" fill="#597e66" opacity="0.52"/>
+<path d="M122 89 Q133 91 145 97 L132 96 Q121 93 111 93Z M32 103 L45 104 L39 107Z" fill="#d8ddad" opacity="0.54"/>
+<path d="M51 99l9-2m3-.8 9-1 M117 98l16-1 M145 100l9-1 M68 114l-7 0 M89 124l7 .9 M104 122l6-1 M82 88l5-1" fill="none" stroke="#f6f2cf" stroke-width="1.42" opacity="0.8"/>
+<path d="M41 106l7 .6 M56 103l3-.4 M71 117l5 1 M119 104l10-1 M136 102l4-1 M142 107l-5 1 M98 85l9 1" fill="none" stroke="#3e796e" stroke-width="1.04" opacity="0.76"/>
+<path d="M105 119 C122 118 141 111 146 104 Q144 113 128 117 Q118 120 105 119Z" fill="#f9f6cf" opacity="0.96"/>
+<path d="M40 101 Q49 92 72 93 Q58 94 51 98 Q43 100 40 101Z M58 108Q62 113 74 113 Q60 114 58 108Z" fill="#fff6d4" opacity="0.94"/>
+<path d="M47 102l8-1 M63 95l6-.8 M119 114q6-1 11-4 M135 108l3-1 M152 102l4-.5 M87 120l9 .7" fill="none" stroke="#f9f8df" stroke-width="1.54" opacity="0.94"/>
+<ellipse cx="44" cy="101" rx="1.3" ry="0.95" fill="#fff6d6"/>
+<ellipse cx="75" cy="93" rx="0.8" ry="0.58" fill="#fff6d6"/>
+<ellipse cx="149" cy="102" rx="1.2" ry="0.88" fill="#fff6d6"/>
+<ellipse cx="136" cy="110" rx="0.85" ry="0.62" fill="#fff6d6"/>
+<ellipse cx="112" cy="120" rx="0.94" ry="0.69" fill="#fff6d6"/>
+<ellipse cx="80" cy="119" rx="0.93" ry="0.68" fill="#fff6d6"/>
+<ellipse cx="53" cy="104" rx="0.85" ry="0.62" fill="#fff6d6"/>
+</g>
+</g>
+</g>
+</svg>

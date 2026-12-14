@@ -17,11 +17,14 @@ from xml.etree import ElementTree
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parent
-SPECIES = ('carrot', 'wheat', 'radish')
+SPECIES = ('carrot', 'wheat', 'radish', 'rice')
 STAGES = ('seed', 'sprout', 'growing', 'mature', 'harvest')
-SPRITES = ('soil_plot', *(f'{crop}_{stage}' for crop in SPECIES for stage in STAGES))
+DRY = ('soil_plot', *(f'{crop}_{stage}' for crop in SPECIES if crop != 'rice' for stage in STAGES))
+WET = ('rice_paddy', *(f'rice_{stage}' for stage in STAGES), *(f'plant-only/rice_{stage}' for stage in STAGES[:-1]))
+SPRITES = DRY + WET
 WIDTH, HEIGHT = 192, 160
-PREVIEWS = ('contact-sheet.png', 'placement-guide.png', 'ui-size.png')
+PREVIEWS = ('contact-sheet.png', 'placement-guide.png', 'ui-size.png',
+            'rice-placement-guide.png', 'rice-ui-size.png')
 SVG_NS = '{http://www.w3.org/2000/svg}'
 COMMON_ATTRIBUTES = set('id transform fill stroke stroke-width stroke-linecap stroke-linejoin '
                         'opacity fill-opacity stroke-opacity fill-rule clip-rule clip-path'.split())
@@ -80,12 +83,35 @@ def vector_source(path):
     return ElementTree.tostring(svg, encoding='utf-8')
 
 
+def paddy_sprite(source):
+    # The rice masters were painted on level terraces at 4x with Qt's CPU
+    # rasterizer. Keep its edge coverage, including the registered hand crop.
+    from PySide6.QtCore import QByteArray, QRectF
+    from PySide6.QtGui import QImage, QPainter
+    from PySide6.QtSvg import QSvgRenderer
+
+    renderer = QSvgRenderer(QByteArray(vector_source(source)))
+    if not renderer.isValid():
+        raise ValueError(f'Invalid SVG: {source}')
+    w, h = WIDTH * 4, HEIGHT * 4
+    image = QImage(w, h, QImage.Format.Format_ARGB32_Premultiplied)
+    image.fill(0)
+    painter = QPainter(image)
+    painter.setRenderHint(QPainter.RenderHint.Antialiasing)
+    renderer.render(painter, QRectF(0, 0, w, h))
+    painter.end()
+    image = image.convertToFormat(QImage.Format.Format_RGBA8888)
+    sprite = Image.frombytes('RGBA', (w, h), image.constBits().tobytes())
+    return sprite.resize((WIDTH, HEIGHT), Image.Resampling.LANCZOS)
+
+
 def export(browser, output):
+    wet = {key: paddy_sprite(ROOT / 'source' / f'{key}.svg') for key in WET}
     scale, cols = 3, 4
     w, h = WIDTH * scale, HEIGHT * scale
-    atlas_size = cols * w, math.ceil(len(SPRITES) / cols) * h
+    atlas_size = cols * w, math.ceil(len(DRY) / cols) * h
     markup = ['<!doctype html><html><head><meta charset="utf-8"></head><body style="margin:0">']
-    for i, key in enumerate(SPRITES):
+    for i, key in enumerate(DRY):
         data = base64.b64encode(vector_source(ROOT / 'source' / f'{key}.svg')).decode('ascii')
         x, y = i % cols * w, i // cols * h
         markup.append(f'<img width="{w}" height="{h}" alt="" style="position:absolute;left:{x}px;top:{y}px"'
@@ -107,11 +133,18 @@ def export(browser, output):
         with Image.open(screenshot) as atlas:
             if atlas.mode != 'RGBA' or atlas.size != atlas_size or atlas.getpixel((0, 0))[3] != 0:
                 raise ValueError('Expected a transparent supersampled atlas.')
-            for i, key in enumerate(SPRITES):
+            for i, key in enumerate(DRY):
                 x, y = i % cols * w, i // cols * h
                 sprite = atlas.crop((x, y, x + w, y + h)).resize((WIDTH, HEIGHT), Image.Resampling.LANCZOS)
-                sprite.save(output / f'{key}.png', optimize=True)
+                path = output / f'{key}.png'
+                path.parent.mkdir(parents=True, exist_ok=True)
+                sprite.save(path, optimize=True)
                 print(f'{key}.png {sprite.getbbox()}')
+    for key, sprite in wet.items():
+        path = output / f'{key}.png'
+        path.parent.mkdir(parents=True, exist_ok=True)
+        sprite.save(path, optimize=True)
+        print(f'{key}.png {sprite.getbbox()}')
 
 
 def update_checksums():

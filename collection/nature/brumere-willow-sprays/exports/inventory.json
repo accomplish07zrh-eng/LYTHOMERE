@@ -1,0 +1,202 @@
+{
+  "parts": [
+    {
+      "number": 1,
+      "id": "willow-crown",
+      "file": "exports/willow-crown.glb",
+      "origin": "graft",
+      "minMM": [
+        -1785.2,
+        -455.7,
+        -2841.4
+      ],
+      "maxMM": [
+        2277.4,
+        2009.9,
+        392.2
+      ],
+      "sizeMM": [
+        4062.6,
+        2465.6,
+        3233.6
+      ],
+      "vertices": 5352,
+      "triangles": 1784,
+      "sha256": "f1d821e0635513a825ca757b1ba8a08c836fd8d32e53959c84a7e6224279dd9f"
+    },
+    {
+      "number": 2,
+      "id": "willow-fork",
+      "file": "exports/willow-fork.glb",
+      "origin": "graft",
+      "minMM": [
+        -50.9,
+        -458.9,
+        -629.1
+      ],
+      "maxMM": [
+        2214.5,
+        1784.9,
+        527.0
+      ],
+      "sizeMM": [
+        2265.4,
+        2243.8,
+        1156.1
+      ],
+      "vertices": 1296,
+      "triangles": 432,
+      "sha256": "30a611a103306c43baaa59bef2ad43bcb97353b77df3dd9a700870c487b2dfff"
+    },
+    {
+      "number": 3,
+      "id": "willow-tassel",
+      "file": "exports/willow-tassel.glb",
+      "origin": "pendant",
+      "minMM": [
+        -78.2,
+        -1650.7,
+        -419.7
+      ],
+      "maxMM": [
+        126.7,
+        0.0,
+        0.0
+      ],
+      "sizeMM": [
+        204.9,
+        1650.7,
+        419.7
+      ],
+      "vertices": 108,
+      "triangles": 36,
+      "sha256": "74cc78fec39abb61d57c0fdacc40128f744026baba7b35b424978d27623c91a6"
+    },
+    {
+      "number": 4,
+      "id": "lilac-spray",
+      "file": "exports/lilac-spray.glb",
+      "origin": "root",
+      "minMM": [
+        -221.9,
+        0.0,
+        -212.9
+      ],
+      "maxMM": [
+        225.0,
+        642.0,
+        259.9
+      ],
+      "sizeMM": [
+        446.9,
+        642.0,
+        472.8
+      ],
+      "vertices": 288,
+      "triangles": 96,
+      "sha256": "cfc8b23d86821b02d67b8a6cbb078356a5e2ac9e3482c876397addd3c86348ef"
+    },
+    {
+      "number": 5,
+      "id": "sage-mound",
+      "file": "exports/sage-mound.glb",
+      "origin": "root",
+      "minMM": [
+        -203.4,
+        0.0,
+        -296.5
+      ],
+      "maxMM": [
+        246.8,
+        406.3,
+        217.3
+      ],
+      "sizeMM": [
+        450.2,
+        406.3,
+        513.8
+      ],
+      "vertices": 198,
+      "triangles": 66,
+      "sha256": "79c9fab44541fb3a6064599a1790f1cac29fbf54cbbac53d45ad5bab8ca3bc1d"
+    },
+    {
+      "number": 6,
+      "id": "cattail",
+      "file": "exports/cattail.glb",
+      "origin": "root",
+      "minMM": [
+        -274.7,
+        0.0,
+        -18.4
+      ],
+      "maxMM": [
+        148.0,
+        991.4,
+        70.2
+      ],
+      "sizeMM": [
+        422.7,
+        991.4,
+        88.6
+      ],
+      "vertices": 78,
+      "triangles": 26,
+      "sha256": "9a99178e8b2f59b764117e9a266fa8461c911ebb516230e7c2ccf07a72303b5c"
+    },
+    {
+      "number": 7,
+      "id": "bank-rush",
+      "file": "exports/bank-rush.glb",
+      "origin": "root",
+      "minMM": [
+        -244.3,
+        0.0,
+        -14.7
+      ],
+      "maxMM": [
+        239.8,
+        419.8,
+        74.0
+      ],
+      "sizeMM": [
+        484.1,
+        419.8,
+        88.7
+      ],
+      "vertices": 66,
+      "triangles": 22,
+      "sha256": "ccab1688de6c52dd4ce0b9a56c6724dbfd7f4057fc1529c43f9c695146d0ade2"
+    },
+    {
+      "number": 8,
+      "id": "path-grass",
+      "file": "exports/path-grass.glb",
+      "origin": "root",
+      "minMM": [
+        -85.7,
+        0.0,
+        -86.7
+      ],
+      "maxMM": [
+        87.0,
+        178.4,
+        69.0
+      ],
+      "sizeMM": [
+        172.7,
+        178.4,
+        155.7
+      ],
+      "vertices": 30,
+      "triangles": 10,
+      "sha256": "4e45d2733b0b31c73d5301025af73de11c9abbff0f591a64bcaecd9a7e96e90b"
+    }
+  ],
+  "assembly": {
+    "file": "exports/studies.glb",
+    "sha256": "36dc0b8fd1cf2d7a8f30a43bef69bbada5cec999e75b9c4603dab28b7f7961b8",
+    "triangles": 2472,
+    "vertices": 7416
+  }
+}
