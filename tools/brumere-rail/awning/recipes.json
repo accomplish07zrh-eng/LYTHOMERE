@@ -1,0 +1,96 @@
+{
+  "post_inset_mm": 18,
+  "joint_below_hem_top_mm": 70,
+  "joint_bias_mm": -0.6,
+  "sign_gap_mm": 18.5,
+  "sign_inset_mm": 18,
+  "eave_trim_mm": 100,
+  "buildings": [
+    {
+      "lot": 13,
+      "file": "lot-13-hip.glb",
+      "source_sha256": "b38fcea51364933f06af70383ca2f88e04a808a4133463e1028ed3a8abb5a58f",
+      "hanger": {
+        "board_first": 1416,
+        "bracket_first": 208,
+        "paint_mesh": 14,
+        "wall_mesh": 0,
+        "wall_first": 552
+      },
+      "target_sha256": "cc685ebf744107a5d73e61ec82da0589a2d34a140d47cf4c5598e6885f202f63"
+    },
+    {
+      "lot": 16,
+      "file": "lot-16-dutch.glb",
+      "source_sha256": "3630cce345ac57a25294ab5489bfe8b96e712f86d8d957160f5dea405b3d35b4",
+      "target_sha256": "466ad2ee320074ea090b706936d3a95cbd7f7e452586f0137bfdbb1ca153dfeb"
+    },
+    {
+      "lot": 18,
+      "file": "lot-18-mansard.glb",
+      "source_sha256": "c83ef5eb89282c5c8647af8eeed2369d07d78ea4fc553761641a70f9dce904c3",
+      "target_sha256": "bf31de502de48a737647f9580e52e58080877cd86b65ea187d638c9737830a33"
+    },
+    {
+      "lot": 19,
+      "file": "lot-19-gable.glb",
+      "source_sha256": "e68c509500a2edd13d40125bb29a9e465c70165ca6af28ca1825d4f1ce6d848f",
+      "hanger": {
+        "board_first": 1248,
+        "bracket_first": 208,
+        "paint_mesh": 14,
+        "wall_mesh": 0,
+        "wall_first": 528
+      },
+      "target_sha256": "990aba57fc9825ef5fce893fd65d89fc1ba61c2ff2284fbd7502b340fa56b76e"
+    },
+    {
+      "lot": 21,
+      "file": "lot-21-timber.glb",
+      "source_sha256": "a6ee20dcfa1873324d15ad5638cb60d0eb69ec2a5cacc41964a1e7662e935dc4",
+      "hanger": {
+        "board_first": 2112,
+        "bracket_first": 400,
+        "paint_mesh": 16,
+        "wall_mesh": 1,
+        "wall_first": 0
+      },
+      "target_sha256": "1e4be9ea5af5d7826ea1ba0e78b704695c91949c0ca132af3767c096e7609cd2"
+    },
+    {
+      "lot": 33,
+      "file": "lot-33-cottage.glb",
+      "source_sha256": "95bb5feec8f3a8a8f92fa7287b63ec9fb6d59a610ae5be05468dc397ae832d2d",
+      "zinc_mesh": 8,
+      "target_sha256": "012fd6936943681ef91c0fdbe779afddb6a069f2c58cfc4873dca7f266d263af"
+    },
+    {
+      "lot": 35,
+      "file": "lot-35-cottage.glb",
+      "source_sha256": "b8a4ed433d3db618fdd911dbd699bf7dc7975f741e37371ff50f4a021261bbde",
+      "zinc_mesh": 6,
+      "target_sha256": "ea39c817ab5814494d2c21acbccc9dfa6d22d76a8daf65bebe5b1b871e06b4c9"
+    },
+    {
+      "lot": 51,
+      "file": "lot-51-cottage.glb",
+      "source_sha256": "9ae08a647b8795648de613992ef2f89427abdf50a6185bd9f78ddec442803bfb",
+      "zinc_mesh": 8,
+      "target_sha256": "2ae05555265b14d9c5b94034efe787447c1269cea0d6a7e17fdf666aa335348d"
+    },
+    {
+      "lot": 53,
+      "file": "lot-53-cottage.glb",
+      "source_sha256": "28dc31398b4f397c1f5c16be9a1e5bb087cbfa95999eeedd5c1cdd422e2a47fd",
+      "zinc_mesh": 6,
+      "target_sha256": "95758f5462529a379a81abd1af5b2b82bc1f94eaaa986842ad88c102de5fce9c"
+    },
+    {
+      "lot": 54,
+      "file": "lot-54-cottage.glb",
+      "source_sha256": "fd91604631214c0b6e56a77b8fa931a2b34484d8df8944feca926dd5b51f00c7",
+      "zinc_mesh": 10,
+      "target_sha256": "4766cd833e91fe679709fadab3cf1e20a928a7c3942c818cd5f2ae70301aa241"
+    }
+  ]
+}
