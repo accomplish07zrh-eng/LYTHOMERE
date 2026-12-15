@@ -1,0 +1,563 @@
+{
+  "format": 1,
+  "versions": {
+    "source": "e998837",
+    "crown": "1bc4ddf",
+    "final": "f679091"
+  },
+  "ledger_sha256": {
+    "recipes": "e0ff07d603fc6cbd1d0c92aa6e2756f3566b911de94dfa4180e5a5f7f1cc9a18",
+    "batches": "964a2473b528bc9ad30d1c228ae39f46a317060f7bfcff7aff9247a2041f6051"
+  },
+  "families": {
+    "blossom": 11,
+    "dark": 44,
+    "gold": 10,
+    "pine": 67,
+    "sage": 45,
+    "willow": 5
+  },
+  "root_range_m": [
+    0.025,
+    1.294
+  ],
+  "models": {
+    "snapshots": {
+      "source": {
+        "files": 182,
+        "bytes": 10417516,
+        "sha256": "f1681dff9b5c60803685382b0bc409d366d9a5b1049b0f0e87f302cf001fd4f7"
+      },
+      "crown": {
+        "files": 182,
+        "bytes": 10459512,
+        "sha256": "28904b2ade93a3afe1d985a03274b20f23de113d3f5a7243c1f20c2afb31fadf"
+      },
+      "final": {
+        "files": 182,
+        "bytes": 10466968,
+        "sha256": "fc2d862b556ab2267beb4d95a30691062866a5cc8b1e36dacc0638533d199f5e"
+      }
+    },
+    "rebuilt": {
+      "crown": {
+        "files": 143,
+        "sha256": "1fe1c1d9e7171921477af560b5afa1d25c17e962f828f64991b0412d820a1849"
+      },
+      "roots": {
+        "files": 72,
+        "sha256": "bcdab047bce5b59d0dfccf9b9028eb81244ee8767815cf41c011280ee140442c"
+      },
+      "final": {
+        "files": 170,
+        "sha256": "9acd21f93141bf03e77df15039c8a35aad1f3bf6ed9006e824d032af38b7f73b"
+      }
+    },
+    "geometry": {
+      "crown": {
+        "files": 143,
+        "root": 0,
+        "root_files": 0,
+        "stem_above_root": 2202,
+        "stem_above_root_files": 134,
+        "other_wood": 45769,
+        "other_wood_files": 143,
+        "frames": 47828,
+        "frames_files": 143,
+        "leaf_matrices": 2592,
+        "leaf_matrices_files": 143
+      },
+      "roots": {
+        "files": 72,
+        "root": 566,
+        "root_files": 72,
+        "stem_above_root": 0,
+        "stem_above_root_files": 0,
+        "other_wood": 0,
+        "other_wood_files": 0,
+        "frames": 1132,
+        "frames_files": 72,
+        "leaf_matrices": 0,
+        "leaf_matrices_files": 0
+      },
+      "final": {
+        "files": 170,
+        "root": 566,
+        "root_files": 72,
+        "stem_above_root": 2202,
+        "stem_above_root_files": 134,
+        "other_wood": 45769,
+        "other_wood_files": 143,
+        "frames": 48608,
+        "frames_files": 170,
+        "leaf_matrices": 2592,
+        "leaf_matrices_files": 143
+      }
+    },
+    "unchanged": 12
+  },
+  "batch_snapshots": {
+    "source": {
+      "files": 111,
+      "sha256": "ce971e7320eaa38cd57d2feeeee93ee088c4982fa808f060b6ab76663654c60b",
+      "static_triangles": [
+        1333682,
+        924973,
+        673390,
+        536397
+      ]
+    },
+    "crown": {
+      "files": 111,
+      "sha256": "ac5ad4a9dcc4bef113889b0c84ff5baad08ad292a49e547c185cfb5d7011bf06",
+      "static_triangles": [
+        1333682,
+        925039,
+        673389,
+        536388
+      ]
+    },
+    "final": {
+      "files": 111,
+      "sha256": "07b34e3d8e16b51af7c889ec0c07fd7f6725505f261f49190d0ca03c758ded7f",
+      "static_triangles": [
+        1333682,
+        925127,
+        676893,
+        541112
+      ]
+    }
+  },
+  "indexed_faces": {
+    "source": {
+      "stems": {
+        "scope": "stems",
+        "models": 182,
+        "resources": 106,
+        "reference_triangles": 7768,
+        "ground_crossings": 2568,
+        "min_per_tree": 12,
+        "max_match_error_m": 0.000145734,
+        "lod": [
+          {
+            "level": 0,
+            "present": 182,
+            "exact_trees": 182,
+            "missing": 0,
+            "extra": 0,
+            "triangles": 7768
+          },
+          {
+            "level": 1,
+            "present": 182,
+            "exact_trees": 178,
+            "missing": 128,
+            "extra": 40,
+            "triangles": 7680
+          },
+          {
+            "level": 2,
+            "present": 180,
+            "exact_trees": 22,
+            "missing": 5274,
+            "extra": 1808,
+            "triangles": 4302
+          },
+          {
+            "level": 3,
+            "present": 169,
+            "exact_trees": 0,
+            "missing": 5950,
+            "extra": 1310,
+            "triangles": 3128
+          }
+        ]
+      },
+      "wood": {
+        "scope": "wood",
+        "models": 182,
+        "resources": 106,
+        "reference_triangles": 67972,
+        "ground_crossings": 2568,
+        "min_per_tree": 12,
+        "max_match_error_m": 0.0001570887,
+        "lod": [
+          {
+            "level": 0,
+            "present": 182,
+            "exact_trees": 182,
+            "missing": 0,
+            "extra": 0,
+            "triangles": 67972
+          },
+          {
+            "level": 1,
+            "present": 182,
+            "exact_trees": 61,
+            "missing": 11009,
+            "extra": 226,
+            "triangles": 57189
+          },
+          {
+            "level": 2,
+            "present": 180,
+            "exact_trees": 1,
+            "missing": 46886,
+            "extra": 4758,
+            "triangles": 25844
+          },
+          {
+            "level": 3,
+            "present": 169,
+            "exact_trees": 0,
+            "missing": 56718,
+            "extra": 2402,
+            "triangles": 13656
+          }
+        ]
+      }
+    },
+    "crown": {
+      "stems": {
+        "scope": "stems",
+        "models": 182,
+        "resources": 106,
+        "reference_triangles": 7768,
+        "ground_crossings": 2568,
+        "min_per_tree": 12,
+        "max_match_error_m": 0.000145734,
+        "lod": [
+          {
+            "level": 0,
+            "present": 182,
+            "exact_trees": 182,
+            "missing": 0,
+            "extra": 0,
+            "triangles": 7768
+          },
+          {
+            "level": 1,
+            "present": 182,
+            "exact_trees": 178,
+            "missing": 128,
+            "extra": 40,
+            "triangles": 7680
+          },
+          {
+            "level": 2,
+            "present": 180,
+            "exact_trees": 22,
+            "missing": 5274,
+            "extra": 1808,
+            "triangles": 4302
+          },
+          {
+            "level": 3,
+            "present": 169,
+            "exact_trees": 0,
+            "missing": 5950,
+            "extra": 1310,
+            "triangles": 3128
+          }
+        ]
+      },
+      "wood": {
+        "scope": "wood",
+        "models": 182,
+        "resources": 106,
+        "reference_triangles": 67972,
+        "ground_crossings": 2568,
+        "min_per_tree": 12,
+        "max_match_error_m": 0.0001570887,
+        "lod": [
+          {
+            "level": 0,
+            "present": 182,
+            "exact_trees": 182,
+            "missing": 0,
+            "extra": 0,
+            "triangles": 67972
+          },
+          {
+            "level": 1,
+            "present": 182,
+            "exact_trees": 61,
+            "missing": 11009,
+            "extra": 226,
+            "triangles": 57189
+          },
+          {
+            "level": 2,
+            "present": 180,
+            "exact_trees": 1,
+            "missing": 46886,
+            "extra": 4758,
+            "triangles": 25844
+          },
+          {
+            "level": 3,
+            "present": 169,
+            "exact_trees": 0,
+            "missing": 56718,
+            "extra": 2402,
+            "triangles": 13656
+          }
+        ]
+      }
+    },
+    "final": {
+      "stems": {
+        "scope": "stems",
+        "models": 182,
+        "resources": 106,
+        "reference_triangles": 7768,
+        "ground_crossings": 2568,
+        "min_per_tree": 12,
+        "max_match_error_m": 0.000145734,
+        "lod": [
+          {
+            "level": 0,
+            "present": 182,
+            "exact_trees": 182,
+            "missing": 0,
+            "extra": 0,
+            "triangles": 7768
+          },
+          {
+            "level": 1,
+            "present": 182,
+            "exact_trees": 182,
+            "missing": 0,
+            "extra": 0,
+            "triangles": 7768
+          },
+          {
+            "level": 2,
+            "present": 182,
+            "exact_trees": 182,
+            "missing": 0,
+            "extra": 0,
+            "triangles": 7768
+          },
+          {
+            "level": 3,
+            "present": 182,
+            "exact_trees": 182,
+            "missing": 0,
+            "extra": 0,
+            "triangles": 7768
+          }
+        ]
+      },
+      "wood": {
+        "scope": "wood",
+        "models": 182,
+        "resources": 106,
+        "reference_triangles": 67972,
+        "ground_crossings": 2568,
+        "min_per_tree": 12,
+        "max_match_error_m": 0.0001570887,
+        "lod": [
+          {
+            "level": 0,
+            "present": 182,
+            "exact_trees": 182,
+            "missing": 0,
+            "extra": 0,
+            "triangles": 67972
+          },
+          {
+            "level": 1,
+            "present": 182,
+            "exact_trees": 61,
+            "missing": 10881,
+            "extra": 186,
+            "triangles": 57277
+          },
+          {
+            "level": 2,
+            "present": 182,
+            "exact_trees": 3,
+            "missing": 41612,
+            "extra": 2950,
+            "triangles": 29310
+          },
+          {
+            "level": 3,
+            "present": 182,
+            "exact_trees": 3,
+            "missing": 50768,
+            "extra": 1092,
+            "triangles": 18296
+          }
+        ]
+      }
+    }
+  },
+  "recorded_ground": {
+    "before": {
+      "samples": [
+        5318,
+        5318,
+        5318,
+        5318
+      ],
+      "trees_with_gap": [
+        47,
+        49,
+        58,
+        61
+      ],
+      "max_gap_m": [
+        0.89898777008057,
+        0.89898777008057,
+        1.06958198547363,
+        1.25704860687256
+      ],
+      "sha256": "fba3f7301a64ac8122aa95b038f2c31774b7c559bd33a03aa4b25bfd8eee0113"
+    },
+    "after": {
+      "samples": [
+        15590,
+        15590,
+        15590,
+        15590
+      ],
+      "trees_with_gap": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_gap_m": [
+        -0.01362991333008,
+        -0.01362991333008,
+        -0.01333236694336,
+        -0.01483154296875
+      ],
+      "sha256": "de28d86ba8d2e650a780ab33db165e126f3695161e080d81a74f256d4f9c400c"
+    },
+    "matching_drops": 72
+  },
+  "recorded_import": {
+    "final": {
+      "sha256": "6971ee200ff40f53421167f69f992991e57f40062cb5fe7ffc3b3877bd25dae5",
+      "files": 182,
+      "vertices_each": 478229,
+      "max_error_m": {
+        "max_import_to_authored": 0.00015937296744902152,
+        "max_authored_to_import": 0.00015937296744902152
+      }
+    },
+    "crown": {
+      "sha256": "8abe66d657a44dac67d26e25b61b7f8790765bc5d64ecb17609782cba485a307",
+      "files": 182,
+      "vertices_each": 478229,
+      "max_error_m": {
+        "max_import_to_authored": 0.0001566954304806211,
+        "max_authored_to_import": 0.0001566954304806211
+      }
+    }
+  },
+  "batch_overlays": {
+    "crown": {
+      "layers": {
+        "r222": 92,
+        "crown224": 78
+      },
+      "retained": {
+        "r222": 23,
+        "crown224": 78
+      },
+      "tiles_changed": [
+        23,
+        26,
+        26,
+        26
+      ],
+      "move_jobs": 193,
+      "recorded_moves": [
+        398881,
+        252490,
+        168422,
+        109634
+      ],
+      "recorded_moves_total": 929427
+    },
+    "final": {
+      "layers": {
+        "r240": 51,
+        "wood241b": 50,
+        "wood246": 2
+      },
+      "retained": {
+        "r240": 25,
+        "wood241b": 48,
+        "wood246": 2
+      },
+      "tiles_changed": [
+        13,
+        14,
+        24,
+        24
+      ],
+      "move_jobs": 51,
+      "recorded_moves": [
+        1137,
+        1114,
+        683,
+        295
+      ],
+      "recorded_moves_total": 3229
+    },
+    "source_to_final": [
+      24,
+      26,
+      26,
+      26
+    ]
+  },
+  "related_snapshots": {
+    "source": {
+      "files": 5,
+      "sha256": "4788f0d0b979191163cf7fc9274d0451eb6beece97ddaf52b67247241086544a"
+    },
+    "crown": {
+      "files": 5,
+      "sha256": "8c9e7ee7062feed5dc120985083998c34e04c9275e7950723ba40151dfcd5833"
+    },
+    "final": {
+      "files": 5,
+      "sha256": "6eccd980dc1f0bc935ffa8a5bef7e38a99140462b0d24a3b7a8d8896e4d3d2dd"
+    }
+  },
+  "production": {
+    "first_pass": 142,
+    "revised": 20,
+    "new": 1,
+    "families": {
+      "crown": {
+        "blossom": 11,
+        "dark": 30,
+        "gold": 10,
+        "pine": 49,
+        "sage": 40,
+        "willow": 3
+      },
+      "roots": {
+        "dark": 23,
+        "gold": 1,
+        "pine": 42,
+        "sage": 6
+      },
+      "final": {
+        "blossom": 11,
+        "dark": 41,
+        "gold": 10,
+        "pine": 64,
+        "sage": 41,
+        "willow": 3
+      }
+    }
+  }
+}

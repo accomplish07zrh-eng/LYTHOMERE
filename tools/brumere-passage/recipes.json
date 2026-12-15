@@ -1,0 +1,62 @@
+{
+  "courtyards.glb": {
+    "operation": "courtyard",
+    "source_sha256": "01186ae126ad2011e292e616f928c09e3e1c3fa951bbb7930a1adcb900b44728",
+    "output_sha256": "32e4e9a7079fac788cf70f3b297544a6fbb83e36e6ee5413eebf5434b1f064ba",
+    "vertices": 523,
+    "parameters": {
+      "mesh_counts": {"0": 127, "1": 88, "2": 228, "6": 80},
+      "x_range": [10.36, 14.54],
+      "min_y": 6.04,
+      "axis_xz": [0.10985, 0.99395],
+      "projection_range": [-26.374, -26.174],
+      "offset": 0.14
+    }
+  },
+  "waterfront-life.glb": {
+    "operation": "waterfront",
+    "source_sha256": "3f10352fe7dba18b7f5d4c32d9834218a0abae30f714435e64bfc4c2dc7059fa",
+    "output_sha256": "32664b40496208ffafabe094ee195b209d0754bf41bbb062a07346dfc445fb5a",
+    "vertices": 252,
+    "parameters": {
+      "mesh": 2,
+      "edge_tolerance": 0.015,
+      "y_range": [1.909, 2.071],
+      "offset_x": -0.145
+    }
+  },
+  "build-neighbourhood-routes.glb": {
+    "operation": "stairs",
+    "source_sha256": "702f18e4958744e588ed00b3cf3853b2b21fd7e03d1c470c5c04f1c5b21d7f73",
+    "output_sha256": "e16b5a94c84c080d0a0854dafd056c5c56b7ab5cf1cad64d6717398b0a172db0",
+    "vertices": 192,
+    "parameters": {
+      "mesh": 1,
+      "first_vertex": 7016,
+      "steps": 4,
+      "origin_from_first_box": [-0.024765632342, 0.412669625608, -0.064407730158],
+      "yaw_cos_sin": [0.968173008265, 0.250281893207],
+      "run": 0.24,
+      "drop": 0.15,
+      "half_width": 0.999,
+      "widen_per_step": 0.026,
+      "riser": {"center_yz": [-0.063, -0.006], "half_size_yz": [0.044, 0.012]},
+      "cap": {"center_yz": [-0.008, -0.019], "half_size_yz": [0.016, 0.027]}
+    }
+  },
+  "lot-28-bay.glb": {
+    "operation": "bay",
+    "source_sha256": "4c0a1600b745771027d5c116c45d725d506ae02a00c99660d105637072c94128",
+    "previous_sha256": "1c8e4c8e832117ae0c38bbfec195c529508c3e254521eda93cb1cd91265381bb",
+    "previous_normal_accessors": [61, 66],
+    "output_sha256": "abeedaf688099f154f0c7b2150b7f19c1affdd73a688626366818afcf893ad8f",
+    "vertices": 3848,
+    "parameters": {
+      "x_range": [0.425, 2.28],
+      "y_range": [0.42, 2.16],
+      "min_z": 1.949,
+      "pivot_z": 1.95,
+      "depth_ratio": 0.43
+    }
+  }
+}

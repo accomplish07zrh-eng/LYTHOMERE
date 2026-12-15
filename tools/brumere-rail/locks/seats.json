@@ -1,0 +1,194 @@
+[
+ {
+  "path": "baked/tile_-1_-1.res",
+  "before": "0d6ad59a25d5fea931e1bedb260e2f4454620ffc00d9221c877c5ad497cd0904",
+  "after": "481cdeab162b3c3281ecc7ea0fc5deff2363aa1e671264f564d391676e88a017",
+  "bytes": 1727756
+ },
+ {
+  "path": "baked/tile_-1_-1_lod1.res",
+  "before": "3b1539bedd8a9dcbcc02410517c118c469b7dd918d088e38ede4276eb4a8a70e",
+  "after": "f0f8cd0219beea4bbb03c1422d29d869d1ec779322a35c00174710480d1fbcdc",
+  "bytes": 951273
+ },
+ {
+  "path": "baked/tile_-1_-1_lod2.res",
+  "before": "6f9e673bf5e8cdd2e582ed2711bffcc83ae8ef1bb815335959162138ebef677e",
+  "after": "2bbac3f957914c12f94dc96be09bc1051d0576beb0b318c8e0f0dc847e594c64",
+  "bytes": 442999
+ },
+ {
+  "path": "baked/tile_-1_-1_lod3.res",
+  "before": "cb76abe2be7b5615823f7bb0c58db3b5651ea469fb901ff02cea6ee012191c56",
+  "after": "03cc638ed8854d2e5574a87439df0ec7788b0c76fd9d314fbfea7b325d0d7a89",
+  "bytes": 315400
+ },
+ {
+  "path": "baked/tile_-2_-1.res",
+  "before": "9f325fe1181b17ebdee70dcd042991aea43ead921460473eba24ec3145bed6c4",
+  "after": "2bc5224ce70fb6653901ec138666d07393fc2face333b1127449928b371645b7",
+  "bytes": 1830244
+ },
+ {
+  "path": "baked/tile_-2_-1_lod1.res",
+  "before": "304c18f8b7dd0365f6a9f97d56435f0ba1c1cd0e36d84b367ec8f766c4d43cf3",
+  "after": "a00dcc9b50767addb3fb01d848a66055e184016610e9985b375b80636cba37d0",
+  "bytes": 1335478
+ },
+ {
+  "path": "baked/tile_-2_-1_lod2.res",
+  "before": "f3ed3a28ae31ab738a2b5600a13b1a56a918d8c8dc174a796a980b729defb831",
+  "after": "517b7fd9a9e69aa7f994b4f96cddf7cd63aad544388a58a4f3043351d91c8dfb",
+  "bytes": 945593
+ },
+ {
+  "path": "baked/tile_-2_-1_lod3.res",
+  "before": "c04c0473377ddb8d12e840a8c80edf86cb6eb92858843ab0464a9386d6f02962",
+  "after": "5437f9843be571d15b0ca7be8741549994a4f387cdd02de78dc84803fedfc897",
+  "bytes": 705750
+ },
+ {
+  "path": "baked/tile_-3_-1.res",
+  "before": "9ab4b6120e1a7885738661b64d867f605d34c627a51011faebfc4c27eb492374",
+  "after": "13cacb3e686723c9c996c5f03d3eb09afbb80bdd331245e50b4ea271229f2fda",
+  "bytes": 407067
+ },
+ {
+  "path": "baked/tile_-3_-1_lod1.res",
+  "before": "323cee25b66627c106c5fc6593e9d55b9990151694685e571a1714ab2efe084b",
+  "after": "32dae92dfd23902af25e11fb715ca79e46fa869aedc56865380e1789ed3fce85",
+  "bytes": 332056
+ },
+ {
+  "path": "baked/tile_-3_-1_lod2.res",
+  "before": "1beb46b878b95a2e9b5432a39972eea0e904fb9fb822bb1dd4bab694ae846d8f",
+  "after": "48d3951dcc54243cdde1a29c051eab0e7a64b67ead4ec920fa09ef356f7da1fc",
+  "bytes": 178204
+ },
+ {
+  "path": "baked/tile_-3_-1_lod3.res",
+  "before": "b67e7de480288bcdff11e34392754ca102d53eef09c8c36649a0ae3cf8d8729c",
+  "after": "b3eef4efc1628a3dcf32e769a5de7deb5d51d731476b573bf4142e64f8cb58f9",
+  "bytes": 133819
+ },
+ {
+  "path": "baked/tile_-4_-1.res",
+  "before": "9fef8117d41acec004c30f9b29f8ef2a5a8c5f8b36de98ba33b7f951f833d3bb",
+  "after": "fd398da143ea781c47c65b66fd3af38e3067f0db8574923919ce0e16e8c464f5",
+  "bytes": 42556
+ },
+ {
+  "path": "baked/tile_-4_-1_lod2.res",
+  "before": "be6c5da1ac5d710863c3a940012770e3a5656b44211672c69064859543637863",
+  "after": "bdd11efaa1729141296757c68ffab329e675b36a15a026c0fd0a6ad2b7b9a481",
+  "bytes": 23510
+ },
+ {
+  "path": "baked/tile_-4_-1_lod3.res",
+  "before": "dda349e210e729692fc44340a85712f8a8b5b57ec348c364714d522ad7c3cf85",
+  "after": "b120aee7afde618b77847b571f80f2e871987fe98447074692dd75901c9a4737",
+  "bytes": 22594
+ },
+ {
+  "path": "baked/tile_0_-1.res",
+  "before": "9bd6218b58e5634d2fde1cc33fc1c362397a426ae8f901bf4c0aadc8cdbbb47d",
+  "after": "5c597bf3d525db57f981e05545852bc0978c91767234e764d6f2d764a9085212",
+  "bytes": 958023
+ },
+ {
+  "path": "baked/tile_0_-1_lod1.res",
+  "before": "54bbf611ac436f6d2fed0f51509330b90dcd0d7ee343d21ee91eed8a5d862b6b",
+  "after": "2d9efea79de4c1da88656dfef1d1c3c851979106afeb48e15f97538c1fd1da67",
+  "bytes": 707398
+ },
+ {
+  "path": "baked/tile_0_-1_lod2.res",
+  "before": "933e107c40ff38638f52d957833cb856b9f6332f7d65315dbcf8ec26d66dd69a",
+  "after": "74bf8f005b199562a7dfb9b66371e369108b0ed58d514895d28203152b370a73",
+  "bytes": 518742
+ },
+ {
+  "path": "baked/tile_0_-1_lod3.res",
+  "before": "c31483bf6e8e7657cdf771b93c9f1240045d7f0eed23b45436ecf173887b3011",
+  "after": "27b49f7a4ea5f125b02b1f85526813b4ad5b03382a99ab4df839a0ccb0d29343",
+  "bytes": 232990
+ },
+ {
+  "path": "baked/tile_1_-1.res",
+  "before": "786a1783dc4b6121cc51d0b147854ebee7744643c8bb00acaba0242dcbc44619",
+  "after": "04a697ad2682864d478a7efa106dd5a064e36708bd77c50cdb1636d1e46250b8",
+  "bytes": 955890
+ },
+ {
+  "path": "baked/tile_1_-1_lod1.res",
+  "before": "bc56a2685b0fde9f922b16e26f24a332c58020ebcd703cd257be4c6e676728ea",
+  "after": "985fa3158e2ce91a042e751032aa8ce38d7e86c3e5c1a983e0ba4d6d7ab4e50d",
+  "bytes": 671530
+ },
+ {
+  "path": "baked/tile_1_-1_lod2.res",
+  "before": "a54be5084966729b232604437b4a4a5288cdfc6f15d312916a9e78917c3374d3",
+  "after": "8e76dadcd0c07f000945af27582b0deb7ad42dc723fdee69e94e017098d0c3d0",
+  "bytes": 251570
+ },
+ {
+  "path": "baked/tile_1_-1_lod3.res",
+  "before": "144a1d5343b5630af0538d81cc3161afbd71253745980b41ec75733f67ef9981",
+  "after": "7df12bb4ac00db38a40096f6bb6e56d60ff9fa82f3efc5e68f8887a816be6524",
+  "bytes": 175714
+ },
+ {
+  "path": "baked/tile_2_0.res",
+  "before": "588b9767c28a8aea3009ae903a2d290a7cd101feac1811ae0200f4ed41bb643f",
+  "after": "8ad92fc450f6449da072a28d7567840ff03aa2aa00aac5680eedf131b1a91467",
+  "bytes": 521322
+ },
+ {
+  "path": "baked/tile_2_0_lod1.res",
+  "before": "02c1728ca14ac3953462d3f2749631f7080127f8f6aadaf28bc84561fe0f965e",
+  "after": "af2571d42f98ec41ada5fe150a9ca3993f763cd1b4e762091f6ed2f0d7ab034b",
+  "bytes": 397165
+ },
+ {
+  "path": "baked/tile_2_0_lod2.res",
+  "before": "a728c8d8ff5a68a877a5cb5a93c3d9b1d5428b55e3958d39a28e7c222fb320ef",
+  "after": "fae04a924d6ba5b7e8a66ca08468309525546da0f91de9e9ab7db9e4e050ca74",
+  "bytes": 278355
+ },
+ {
+  "path": "baked/tile_2_0_lod3.res",
+  "before": "eb8890671e66109703819087a1fbe31192e7ec38867e9bc45095fd2ffcc9c7ce",
+  "after": "96cd6f9f154b91c85e5280222e41d2aa8d049e0a6a8ba2363358511c92c5cb4d",
+  "bytes": 202436
+ },
+ {
+  "path": "baked/tile_3_0.res",
+  "before": "e95453e9e0ec1736748306614186f1ecaf1726ab3aa661c494ab8404cdb85155",
+  "after": "78c7f53eed29bb16f561ee429c0c5ea71fe5309850889acfcffe6b65f9e07c1b",
+  "bytes": 42960
+ },
+ {
+  "path": "baked/tile_3_0_lod2.res",
+  "before": "d8c3cac20a79cae7d84a3b20737a5f3d6a5715813a84ce40c66dc1de594f1dad",
+  "after": "3869cd20dd244f87fe9d805602c085d2bc3bdc58c7286a4f283df982ba95cfca",
+  "bytes": 24006
+ },
+ {
+  "path": "baked/tile_3_0_lod3.res",
+  "before": "4242897bc1f6be528cd72485d3da054b54d87dd4f727b5a47f25256e26fa3179",
+  "after": "9ebedab38bfc285c36e48332d036e921894be4b6a49593a1b94e87c0682fe7b3",
+  "bytes": 19883
+ },
+ {
+  "path": "baked/manifest.json",
+  "before": "e1204102e74ca6a08606bf44357300b6322a20cd4ad792b947c86aedb5944155",
+  "after": "628b67a8d9e672028e8304ea185128c377a803f573301f8b4aafd182bc966345",
+  "bytes": 124386
+ },
+ {
+  "path": "rail_clearance_map.gd",
+  "before": "811ba4d659b6eeb71b764b53f6626bd0b519b46d0aab862f34c3208d32c6e26f",
+  "after": "60935d56acc30d6b25dc4768e9ec2e6cd7f81cf7a91f1f064f873afdfd88d800",
+  "bytes": 61673
+ }
+]

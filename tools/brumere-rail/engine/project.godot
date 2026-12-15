@@ -1,0 +1,11 @@
+config_version=5
+[application]
+config/name="BrumereRebuild"
+config/use_custom_user_dir=true
+config/custom_user_dir_name="BrumereRebuild"
+[debug]
+file_logging/enable_file_logging=false
+[threading]
+worker_pool/max_threads=1
+[rendering]
+renderer/rendering_method="gl_compatibility"
