@@ -580,6 +580,63 @@
       "path": "collection/characters/whale-maid"
     },
     {
+      "collection": "compositions",
+      "manifest": {
+        "asset_count": 353,
+        "changed_assets": 31,
+        "files": {
+          "apply_revision": "source/apply_architecture_revision.py",
+          "archive_parts": "archive-parts.json",
+          "index": "asset-index.json",
+          "master": "archive-parts.json",
+          "pack_central-spine": "archive-parts.json",
+          "pack_east-island-infrastructure": "archive-parts.json",
+          "pack_indoor-quarter": "archive-parts.json",
+          "pack_interior-props": "packs/interior-props.zip",
+          "pack_island-north": "archive-parts.json",
+          "pack_island-south": "archive-parts.json",
+          "pack_outdoor-props": "packs/outdoor-props.zip",
+          "pack_park-infrastructure": "archive-parts.json",
+          "pack_presentation": "packs/presentation.zip",
+          "pack_promenade-attractions": "packs/promenade-attractions.zip",
+          "pack_promenade-public-realm": "packs/promenade-public-realm.zip",
+          "pack_social-quarter": "archive-parts.json",
+          "pack_thrill-ridge": "archive-parts.json",
+          "pack_water-harbor": "archive-parts.json",
+          "pack_west-island-infrastructure": "archive-parts.json",
+          "pack_west-north": "archive-parts.json",
+          "pack_west-south": "archive-parts.json",
+          "pack_wonder-gardens": "archive-parts.json",
+          "previews": "archive-parts.json",
+          "reassembly_script": "reassemble.py",
+          "revision": "revision-manifest.json",
+          "source": "source/build_park.py",
+          "source_textures": "source/textures.zip",
+          "v2_audit": "v2-audit.md"
+        },
+        "id": "aurelune-pleasure-gardens",
+        "preview": "preview.jpg",
+        "rights": {
+          "status": "unspecified"
+        },
+        "summary": "完整三岛原创主题园数字场景，353独立分件，31组建筑重塑；实际Blender母版与GLB、复验和源码。",
+        "tags": [
+          "lythomere",
+          "amusement-park",
+          "architecture",
+          "interiors",
+          "landscape",
+          "blender",
+          "gltf",
+          "modular",
+          "original-work"
+        ],
+        "title": "浮光乐园 · Aurelune | V2 建筑差异化",
+        "units": "meters"
+      },
+      "path": "collection/compositions/aurelune-pleasure-gardens"
+    },
+    {
       "collection": "infrastructure",
       "manifest": {
         "dependencies": {

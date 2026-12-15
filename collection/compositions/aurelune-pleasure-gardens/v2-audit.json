@@ -1,0 +1,6423 @@
+{
+  "schema": "Aurelune V2b / targeted asset verification 1.0",
+  "master_sha256": "bc88de431c5ec8ef599712a76304ce2d2dc2920add5dfc84514a5d2d3b61acdf",
+  "source": {
+    "base_sha256": "a6e953ad64bf5107249923cd206df1cd089f920c175afdfb9eca049aa51b1ab9",
+    "staging": "revision-v2b/aurelune.blend",
+    "delivery_master": "aurelune.blend",
+    "before_correction_sha256": "a489bbc994823c5b519e86e724661bec43014f76c78f296bae070178ef0cb963",
+    "revision_manifest_sha256": "e933c4d56b4964e2e833303330516539d6934a5007a861eff78d8fb2166e1e28",
+    "module_sha256": {
+      "revision_variants_misty_street": "fbaff20bb782731b12c814eefc08095796c04b80caef17e35e1c87f03238d629",
+      "revision_variants_central": "4ee89175e5b6b71ee84407308dae5fc4969ece0bbdac6d249a0ecb09e15fc8ec",
+      "revision_variants_fantasy": "b0599bc1dc31b00c0d37e5967fdf4d395c53a4479df7937f1d7f460eeef8b7ce",
+      "revision_variants_interiors": "2415a20ced6fd4efae026492aa170ac0985e5beaaa28a6066dfc11b1033dc055",
+      "revision_variants_thrills": "4df610729797170eb2c941d7e72fdf659ec8773873c67e22f825e0d9d0b12bbb",
+      "revision_variants_water": "2847671fdd64451276b1bba21a20d34d7be5d64bce74fe328d11dcd56fca73ef"
+    },
+    "index_sha256": "2372704feceef1db8b71a514299031b694c194fe69323212f5b1cde1c2580bab",
+    "assembly_sha256": "f9d17f70ae9dc4078c82cd8016b8437cfc7ba97a4ef05610c2f17b57fe1bf5c2"
+  },
+  "summary": {
+    "changed_collections": 31,
+    "unchanged_collections": 322,
+    "asset_collections": 353,
+    "zones": 11,
+    "before_triangles": 1626068,
+    "before_roofs": 414,
+    "geometry_nodes": 4373,
+    "members": 4465,
+    "triangles": 2161929,
+    "roof_objects": 576,
+    "doorways": 29,
+    "door_samples": 261,
+    "door_blocked": 0,
+    "roof_hit_then_open": 267,
+    "walk_samples": 624,
+    "walk_failed": 0,
+    "source_vertices": 1352169,
+    "glb_vertices": 3694981,
+    "max_mesh_point_delta_mm": 0.0306735,
+    "reimport_max_bounds_error_mm": 0.04871,
+    "motion_modules": 9,
+    "glb_bytes": 153605280
+  },
+  "revision_control": {
+    "changed_objects_since_first_revision": [
+      [
+        "lucent-ocean",
+        "V5 Cetacea | tidal curtain wall and lateral whale ribs"
+      ]
+    ],
+    "unchanged_revised_collections": 30,
+    "all_action_fingerprints_unchanged": true,
+    "baseline_to_first_revision": {
+      "tested": 322,
+      "counts_or_signature_discrepancies": []
+    },
+    "method": "改件对象指纹含首帧世界顶点、三角索引、材质和变换；动作指纹另核。30 件原生回读与入口结果沿用同指纹、同 SHA 的第一次修订版本；修正后的海洋馆单独重导、复测和回读。322 个未改集合沿用基线证据。"
+  },
+  "glb": {
+    "master_sha256": "bc88de431c5ec8ef599712a76304ce2d2dc2920add5dfc84514a5d2d3b61acdf",
+    "module_sources_match": true,
+    "glb_files": 31,
+    "glb_bytes": 153605280,
+    "mesh_nodes": 4373,
+    "triangles": 2161929,
+    "roof_nodes": 576,
+    "moving_modules": 9,
+    "max_bounds_delta_m": 0.0005,
+    "failures": [],
+    "reviews": []
+  },
+  "animation": {
+    "method": "Snapshot world vertices of mesh descendants of animated controls. Witnesses are diverse moving mesh parts, not controls alone. Loop endpoint for identical moving parts also checks matched material vertex clouds in both directions; not physical dynamics or temporal continuity proof.",
+    "range": [
+      1,
+      481
+    ],
+    "fps": 24.0,
+    "duration_s": 20.0,
+    "frames": [
+      1,
+      35,
+      61,
+      121,
+      161,
+      181,
+      241,
+      301,
+      361,
+      421,
+      457,
+      481
+    ],
+    "targets": 9,
+    "with_motion": [
+      "cloud-foundry",
+      "cloud-orison",
+      "cloud-spectrum",
+      "flor-morpho",
+      "flor-post",
+      "lucent-ocean",
+      "lucent-opera",
+      "wisp-diorama",
+      "wisp-post"
+    ],
+    "no_visible_motion": [],
+    "inspect_seam": []
+  },
+  "motion_against_roof_first_revision": {
+    "samples": 2816,
+    "intersecting_extents": 244,
+    "contact_pairs": 0,
+    "contacts": {}
+  },
+  "blender_reimport": {
+    "frames": [
+      0,
+      36,
+      60,
+      120,
+      160,
+      180,
+      240,
+      300,
+      360,
+      420,
+      456,
+      480
+    ],
+    "zones": {
+      "wonder-gardens": [
+        "almond-kitchen",
+        "alpine-court",
+        "travellers-curios"
+      ],
+      "island-south": [
+        "cloud-costume-studio",
+        "cloud-ink-station",
+        "cloud-wood-toys"
+      ],
+      "island-north": [
+        "cloud-foundry",
+        "cloud-orison",
+        "cloud-rime",
+        "cloud-spectrum",
+        "cloud-swallow"
+      ],
+      "west-south": [
+        "flor-essence",
+        "flor-morpho",
+        "flor-post"
+      ],
+      "indoor-quarter": [
+        "lucent-arcade",
+        "lucent-curio",
+        "lucent-ocean",
+        "lucent-opera"
+      ],
+      "park-infrastructure": [
+        "mist-oven",
+        "mist-paper",
+        "mist-rail",
+        "mist-tea"
+      ],
+      "thrill-ridge": [
+        "ridge-aid"
+      ],
+      "central-spine": [
+        "rosewater-patisserie",
+        "west-welcome-house"
+      ],
+      "social-quarter": [
+        "social-teahouse"
+      ],
+      "water-harbor": [
+        "tide-glass-bistro",
+        "tide-sorbet-arcade"
+      ],
+      "west-north": [
+        "wisp-diorama",
+        "wisp-kiln",
+        "wisp-post"
+      ]
+    },
+    "motion_seen": [
+      "cloud-foundry",
+      "cloud-orison",
+      "cloud-spectrum",
+      "flor-morpho",
+      "flor-post",
+      "lucent-ocean",
+      "lucent-opera",
+      "wisp-diorama",
+      "wisp-post"
+    ],
+    "corrected_ocean_motion_seen": [
+      "lucent-ocean"
+    ],
+    "motion_missing": []
+  },
+  "contacts": {
+    "ocean_colonnade_after_fix": {
+      "pairs": 3,
+      "overlapping_roofs": [],
+      "sample": [
+        [
+          "Masonry | open portico, glazed wings and pilasters.001",
+          "Promenades | crossings, thresholds and star mosaics"
+        ],
+        [
+          "V5 Cetacea | tidal curtain wall and lateral whale ribs",
+          "Promenades | crossings, thresholds and star mosaics"
+        ],
+        [
+          "Terrazzo | entrance and interior.001",
+          "Promenades | crossings, thresholds and star mosaics"
+        ]
+      ]
+    },
+    "scope": "首帧改件与相邻资产。宿主陈列、铺地、绿植等接触不是机械碰撞结论。",
+    "placement_master": "bc88de431c5ec8ef599712a76304ce2d2dc2920add5dfc84514a5d2d3b61acdf",
+    "eligible_pairs": 9951,
+    "neighbours": 108,
+    "broad_pairs": 258,
+    "object_box_pairs": 83703,
+    "files_checked": 169,
+    "pairs_with_triangle_contact": 78,
+    "contacts": [
+      {
+        "target": "almond-kitchen",
+        "neighbour": "wonder-promenade",
+        "kind": "scenery",
+        "prop_host": false,
+        "top": 0.179,
+        "previous_top": 0.179,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "alpine-court",
+        "neighbour": "valley-mill",
+        "kind": "scenery",
+        "prop_host": false,
+        "top": 0.184,
+        "previous_top": 0.184,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "alpine-court",
+        "neighbour": "wonder-promenade",
+        "kind": "scenery",
+        "prop_host": false,
+        "top": 7.282,
+        "previous_top": 7.282,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "cloud-costume-studio",
+        "neighbour": "cloud-prop-cloud-robe",
+        "kind": "prop",
+        "prop_host": true,
+        "top": 0.401,
+        "previous_top": 0.401,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "cloud-costume-studio",
+        "neighbour": "cloud-prop-fox-mask",
+        "kind": "prop",
+        "prop_host": true,
+        "top": 1.13,
+        "previous_top": 1.13,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "cloud-costume-studio",
+        "neighbour": "cloud-prop-plum-pin",
+        "kind": "prop",
+        "prop_host": true,
+        "top": 1.13,
+        "previous_top": 1.13,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "cloud-costume-studio",
+        "neighbour": "cloud-prop-silk-fan",
+        "kind": "prop",
+        "prop_host": true,
+        "top": 1.13,
+        "previous_top": 1.13,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "cloud-foundry",
+        "neighbour": "cloud-north-allee",
+        "kind": "scenery",
+        "prop_host": false,
+        "top": 0.157,
+        "previous_top": 0.157,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "cloud-ink-station",
+        "neighbour": "cloud-prop-inkstone",
+        "kind": "prop",
+        "prop_host": true,
+        "top": 1.13,
+        "previous_top": 1.13,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "cloud-ink-station",
+        "neighbour": "cloud-prop-jade-seal",
+        "kind": "prop",
+        "prop_host": true,
+        "top": 1.13,
+        "previous_top": 1.13,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "cloud-ink-station",
+        "neighbour": "cloud-prop-river-scroll",
+        "kind": "prop",
+        "prop_host": true,
+        "top": 1.13,
+        "previous_top": 1.13,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "cloud-ink-station",
+        "neighbour": "cloud-prop-woodblock",
+        "kind": "prop",
+        "prop_host": true,
+        "top": 1.13,
+        "previous_top": 1.13,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "cloud-ink-station",
+        "neighbour": "cloud-southern-lanes",
+        "kind": "scenery",
+        "prop_host": false,
+        "top": 0.13,
+        "previous_top": 0.13,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "cloud-orison",
+        "neighbour": "cloud-north-allee",
+        "kind": "scenery",
+        "prop_host": false,
+        "top": 0.216,
+        "previous_top": 0.157,
+        "new_pairs": [
+          [
+            "Orison | nacelle / intake lip / metal",
+            "Cloud Island | north allée / pedestrian paving / brass"
+          ],
+          [
+            "Orison | nacelle / intake lip / metal",
+            "Cloud Island | north allée / pedestrian paving / cream"
+          ],
+          [
+            "Orison | nacelle / intake lip / metal",
+            "Cloud Island | north allée / pedestrian paving / pave"
+          ],
+          [
+            "Orison | nacelle / luminous reveal / metal",
+            "Cloud Island | north allée / pedestrian paving / brass"
+          ],
+          [
+            "Orison | nacelle / luminous reveal / metal",
+            "Cloud Island | north allée / pedestrian paving / cream"
+          ],
+          [
+            "Orison | nacelle / luminous reveal / metal",
+            "Cloud Island | north allée / pedestrian paving / pave"
+          ],
+          [
+            "Orison | nacelle / wind tunnel / metal",
+            "Cloud Island | north allée / pedestrian paving / cream"
+          ],
+          [
+            "Orison | nacelle / wind tunnel / metal.001",
+            "Cloud Island | north allée / pedestrian paving / cream"
+          ]
+        ],
+        "intersects_roof": false
+      },
+      {
+        "target": "cloud-rime",
+        "neighbour": "cloud-north-allee",
+        "kind": "scenery",
+        "prop_host": false,
+        "top": 0.157,
+        "previous_top": 0.157,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "cloud-spectrum",
+        "neighbour": "cloud-north-allee",
+        "kind": "scenery",
+        "prop_host": false,
+        "top": 0.157,
+        "previous_top": 0.157,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "cloud-swallow",
+        "neighbour": "cloud-north-allee",
+        "kind": "scenery",
+        "prop_host": false,
+        "top": 0.216,
+        "previous_top": 0.216,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "cloud-wood-toys",
+        "neighbour": "cloud-prop-marionette",
+        "kind": "prop",
+        "prop_host": true,
+        "top": 1.13,
+        "previous_top": 1.13,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "cloud-wood-toys",
+        "neighbour": "cloud-prop-six-lock",
+        "kind": "prop",
+        "prop_host": true,
+        "top": 1.13,
+        "previous_top": 1.13,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "cloud-wood-toys",
+        "neighbour": "cloud-prop-whirligig",
+        "kind": "prop",
+        "prop_host": true,
+        "top": 1.13,
+        "previous_top": 1.13,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "flor-essence",
+        "neighbour": "flor-garden-lanes",
+        "kind": "transport",
+        "prop_host": false,
+        "top": 0.202,
+        "previous_top": 0.202,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "flor-essence",
+        "neighbour": "flor-prop-adjustable-lamp",
+        "kind": "prop",
+        "prop_host": true,
+        "top": 1.089,
+        "previous_top": 1.089,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "flor-essence",
+        "neighbour": "flor-prop-balance",
+        "kind": "prop",
+        "prop_host": true,
+        "top": 1.089,
+        "previous_top": 1.089,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "flor-essence",
+        "neighbour": "flor-prop-blotters",
+        "kind": "prop",
+        "prop_host": true,
+        "top": 1.089,
+        "previous_top": 1.089,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "flor-essence",
+        "neighbour": "flor-prop-brass-weights",
+        "kind": "prop",
+        "prop_host": true,
+        "top": 1.089,
+        "previous_top": 1.089,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "flor-essence",
+        "neighbour": "flor-prop-pipette",
+        "kind": "prop",
+        "prop_host": true,
+        "top": 1.089,
+        "previous_top": 1.089,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "flor-essence",
+        "neighbour": "flor-prop-rose-caddy",
+        "kind": "prop",
+        "prop_host": true,
+        "top": 1.089,
+        "previous_top": 1.089,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "flor-essence",
+        "neighbour": "flor-prop-rose-stems",
+        "kind": "prop",
+        "prop_host": true,
+        "top": 1.089,
+        "previous_top": 1.089,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "flor-essence",
+        "neighbour": "flor-prop-scent-bottle",
+        "kind": "prop",
+        "prop_host": true,
+        "top": 1.089,
+        "previous_top": 1.089,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "flor-essence",
+        "neighbour": "flor-prop-scent-notes",
+        "kind": "prop",
+        "prop_host": true,
+        "top": 1.089,
+        "previous_top": 1.089,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "flor-essence",
+        "neighbour": "flor-prop-vials",
+        "kind": "prop",
+        "prop_host": true,
+        "top": 1.089,
+        "previous_top": 1.089,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "flor-morpho",
+        "neighbour": "flor-apiary",
+        "kind": "experience",
+        "prop_host": false,
+        "top": 0.201,
+        "previous_top": 0.201,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "flor-morpho",
+        "neighbour": "flor-bosquets",
+        "kind": "scenery",
+        "prop_host": false,
+        "top": 0.21,
+        "previous_top": 0.21,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "flor-morpho",
+        "neighbour": "flor-garden-lanes",
+        "kind": "transport",
+        "prop_host": false,
+        "top": 0.215,
+        "previous_top": 0.215,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "flor-morpho",
+        "neighbour": "flor-prop-loupe",
+        "kind": "prop",
+        "prop_host": true,
+        "top": 0.225,
+        "previous_top": 0.225,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "flor-morpho",
+        "neighbour": "flor-prop-sugar-plate",
+        "kind": "prop",
+        "prop_host": true,
+        "top": 0.225,
+        "previous_top": 0.225,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "flor-morpho",
+        "neighbour": "mist-island-public-paths",
+        "kind": "transport",
+        "prop_host": false,
+        "top": 0.18,
+        "previous_top": 0.18,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "flor-post",
+        "neighbour": "flor-garden-lanes",
+        "kind": "transport",
+        "prop_host": false,
+        "top": 0.192,
+        "previous_top": 0.192,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "flor-post",
+        "neighbour": "flor-prop-flower-press",
+        "kind": "prop",
+        "prop_host": true,
+        "top": 1.051,
+        "previous_top": 1.051,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "flor-post",
+        "neighbour": "flor-prop-letters",
+        "kind": "prop",
+        "prop_host": true,
+        "top": 1.051,
+        "previous_top": 1.051,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "flor-post",
+        "neighbour": "flor-prop-mail-cycle",
+        "kind": "prop",
+        "prop_host": true,
+        "top": 0.166,
+        "previous_top": 0.166,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "flor-post",
+        "neighbour": "flor-prop-postbox",
+        "kind": "prop",
+        "prop_host": true,
+        "top": 0.166,
+        "previous_top": 0.166,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "flor-post",
+        "neighbour": "flor-prop-sack",
+        "kind": "prop",
+        "prop_host": true,
+        "top": 1.051,
+        "previous_top": 1.051,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "flor-post",
+        "neighbour": "flor-prop-sealing-set",
+        "kind": "prop",
+        "prop_host": true,
+        "top": 1.051,
+        "previous_top": 1.051,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "lucent-arcade",
+        "neighbour": "lucent-colonnade",
+        "kind": "scenery",
+        "prop_host": false,
+        "top": 0.158,
+        "previous_top": 0.158,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "lucent-curio",
+        "neighbour": "lucent-colonnade",
+        "kind": "scenery",
+        "prop_host": false,
+        "top": 0.158,
+        "previous_top": 0.158,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "lucent-ocean",
+        "neighbour": "lucent-colonnade",
+        "kind": "scenery",
+        "prop_host": false,
+        "top": 0.158,
+        "previous_top": 0.158,
+        "new_pairs": [
+          [
+            "V5 Cetacea | tidal curtain wall and lateral whale ribs",
+            "Promenades | crossings, thresholds and star mosaics"
+          ]
+        ],
+        "intersects_roof": false
+      },
+      {
+        "target": "lucent-ocean",
+        "neighbour": "mini-lamp-marine",
+        "kind": "prop",
+        "prop_host": true,
+        "top": 1.665,
+        "previous_top": 1.665,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "lucent-ocean",
+        "neighbour": "mini-nautilus",
+        "kind": "prop",
+        "prop_host": true,
+        "top": 1.665,
+        "previous_top": 1.665,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "lucent-ocean",
+        "neighbour": "mini-pocket-compass",
+        "kind": "prop",
+        "prop_host": true,
+        "top": 1.665,
+        "previous_top": 1.665,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "lucent-ocean",
+        "neighbour": "mini-tide-globe",
+        "kind": "prop",
+        "prop_host": true,
+        "top": 1.665,
+        "previous_top": 1.665,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "lucent-ocean",
+        "neighbour": "mini-viewfinder",
+        "kind": "prop",
+        "prop_host": true,
+        "top": 1.665,
+        "previous_top": 1.665,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "lucent-opera",
+        "neighbour": "lucent-colonnade",
+        "kind": "scenery",
+        "prop_host": false,
+        "top": 0.158,
+        "previous_top": 0.158,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "mist-oven",
+        "neighbour": "mist-street",
+        "kind": "scenery",
+        "prop_host": false,
+        "top": 0.2,
+        "previous_top": 0.2,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "mist-paper",
+        "neighbour": "mist-street",
+        "kind": "scenery",
+        "prop_host": false,
+        "top": 0.382,
+        "previous_top": 0.382,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "mist-rail",
+        "neighbour": "mist-street",
+        "kind": "scenery",
+        "prop_host": false,
+        "top": 0.2,
+        "previous_top": 0.2,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "mist-tea",
+        "neighbour": "mist-street",
+        "kind": "scenery",
+        "prop_host": false,
+        "top": 0.2,
+        "previous_top": 0.2,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "ridge-aid",
+        "neighbour": "ridge-boulevards",
+        "kind": "scenery",
+        "prop_host": false,
+        "top": 0.151,
+        "previous_top": 0.151,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "rosewater-patisserie",
+        "neighbour": "meridian-public-walk",
+        "kind": "scenery",
+        "prop_host": false,
+        "top": 0.152,
+        "previous_top": 0.152,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "social-teahouse",
+        "neighbour": "aurelune-connective-promenades",
+        "kind": "transport",
+        "prop_host": false,
+        "top": 0.18,
+        "previous_top": 0.18,
+        "new_pairs": [
+          [
+            "V5 Song | bracket sets and cloud fret windows",
+            "Social hall pedestrian link.001"
+          ]
+        ],
+        "intersects_roof": false
+      },
+      {
+        "target": "social-teahouse",
+        "neighbour": "mini-blossom-vase",
+        "kind": "prop",
+        "prop_host": true,
+        "top": 1.289,
+        "previous_top": 1.289,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "social-teahouse",
+        "neighbour": "mini-celadon-pot",
+        "kind": "prop",
+        "prop_host": true,
+        "top": 1.289,
+        "previous_top": 1.289,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "social-teahouse",
+        "neighbour": "mini-tea-caddies",
+        "kind": "prop",
+        "prop_host": true,
+        "top": 1.289,
+        "previous_top": 1.289,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "social-teahouse",
+        "neighbour": "mini-tea-flight",
+        "kind": "prop",
+        "prop_host": true,
+        "top": 1.289,
+        "previous_top": 1.289,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "tide-glass-bistro",
+        "neighbour": "aurelune-connective-promenades",
+        "kind": "transport",
+        "prop_host": false,
+        "top": 0.143,
+        "previous_top": 0.143,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "tide-glass-bistro",
+        "neighbour": "aurelune-ground",
+        "kind": "terrain",
+        "prop_host": false,
+        "top": -0.0,
+        "previous_top": -0.0,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "tide-glass-bistro",
+        "neighbour": "tide-harbor-walk",
+        "kind": "scenery",
+        "prop_host": false,
+        "top": 0.165,
+        "previous_top": 0.165,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "tide-glass-bistro",
+        "neighbour": "tide-mirror-lagoon",
+        "kind": "scenery",
+        "prop_host": false,
+        "top": 0.415,
+        "previous_top": 0.415,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "travellers-curios",
+        "neighbour": "oriole-express",
+        "kind": "ride",
+        "prop_host": false,
+        "top": 0.1615,
+        "previous_top": 0.1615,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "travellers-curios",
+        "neighbour": "wonder-promenade",
+        "kind": "scenery",
+        "prop_host": false,
+        "top": 0.179,
+        "previous_top": 0.179,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "west-welcome-house",
+        "neighbour": "meridian-public-walk",
+        "kind": "scenery",
+        "prop_host": false,
+        "top": 0.152,
+        "previous_top": 0.152,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "wisp-diorama",
+        "neighbour": "wisp-prop-headland",
+        "kind": "prop",
+        "prop_host": true,
+        "top": 0.308,
+        "previous_top": 0.308,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "wisp-diorama",
+        "neighbour": "wisp-prop-snowline",
+        "kind": "prop",
+        "prop_host": true,
+        "top": 0.308,
+        "previous_top": 0.308,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "wisp-diorama",
+        "neighbour": "wisp-trails",
+        "kind": "transport",
+        "prop_host": false,
+        "top": 0.2142,
+        "previous_top": 0.2142,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "wisp-kiln",
+        "neighbour": "wisp-trails",
+        "kind": "transport",
+        "prop_host": false,
+        "top": 0.2139,
+        "previous_top": 0.2139,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "wisp-post",
+        "neighbour": "wisp-prop-post-parcels",
+        "kind": "prop",
+        "prop_host": true,
+        "top": 1.5065,
+        "previous_top": 1.5065,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "wisp-post",
+        "neighbour": "wisp-prop-street-box",
+        "kind": "prop",
+        "prop_host": true,
+        "top": 0.274,
+        "previous_top": 0.274,
+        "new_pairs": [],
+        "intersects_roof": false
+      },
+      {
+        "target": "wisp-post",
+        "neighbour": "wisp-trails",
+        "kind": "transport",
+        "prop_host": false,
+        "top": 0.217,
+        "previous_top": 0.217,
+        "new_pairs": [],
+        "intersects_roof": false
+      }
+    ]
+  },
+  "assets": {
+    "almond-kitchen": {
+      "id": "almond-kitchen",
+      "title": "杏仁蜜饼屋",
+      "zone": "wonder-gardens",
+      "kind": "service",
+      "anchor_blender_m": [
+        -243.0,
+        111.0,
+        0.0
+      ],
+      "before_triangles": 19466,
+      "before_roofs": 0,
+      "member_objects": 65,
+      "triangles": 34818,
+      "roof_objects": 1,
+      "geometry": 65,
+      "world_bounds_blender_m": [
+        [
+          -270.0,
+          89.5,
+          0.0005
+        ],
+        [
+          -229.0,
+          132.5,
+          15.315
+        ]
+      ],
+      "fingerprint": "628c5047312c48dcab02c0dd782dca5ec96329cf50e64dad38a25ee2353826f0",
+      "keyframes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "door": {
+        "entry": [
+          -248.45,
+          111.0,
+          0.39
+        ],
+        "depth": 5.0,
+        "width": 2.4,
+        "tests": 9,
+        "failed": []
+      },
+      "stairs": null,
+      "walk_samples": null,
+      "roof_hit_then_open": 6,
+      "glb": {
+        "file": "almond-kitchen.glb",
+        "bytes": 2800352,
+        "local_root_max_error_m": 0.0,
+        "pose_signature": {
+          "named_nodes_sha256": "2b3cadddefaa0f669a330dfa95f69bdb0c688f23c9e1f63cc4f4240a68a30e8b",
+          "signed_extrema_m": [
+            [
+              82.80787,
+              -28.11282,
+              -0.79066,
+              89.71032,
+              -16.56124,
+              -2.23378
+            ],
+            [
+              -210.17572,
+              104.91444,
+              -0.52188,
+              -208.61805,
+              103.17217,
+              2.13087
+            ],
+            [
+              291.10779,
+              -117.23771,
+              -1.55323,
+              284.66355,
+              -122.86422,
+              -6.76247
+            ],
+            [
+              -101.65386,
+              23.68947,
+              -0.20025,
+              -94.56427,
+              29.23859,
+              -0.54752
+            ],
+            [
+              328.60355,
+              -141.70085,
+              -2.92629,
+              323.66699,
+              -142.42844,
+              -10.00456
+            ],
+            [
+              -281.67703,
+              114.22139,
+              1.09194,
+              -278.7588,
+              122.02756,
+              2.24593
+            ]
+          ]
+        },
+        "motion": {
+          "clips": 0,
+          "channels": 0,
+          "validated_motion": false,
+          "issues": []
+        },
+        "textures": {
+          "materials": 12,
+          "embedded_images": 36,
+          "unique_images": 36,
+          "complete_pbr_sets": [
+            "brass",
+            "copper",
+            "cream",
+            "darkwood",
+            "grass_dark",
+            "ivory",
+            "lightwood",
+            "limestone",
+            "sandstone",
+            "stone",
+            "terra",
+            "wood"
+          ],
+          "incomplete_pbr_sets": [],
+          "png_dimensions": [
+            [
+              160,
+              160
+            ]
+          ],
+          "textured_primitives": 53,
+          "review_objects": []
+        },
+        "color_drift": [],
+        "sha256": "32a7cced5d0f5feb9f07522178b636d7a900502b172da2f1e8840463c06520bb",
+        "mesh_nodes": 65,
+        "triangles": 34818,
+        "materials": 32,
+        "roof_mesh_nodes": 1,
+        "world_min": [
+          -270.0,
+          89.5,
+          0.001
+        ],
+        "world_max": [
+          -229.0,
+          132.5,
+          15.315
+        ],
+        "max_bounds_delta_m": 0.0005
+      },
+      "mesh_comparison": {
+        "sha256": "32a7cced5d0f5feb9f07522178b636d7a900502b172da2f1e8840463c06520bb",
+        "meshes": 65,
+        "source_vertices": 20224,
+        "glb_vertices": 48834,
+        "triangles": 34818,
+        "source_to_glb_max_mm": 0.0018384,
+        "glb_to_source_max_mm": 0.0018384,
+        "peak_object": "ROOF_Hearth • oven vaults"
+      },
+      "blender_reimport": {
+        "error_mm": 0.0,
+        "meshes": 65,
+        "faces": 34818,
+        "tri_dif": 0
+      }
+    },
+    "alpine-court": {
+      "id": "alpine-court",
+      "title": "风铃谷山麓村",
+      "zone": "wonder-gardens",
+      "kind": "building",
+      "anchor_blender_m": [
+        -381.0,
+        284.0,
+        0.0
+      ],
+      "before_triangles": 35314,
+      "before_roofs": 0,
+      "member_objects": 153,
+      "triangles": 77526,
+      "roof_objects": 5,
+      "geometry": 153,
+      "world_bounds_blender_m": [
+        [
+          -434.0,
+          234.0,
+          0.0
+        ],
+        [
+          -328.0,
+          313.71,
+          49.2472
+        ]
+      ],
+      "fingerprint": "5e154fd0817a0d6b77fd1ea4cea2e3295602c4a1b484e5dc1fd940d251ea8b7d",
+      "keyframes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "door": null,
+      "stairs": null,
+      "walk_samples": null,
+      "roof_hit_then_open": 2,
+      "glb": {
+        "file": "alpine-court.glb",
+        "bytes": 5848644,
+        "local_root_max_error_m": 0.0,
+        "pose_signature": {
+          "named_nodes_sha256": "e56db3ba5a74094c667587b86b955ad9514457d3502c2e54582f65379aa24b9d",
+          "signed_extrema_m": [
+            [
+              -142.44784,
+              111.47111,
+              4.0376,
+              -130.81963,
+              120.11131,
+              8.17005
+            ],
+            [
+              -132.93871,
+              39.4782,
+              4.81726,
+              -113.48725,
+              59.43478,
+              8.82069
+            ],
+            [
+              -77.64995,
+              51.00624,
+              -4.95146,
+              -71.61378,
+              54.47275,
+              -1.27334
+            ],
+            [
+              459.30742,
+              -315.51256,
+              -6.57284,
+              445.58804,
+              -332.71286,
+              -10.20055
+            ],
+            [
+              57.74118,
+              -57.94934,
+              -7.3831,
+              67.11514,
+              -43.39974,
+              -7.29294
+            ],
+            [
+              -40.18878,
+              14.42025,
+              1.68806,
+              -31.14715,
+              21.4918,
+              -0.07651
+            ]
+          ]
+        },
+        "motion": {
+          "clips": 0,
+          "channels": 0,
+          "validated_motion": false,
+          "issues": []
+        },
+        "textures": {
+          "materials": 15,
+          "embedded_images": 45,
+          "unique_images": 45,
+          "complete_pbr_sets": [
+            "brass",
+            "copper",
+            "cream",
+            "darkwood",
+            "grass",
+            "grass_dark",
+            "ivory",
+            "jade",
+            "lightwood",
+            "limestone",
+            "sandstone",
+            "stone",
+            "terra",
+            "water",
+            "wood"
+          ],
+          "incomplete_pbr_sets": [],
+          "png_dimensions": [
+            [
+              160,
+              160
+            ]
+          ],
+          "textured_primitives": 226,
+          "review_objects": []
+        },
+        "color_drift": [],
+        "sha256": "f46085298224bf6bbacfe88549bc3e735fbc1d5cc71859b019bcd32ee85ed9a4",
+        "mesh_nodes": 153,
+        "triangles": 77526,
+        "materials": 28,
+        "roof_mesh_nodes": 5,
+        "world_min": [
+          -434.0,
+          234.0,
+          0.0
+        ],
+        "world_max": [
+          -328.0,
+          313.71,
+          49.247
+        ],
+        "max_bounds_delta_m": 0.0002
+      },
+      "mesh_comparison": {
+        "sha256": "f46085298224bf6bbacfe88549bc3e735fbc1d5cc71859b019bcd32ee85ed9a4",
+        "meshes": 153,
+        "source_vertices": 46982,
+        "glb_vertices": 128010,
+        "triangles": 77526,
+        "source_to_glb_max_mm": 0.0002066,
+        "glb_to_source_max_mm": 0.0002066,
+        "peak_object": "Oriel.264"
+      },
+      "blender_reimport": {
+        "error_mm": 0.00854,
+        "meshes": 153,
+        "faces": 77526,
+        "tri_dif": 0
+      }
+    },
+    "cloud-costume-studio": {
+      "id": "cloud-costume-studio",
+      "title": "霓羽社 · 戏装选配",
+      "zone": "island-south",
+      "kind": "service",
+      "anchor_blender_m": [
+        711.6099999999999,
+        -164.84,
+        0.0
+      ],
+      "before_triangles": 16322,
+      "before_roofs": 1,
+      "member_objects": 7,
+      "triangles": 27022,
+      "roof_objects": 1,
+      "geometry": 6,
+      "world_bounds_blender_m": [
+        [
+          702.5613,
+          -179.8141,
+          0.0
+        ],
+        [
+          720.6587,
+          -158.2717,
+          11.141
+        ]
+      ],
+      "fingerprint": "702bfe404265f325cf227265db66497ace558360888086d7cfa13ca09ded9dc8",
+      "keyframes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "door": {
+        "entry": [
+          711.411182131181,
+          -170.23633870833163,
+          0.191
+        ],
+        "depth": 5.0,
+        "width": 2.4,
+        "tests": 9,
+        "failed": []
+      },
+      "stairs": null,
+      "walk_samples": null,
+      "roof_hit_then_open": 6,
+      "glb": {
+        "file": "cloud-costume-studio.glb",
+        "bytes": 2002660,
+        "local_root_max_error_m": 1.5e-05,
+        "pose_signature": {
+          "named_nodes_sha256": "d0a4c32b048181e53cda58b412c744ae4e86bc69935ec08b17dba06521016487",
+          "signed_extrema_m": [
+            [
+              579.80012,
+              -143.79072,
+              5.41284,
+              581.72067,
+              -140.17366,
+              4.35325
+            ],
+            [
+              1153.66646,
+              -283.42485,
+              5.41284,
+              1169.90858,
+              -269.72212,
+              8.61536
+            ],
+            [
+              571.35565,
+              -136.48352,
+              1.94849,
+              590.83993,
+              -128.69549,
+              8.82419
+            ],
+            [
+              1150.51142,
+              -283.25806,
+              2.33105,
+              1173.11793,
+              -268.35534,
+              8.73865
+            ],
+            [
+              576.64507,
+              -143.62393,
+              2.33105,
+              584.93002,
+              -138.80688,
+              4.47654
+            ],
+            [
+              -2.28328,
+              3.47077,
+              -2.11909,
+              2.42459,
+              0.53281,
+              -0.2724
+            ]
+          ]
+        },
+        "motion": {
+          "clips": 0,
+          "channels": 0,
+          "validated_motion": false,
+          "issues": []
+        },
+        "textures": {
+          "materials": 7,
+          "embedded_images": 21,
+          "unique_images": 21,
+          "complete_pbr_sets": [
+            "brass",
+            "cream",
+            "lightwood",
+            "limestone",
+            "sandstone",
+            "stone",
+            "wood"
+          ],
+          "incomplete_pbr_sets": [],
+          "png_dimensions": [
+            [
+              160,
+              160
+            ]
+          ],
+          "textured_primitives": 7,
+          "review_objects": []
+        },
+        "color_drift": [],
+        "sha256": "ab956c5e5ec7dd51f26a1fc78072879000c632ca8e6716be1c5de96fa8ce5f62",
+        "mesh_nodes": 6,
+        "triangles": 27022,
+        "materials": 22,
+        "roof_mesh_nodes": 1,
+        "world_min": [
+          702.561,
+          -179.814,
+          0.0
+        ],
+        "world_max": [
+          720.659,
+          -158.272,
+          11.141
+        ],
+        "max_bounds_delta_m": 0.0003
+      },
+      "mesh_comparison": {
+        "sha256": "ab956c5e5ec7dd51f26a1fc78072879000c632ca8e6716be1c5de96fa8ce5f62",
+        "meshes": 6,
+        "source_vertices": 20746,
+        "glb_vertices": 44797,
+        "triangles": 27022,
+        "source_to_glb_max_mm": 0.0152316,
+        "glb_to_source_max_mm": 0.0152316,
+        "peak_object": "ROOF_South lane • silk canopy"
+      },
+      "blender_reimport": {
+        "error_mm": 0.04763,
+        "meshes": 6,
+        "faces": 27022,
+        "tri_dif": 0
+      }
+    },
+    "cloud-foundry": {
+      "id": "cloud-foundry",
+      "title": "炉心奇械馆 · 蒸汽工房",
+      "zone": "island-north",
+      "kind": "experience",
+      "anchor_blender_m": [
+        580.0,
+        216.0,
+        0.0
+      ],
+      "before_triangles": 40828,
+      "before_roofs": 11,
+      "member_objects": 161,
+      "triangles": 51108,
+      "roof_objects": 20,
+      "geometry": 154,
+      "world_bounds_blender_m": [
+        [
+          549.1074,
+          190.547,
+          0.0
+        ],
+        [
+          610.9865,
+          238.97,
+          34.21
+        ]
+      ],
+      "fingerprint": "e942233d2e066f9dc4b8a287f28cb3b71985cc57d85733fd1ea1e728621ea21d",
+      "keyframes_sha256": "1fb643a5ecab5b746fbd1ee85e5c18aa4ebe955f963c2191aac98f53ec530ab6",
+      "door": {
+        "entry": [
+          580.0,
+          194.0,
+          0.4
+        ],
+        "depth": 5.0,
+        "width": 2.4,
+        "tests": 9,
+        "failed": []
+      },
+      "stairs": null,
+      "walk_samples": null,
+      "roof_hit_then_open": 9,
+      "glb": {
+        "file": "cloud-foundry.glb",
+        "bytes": 3972916,
+        "local_root_max_error_m": 0.0,
+        "pose_signature": {
+          "named_nodes_sha256": "bf39601e7b03acd8a2a1552425913e4c2c410a2d33c4ec80ee6c98b2b719768f",
+          "signed_extrema_m": [
+            [
+              362.59554,
+              129.2506,
+              4.23629,
+              380.07247,
+              150.04931,
+              8.6452
+            ],
+            [
+              25.73338,
+              54.63347,
+              -2.31112,
+              -31.28867,
+              16.99893,
+              -4.12567
+            ],
+            [
+              -831.57455,
+              -322.76577,
+              -0.04993,
+              -843.60575,
+              -303.94341,
+              -9.18337
+            ],
+            [
+              86.14649,
+              32.40729,
+              9.04369,
+              69.18636,
+              25.36056,
+              6.40949
+            ],
+            [
+              -359.58227,
+              -138.87591,
+              -4.01395,
+              -392.89706,
+              -143.00997,
+              -8.30931
+            ],
+            [
+              262.0854,
+              111.13867,
+              9.20708,
+              275.46613,
+              110.23376,
+              8.79808
+            ]
+          ]
+        },
+        "motion": {
+          "clips": 1,
+          "channels": 7,
+          "keyed_nodes": 6,
+          "time_range_s": [
+            0.0,
+            20.0
+          ],
+          "validated_motion": true,
+          "mesh_witnesses": 12,
+          "moving_witnesses": 12,
+          "samples": 144,
+          "max_support_delta_m": 0.000515,
+          "worst_at": [
+            "ST_Slider / piston shaft / slate",
+            121
+          ],
+          "missing_witnesses": [],
+          "issues": []
+        },
+        "textures": {
+          "materials": 13,
+          "embedded_images": 39,
+          "unique_images": 39,
+          "complete_pbr_sets": [
+            "brass",
+            "copper",
+            "cream",
+            "darkwood",
+            "ivory",
+            "jade",
+            "lightwood",
+            "limestone",
+            "roof",
+            "sandstone",
+            "stone",
+            "terra",
+            "wood"
+          ],
+          "incomplete_pbr_sets": [],
+          "png_dimensions": [
+            [
+              160,
+              160
+            ]
+          ],
+          "textured_primitives": 77,
+          "review_objects": []
+        },
+        "color_drift": [],
+        "sha256": "e9e2133579a72aa894c2a9c85e63830c456f07f58835cbea3d6a30bb9526e9c0",
+        "mesh_nodes": 154,
+        "triangles": 51108,
+        "materials": 28,
+        "roof_mesh_nodes": 20,
+        "world_min": [
+          549.107,
+          190.547,
+          0.0
+        ],
+        "world_max": [
+          610.987,
+          238.97,
+          34.21
+        ],
+        "max_bounds_delta_m": 0.0005
+      },
+      "mesh_comparison": {
+        "sha256": "e9e2133579a72aa894c2a9c85e63830c456f07f58835cbea3d6a30bb9526e9c0",
+        "meshes": 154,
+        "source_vertices": 30400,
+        "glb_vertices": 88666,
+        "triangles": 51108,
+        "source_to_glb_max_mm": 0.0247955,
+        "glb_to_source_max_mm": 0.0247955,
+        "peak_object": "ST_Slider / piston shaft / slate"
+      },
+      "blender_reimport": {
+        "error_mm": 0.04285,
+        "meshes": 154,
+        "faces": 51108,
+        "tri_dif": 0
+      }
+    },
+    "cloud-ink-station": {
+      "id": "cloud-ink-station",
+      "title": "纸砚间 · 文房印趣",
+      "zone": "island-south",
+      "kind": "service",
+      "anchor_blender_m": [
+        733.12,
+        -166.09,
+        0.0
+      ],
+      "before_triangles": 29406,
+      "before_roofs": 1,
+      "member_objects": 7,
+      "triangles": 27570,
+      "roof_objects": 1,
+      "geometry": 6,
+      "world_bounds_blender_m": [
+        [
+          723.8246,
+          -181.3036,
+          0.0
+        ],
+        [
+          742.4154,
+          -159.0293,
+          9.467
+        ]
+      ],
+      "fingerprint": "4bb3cc765f420050f225e7b5783cadd75524a810b7ecd4b6cfa6996ae8851de3",
+      "keyframes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "door": {
+        "entry": [
+          732.3656654409615,
+          -171.43705333553353,
+          0.191
+        ],
+        "depth": 5.0,
+        "width": 2.4,
+        "tests": 9,
+        "failed": []
+      },
+      "stairs": null,
+      "walk_samples": null,
+      "roof_hit_then_open": 6,
+      "glb": {
+        "file": "cloud-ink-station.glb",
+        "bytes": 2390044,
+        "local_root_max_error_m": 5e-06,
+        "pose_signature": {
+          "named_nodes_sha256": "fd5d89d6b8dfd52a1aaa1d3b58df77f7244a3994b453898dab6d759995432f71",
+          "signed_extrema_m": [
+            [
+              594.18049,
+              -137.97036,
+              2.45583,
+              602.03117,
+              -140.15989,
+              4.25352
+            ],
+            [
+              2.1277,
+              -3.42592,
+              1.09065,
+              -2.69677,
+              -0.79045,
+              -0.39031
+            ],
+            [
+              593.12804,
+              -144.75597,
+              1.09065,
+              603.48283,
+              -130.68423,
+              3.87181
+            ],
+            [
+              1187.67448,
+              -286.36419,
+              4.38439,
+              1204.62833,
+              -270.95786,
+              7.95266
+            ],
+            [
+              -594.18049,
+              137.97036,
+              -2.45583,
+              -602.03117,
+              140.15989,
+              -4.25352
+            ],
+            [
+              -593.12804,
+              144.75597,
+              -1.09065,
+              -603.48283,
+              130.68423,
+              -3.87181
+            ]
+          ]
+        },
+        "motion": {
+          "clips": 0,
+          "channels": 0,
+          "validated_motion": false,
+          "issues": []
+        },
+        "textures": {
+          "materials": 9,
+          "embedded_images": 27,
+          "unique_images": 27,
+          "complete_pbr_sets": [
+            "brass",
+            "cream",
+            "darkwood",
+            "ivory",
+            "lightwood",
+            "limestone",
+            "sandstone",
+            "stone",
+            "wood"
+          ],
+          "incomplete_pbr_sets": [],
+          "png_dimensions": [
+            [
+              160,
+              160
+            ]
+          ],
+          "textured_primitives": 11,
+          "review_objects": []
+        },
+        "color_drift": [],
+        "sha256": "16e9387001624d08a94b017ad0fc9e990f70a1b70d4f9042a53d7598b5ac875e",
+        "mesh_nodes": 6,
+        "triangles": 27570,
+        "materials": 24,
+        "roof_mesh_nodes": 1,
+        "world_min": [
+          723.825,
+          -181.304,
+          0.0
+        ],
+        "world_max": [
+          742.415,
+          -159.029,
+          9.467
+        ],
+        "max_bounds_delta_m": 0.0004
+      },
+      "mesh_comparison": {
+        "sha256": "16e9387001624d08a94b017ad0fc9e990f70a1b70d4f9042a53d7598b5ac875e",
+        "meshes": 6,
+        "source_vertices": 17226,
+        "glb_vertices": 44464,
+        "triangles": 27570,
+        "source_to_glb_max_mm": 0.0306735,
+        "glb_to_source_max_mm": 0.0306735,
+        "peak_object": "Aisle • PAPER   &   INK"
+      },
+      "blender_reimport": {
+        "error_mm": 0.04374,
+        "meshes": 6,
+        "faces": 27570,
+        "tri_dif": 0
+      }
+    },
+    "cloud-orison": {
+      "id": "cloud-orison",
+      "title": "云海飞越 · 弧幕飞行剧场",
+      "zone": "island-north",
+      "kind": "experience",
+      "anchor_blender_m": [
+        580.0,
+        139.0,
+        0.0
+      ],
+      "before_triangles": 79588,
+      "before_roofs": 12,
+      "member_objects": 227,
+      "triangles": 76988,
+      "roof_objects": 9,
+      "geometry": 217,
+      "world_bounds_blender_m": [
+        [
+          548.06,
+          102.7401,
+          0.0
+        ],
+        [
+          611.76,
+          166.2132,
+          34.3795
+        ]
+      ],
+      "fingerprint": "34f0584db60f6671ee960919f6d8dc3b38a131b135f13d2ef7c4199bcbb57b62",
+      "keyframes_sha256": "6f011a93f74fb6733518cb685c67ff5b2781001bb7871f631a7b368d1ca0128f",
+      "door": {
+        "entry": [
+          580.0,
+          113.0,
+          0.4
+        ],
+        "depth": 5.0,
+        "width": 2.4,
+        "tests": 9,
+        "failed": []
+      },
+      "stairs": null,
+      "walk_samples": null,
+      "roof_hit_then_open": 9,
+      "glb": {
+        "file": "cloud-orison.glb",
+        "bytes": 4882252,
+        "local_root_max_error_m": 0.0,
+        "pose_signature": {
+          "named_nodes_sha256": "c8d3e4ca9141170882163fce7b9f586cae01d6219a8ad8c6b39941ca3b6e2003",
+          "signed_extrema_m": [
+            [
+              271.90929,
+              51.99041,
+              3.20938,
+              291.15032,
+              58.97575,
+              9.39562
+            ],
+            [
+              492.9765,
+              118.50679,
+              7.4432,
+              518.74369,
+              133.35648,
+              14.21112
+            ],
+            [
+              368.12579,
+              85.47966,
+              -2.29818,
+              383.45319,
+              94.62782,
+              -1.34613
+            ],
+            [
+              -342.87922,
+              -66.57382,
+              -6.31285,
+              -356.50168,
+              -65.30101,
+              -0.61532
+            ],
+            [
+              -581.41624,
+              -128.81263,
+              -12.24525,
+              -601.3656,
+              -151.32771,
+              -18.01726
+            ],
+            [
+              -25.90574,
+              -30.22864,
+              0.45647,
+              -27.94936,
+              -39.97037,
+              -4.15039
+            ]
+          ]
+        },
+        "motion": {
+          "clips": 1,
+          "channels": 9,
+          "keyed_nodes": 9,
+          "time_range_s": [
+            0.0,
+            20.0
+          ],
+          "validated_motion": true,
+          "mesh_witnesses": 12,
+          "moving_witnesses": 12,
+          "samples": 144,
+          "max_support_delta_m": 0.0005,
+          "worst_at": [
+            "CI_Pod_04 / suspended deck / jade",
+            61
+          ],
+          "missing_witnesses": [],
+          "issues": []
+        },
+        "textures": {
+          "materials": 9,
+          "embedded_images": 27,
+          "unique_images": 27,
+          "complete_pbr_sets": [
+            "brass",
+            "copper",
+            "cream",
+            "ivory",
+            "jade",
+            "limestone",
+            "sandstone",
+            "stone",
+            "terra"
+          ],
+          "incomplete_pbr_sets": [],
+          "png_dimensions": [
+            [
+              160,
+              160
+            ]
+          ],
+          "textured_primitives": 64,
+          "review_objects": []
+        },
+        "color_drift": [],
+        "sha256": "696a6454ae031d695bc9f33dcc1baebe4581c5902629f96a87fc7225595f64d2",
+        "mesh_nodes": 217,
+        "triangles": 76988,
+        "materials": 47,
+        "roof_mesh_nodes": 9,
+        "world_min": [
+          548.06,
+          102.74,
+          0.0
+        ],
+        "world_max": [
+          611.76,
+          166.213,
+          34.379
+        ],
+        "max_bounds_delta_m": 0.0005
+      },
+      "mesh_comparison": {
+        "sha256": "696a6454ae031d695bc9f33dcc1baebe4581c5902629f96a87fc7225595f64d2",
+        "meshes": 217,
+        "source_vertices": 49176,
+        "glb_vertices": 144170,
+        "triangles": 76988,
+        "source_to_glb_max_mm": 0.0001445,
+        "glb_to_source_max_mm": 0.0001445,
+        "peak_object": "Orison | wordmark"
+      },
+      "blender_reimport": {
+        "error_mm": 0.04825,
+        "meshes": 217,
+        "faces": 76988,
+        "tri_dif": 0
+      }
+    },
+    "cloud-rime": {
+      "id": "cloud-rime",
+      "title": "星雾冰场 · 冰上回廊",
+      "zone": "island-north",
+      "kind": "experience",
+      "anchor_blender_m": [
+        757.0,
+        139.0,
+        0.0
+      ],
+      "before_triangles": 79588,
+      "before_roofs": 12,
+      "member_objects": 116,
+      "triangles": 52976,
+      "roof_objects": 15,
+      "geometry": 116,
+      "world_bounds_blender_m": [
+        [
+          714.72,
+          105.7657,
+          0.0
+        ],
+        [
+          799.2671,
+          166.834,
+          34.266
+        ]
+      ],
+      "fingerprint": "3f66e833aabae1d73c9d6cb2fdcb6b1eac9e6e966b4f4194fa3913b9141d3abb",
+      "keyframes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "door": {
+        "entry": [
+          757.0,
+          112.5,
+          0.4
+        ],
+        "depth": 5.0,
+        "width": 2.4,
+        "tests": 9,
+        "failed": []
+      },
+      "stairs": null,
+      "walk_samples": null,
+      "roof_hit_then_open": 9,
+      "glb": {
+        "file": "cloud-rime.glb",
+        "bytes": 3961992,
+        "local_root_max_error_m": 0.0,
+        "pose_signature": {
+          "named_nodes_sha256": "d7b7300831df2069cf8d7ccb62e2515e48ea6c4877c8545dea48c51e08cb4a65",
+          "signed_extrema_m": [
+            [
+              -393.82748,
+              -51.98754,
+              -6.66193,
+              -444.1258,
+              -86.16087,
+              -16.10633
+            ],
+            [
+              815.64429,
+              143.68118,
+              9.75513,
+              882.68198,
+              169.12162,
+              21.13639
+            ],
+            [
+              -6.40151,
+              -0.79241,
+              7.07647,
+              4.78711,
+              12.46363,
+              15.40004
+            ],
+            [
+              -786.65481,
+              -129.04525,
+              -13.30163,
+              -889.23132,
+              -172.55392,
+              -28.6876
+            ],
+            [
+              531.95976,
+              105.44503,
+              -0.17106,
+              587.56268,
+              82.54178,
+              -5.66125
+            ],
+            [
+              814.44106,
+              129.91724,
+              6.8728,
+              882.40571,
+              161.03903,
+              13.79531
+            ]
+          ]
+        },
+        "motion": {
+          "clips": 0,
+          "channels": 0,
+          "validated_motion": false,
+          "issues": []
+        },
+        "textures": {
+          "materials": 12,
+          "embedded_images": 36,
+          "unique_images": 36,
+          "complete_pbr_sets": [
+            "brass",
+            "copper",
+            "cream",
+            "ivory",
+            "jade",
+            "lightwood",
+            "limestone",
+            "roof",
+            "sandstone",
+            "stone",
+            "terra",
+            "wood"
+          ],
+          "incomplete_pbr_sets": [],
+          "png_dimensions": [
+            [
+              160,
+              160
+            ]
+          ],
+          "textured_primitives": 44,
+          "review_objects": []
+        },
+        "color_drift": [],
+        "sha256": "c4f482db14a95accd3b43368bf43c8d40ef11db2f0b89838a401767397696558",
+        "mesh_nodes": 116,
+        "triangles": 52976,
+        "materials": 32,
+        "roof_mesh_nodes": 15,
+        "world_min": [
+          714.72,
+          105.766,
+          0.0
+        ],
+        "world_max": [
+          799.267,
+          166.834,
+          34.266
+        ],
+        "max_bounds_delta_m": 0.0003
+      },
+      "mesh_comparison": {
+        "sha256": "c4f482db14a95accd3b43368bf43c8d40ef11db2f0b89838a401767397696558",
+        "meshes": 116,
+        "source_vertices": 33794,
+        "glb_vertices": 95182,
+        "triangles": 52976,
+        "source_to_glb_max_mm": 0.0001498,
+        "glb_to_source_max_mm": 0.0001498,
+        "peak_object": "Rime | front"
+      },
+      "blender_reimport": {
+        "error_mm": 0.03549,
+        "meshes": 116,
+        "faces": 52976,
+        "tri_dif": 0
+      }
+    },
+    "cloud-spectrum": {
+      "id": "cloud-spectrum",
+      "title": "星轨探知馆 · 光与摆的实验室",
+      "zone": "island-north",
+      "kind": "experience",
+      "anchor_blender_m": [
+        664.0,
+        216.0,
+        0.0
+      ],
+      "before_triangles": 76548,
+      "before_roofs": 12,
+      "member_objects": 160,
+      "triangles": 90224,
+      "roof_objects": 22,
+      "geometry": 146,
+      "world_bounds_blender_m": [
+        [
+          639.5833,
+          189.8875,
+          0.007
+        ],
+        [
+          688.5486,
+          239.6635,
+          44.2728
+        ]
+      ],
+      "fingerprint": "d266120e477f4160202c8e07e979a0b0fd3878805865ae92ddb0733d9118c5b7",
+      "keyframes_sha256": "dd39c1f32b783ec13a7fc673f885579ec274ffba738188842d91729f41088ebc",
+      "door": {
+        "entry": [
+          664.0,
+          193.28,
+          0.4
+        ],
+        "depth": 5.0,
+        "width": 2.4,
+        "tests": 9,
+        "failed": []
+      },
+      "stairs": null,
+      "walk_samples": null,
+      "roof_hit_then_open": 9,
+      "glb": {
+        "file": "cloud-spectrum.glb",
+        "bytes": 5753044,
+        "local_root_max_error_m": 0.0,
+        "pose_signature": {
+          "named_nodes_sha256": "f1d9dcbe54fe532b5b127aa2e1b29de42f80a2ce75daa00873405892c3999e03",
+          "signed_extrema_m": [
+            [
+              -120.71956,
+              -45.02016,
+              -14.3374,
+              -104.28598,
+              -39.19671,
+              -7.44115
+            ],
+            [
+              211.88009,
+              52.43603,
+              -2.55764,
+              234.27075,
+              70.72156,
+              -1.14918
+            ],
+            [
+              109.56916,
+              41.17842,
+              -8.28206,
+              114.13146,
+              34.76869,
+              -3.66469
+            ],
+            [
+              -528.52143,
+              -167.4469,
+              -13.24287,
+              -549.16814,
+              -180.88569,
+              -21.1275
+            ],
+            [
+              -866.82922,
+              -267.15109,
+              2.3792,
+              -898.63207,
+              -296.53175,
+              -2.54681
+            ],
+            [
+              421.41759,
+              141.68533,
+              -4.86216,
+              444.41016,
+              152.26458,
+              -2.06323
+            ]
+          ]
+        },
+        "motion": {
+          "clips": 1,
+          "channels": 13,
+          "keyed_nodes": 13,
+          "time_range_s": [
+            0.0,
+            20.0
+          ],
+          "validated_motion": true,
+          "mesh_witnesses": 12,
+          "moving_witnesses": 12,
+          "samples": 144,
+          "max_support_delta_m": 0.000498,
+          "worst_at": [
+            "SP_Bob_04 / pendulum / gold",
+            61
+          ],
+          "missing_witnesses": [],
+          "issues": []
+        },
+        "textures": {
+          "materials": 8,
+          "embedded_images": 24,
+          "unique_images": 24,
+          "complete_pbr_sets": [
+            "brass",
+            "copper",
+            "cream",
+            "ivory",
+            "jade",
+            "lightwood",
+            "limestone",
+            "stone"
+          ],
+          "incomplete_pbr_sets": [],
+          "png_dimensions": [
+            [
+              160,
+              160
+            ]
+          ],
+          "textured_primitives": 78,
+          "review_objects": []
+        },
+        "color_drift": [],
+        "sha256": "1fe60753cc2126d9df7ac165c5f0fcf931316ff6a533dfa12c9a3f6e9e8a9e43",
+        "mesh_nodes": 146,
+        "triangles": 90224,
+        "materials": 31,
+        "roof_mesh_nodes": 22,
+        "world_min": [
+          639.583,
+          189.888,
+          0.007
+        ],
+        "world_max": [
+          688.549,
+          239.663,
+          44.273
+        ],
+        "max_bounds_delta_m": 0.0005
+      },
+      "mesh_comparison": {
+        "sha256": "1fe60753cc2126d9df7ac165c5f0fcf931316ff6a533dfa12c9a3f6e9e8a9e43",
+        "meshes": 146,
+        "source_vertices": 53800,
+        "glb_vertices": 160572,
+        "triangles": 90224,
+        "source_to_glb_max_mm": 6.28e-05,
+        "glb_to_source_max_mm": 6.28e-05,
+        "peak_object": "Spectrum | marquee"
+      },
+      "blender_reimport": {
+        "error_mm": 0.04502,
+        "meshes": 146,
+        "faces": 90224,
+        "tri_dif": 0
+      }
+    },
+    "cloud-swallow": {
+      "id": "cloud-swallow",
+      "title": "归燕纸鸢社 · 风筝手作坊",
+      "zone": "island-north",
+      "kind": "experience",
+      "anchor_blender_m": [
+        644.0,
+        75.2,
+        0.0
+      ],
+      "before_triangles": 36316,
+      "before_roofs": 24,
+      "member_objects": 90,
+      "triangles": 41772,
+      "roof_objects": 35,
+      "geometry": 90,
+      "world_bounds_blender_m": [
+        [
+          628.2955,
+          61.1986,
+          0.01
+        ],
+        [
+          663.6828,
+          98.3739,
+          19.924
+        ]
+      ],
+      "fingerprint": "327a4a8f9d144f504195d80f9bfc3f871ac6ea3550d3152b6cc69b0ead64f5ad",
+      "keyframes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "door": {
+        "entry": [
+          644.0,
+          86.92999267578125,
+          0.37
+        ],
+        "depth": 5.0,
+        "width": 2.4,
+        "tests": 9,
+        "failed": []
+      },
+      "stairs": null,
+      "walk_samples": null,
+      "roof_hit_then_open": 9,
+      "glb": {
+        "file": "cloud-swallow.glb",
+        "bytes": 3456192,
+        "local_root_max_error_m": 3e-06,
+        "pose_signature": {
+          "named_nodes_sha256": "2245382290906d787d09ecbabbd6322fbc160b303ed3024e8dd023d9f3b44d4a",
+          "signed_extrema_m": [
+            [
+              538.01492,
+              63.16811,
+              11.40116,
+              548.26786,
+              69.71248,
+              16.71409
+            ],
+            [
+              -804.08749,
+              -81.55623,
+              1.04762,
+              -838.90702,
+              -111.46098,
+              -4.1881
+            ],
+            [
+              135.44021,
+              24.1367,
+              -2.61329,
+              140.57339,
+              23.7397,
+              -2.78657
+            ],
+            [
+              0.96989,
+              -3.45476,
+              -9.40182,
+              3.63894,
+              4.49363,
+              -12.39249
+            ],
+            [
+              661.17528,
+              63.5736,
+              1.08599,
+              706.52416,
+              89.23343,
+              4.49276
+            ],
+            [
+              405.92801,
+              34.59383,
+              8.69528,
+              409.60627,
+              44.09304,
+              10.60754
+            ]
+          ]
+        },
+        "motion": {
+          "clips": 0,
+          "channels": 0,
+          "validated_motion": false,
+          "issues": []
+        },
+        "textures": {
+          "materials": 12,
+          "embedded_images": 36,
+          "unique_images": 36,
+          "complete_pbr_sets": [
+            "brass",
+            "copper",
+            "cream",
+            "darkwood",
+            "ivory",
+            "jade",
+            "lightwood",
+            "limestone",
+            "sandstone",
+            "stone",
+            "terra",
+            "wood"
+          ],
+          "incomplete_pbr_sets": [],
+          "png_dimensions": [
+            [
+              160,
+              160
+            ]
+          ],
+          "textured_primitives": 44,
+          "review_objects": []
+        },
+        "color_drift": [],
+        "sha256": "3855cc8d5474ca79ba3399a9b5565e1738224736e18704a417700a6d6ea02fc6",
+        "mesh_nodes": 90,
+        "triangles": 41772,
+        "materials": 28,
+        "roof_mesh_nodes": 35,
+        "world_min": [
+          628.295,
+          61.199,
+          0.01
+        ],
+        "world_max": [
+          663.683,
+          98.374,
+          19.924
+        ],
+        "max_bounds_delta_m": 0.0005
+      },
+      "mesh_comparison": {
+        "sha256": "3855cc8d5474ca79ba3399a9b5565e1738224736e18704a417700a6d6ea02fc6",
+        "meshes": 90,
+        "source_vertices": 25372,
+        "glb_vertices": 75054,
+        "triangles": 41772,
+        "source_to_glb_max_mm": 0.003281,
+        "glb_to_source_max_mm": 0.003281,
+        "peak_object": "Swallow | name"
+      },
+      "blender_reimport": {
+        "error_mm": 0.03951,
+        "meshes": 90,
+        "faces": 41772,
+        "tri_dif": 0
+      }
+    },
+    "cloud-wood-toys": {
+      "id": "cloud-wood-toys",
+      "title": "木趣铺 · 榫卯玩具",
+      "zone": "island-south",
+      "kind": "service",
+      "anchor_blender_m": [
+        689.45,
+        -166.51000000000002,
+        0.0
+      ],
+      "before_triangles": 14182,
+      "before_roofs": 1,
+      "member_objects": 7,
+      "triangles": 16930,
+      "roof_objects": 1,
+      "geometry": 6,
+      "world_bounds_blender_m": [
+        [
+          680.0976,
+          -181.7356,
+          0.0
+        ],
+        [
+          698.7829,
+          -159.3213,
+          11.177
+        ]
+      ],
+      "fingerprint": "19b92e0784494b75ffd2de3ca40dcb1a3959da48e16979b4d4be9c3f21da0658",
+      "keyframes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "door": {
+        "entry": [
+          690.2481708201,
+          -171.85068566215438,
+          0.191
+        ],
+        "depth": 5.0,
+        "width": 2.4,
+        "tests": 9,
+        "failed": []
+      },
+      "stairs": null,
+      "walk_samples": null,
+      "roof_hit_then_open": 6,
+      "glb": {
+        "file": "cloud-wood-toys.glb",
+        "bytes": 1807892,
+        "local_root_max_error_m": 1.2e-05,
+        "pose_signature": {
+          "named_nodes_sha256": "d9e9b746d36ba377e4a5255a736061d1840ad40f3adc370b5585c2fdbe1ce4d3",
+          "signed_extrema_m": [
+            [
+              557.5294,
+              -138.70361,
+              4.16913,
+              568.09513,
+              -131.60413,
+              8.50014
+            ],
+            [
+              1118.21345,
+              -287.09014,
+              4.29895,
+              1135.76434,
+              -271.76234,
+              8.62996
+            ],
+            [
+              -2.47622,
+              3.40334,
+              -1.0052,
+              1.80713,
+              0.99314,
+              -0.287
+            ],
+            [
+              2.2161,
+              3.02045,
+              4.16913,
+              -2.4587,
+              -1.41851,
+              4.23803
+            ],
+            [
+              557.78953,
+              -145.12741,
+              1.0052,
+              568.7467,
+              -131.17876,
+              4.54911
+            ],
+            [
+              558.20783,
+              -144.98319,
+              -0.87538,
+              569.47634,
+              -139.16507,
+              -0.15718
+            ]
+          ]
+        },
+        "motion": {
+          "clips": 0,
+          "channels": 0,
+          "validated_motion": false,
+          "issues": []
+        },
+        "textures": {
+          "materials": 9,
+          "embedded_images": 27,
+          "unique_images": 27,
+          "complete_pbr_sets": [
+            "brass",
+            "cream",
+            "darkwood",
+            "lightwood",
+            "limestone",
+            "sandstone",
+            "stone",
+            "terra",
+            "wood"
+          ],
+          "incomplete_pbr_sets": [],
+          "png_dimensions": [
+            [
+              160,
+              160
+            ]
+          ],
+          "textured_primitives": 13,
+          "review_objects": []
+        },
+        "color_drift": [],
+        "sha256": "aad693a2e972e622f39a2b7a6a02b03ab8149b69bd6109861b9afe08986c2193",
+        "mesh_nodes": 6,
+        "triangles": 16930,
+        "materials": 25,
+        "roof_mesh_nodes": 1,
+        "world_min": [
+          680.098,
+          -181.736,
+          0.0
+        ],
+        "world_max": [
+          698.783,
+          -159.321,
+          11.177
+        ],
+        "max_bounds_delta_m": 0.0004
+      },
+      "mesh_comparison": {
+        "sha256": "aad693a2e972e622f39a2b7a6a02b03ab8149b69bd6109861b9afe08986c2193",
+        "meshes": 6,
+        "source_vertices": 11012,
+        "glb_vertices": 28014,
+        "triangles": 16930,
+        "source_to_glb_max_mm": 0.0135423,
+        "glb_to_source_max_mm": 0.0135423,
+        "peak_object": "ROOF_South lane • water clock joinery"
+      },
+      "blender_reimport": {
+        "error_mm": 0.0458,
+        "meshes": 6,
+        "faces": 16930,
+        "tri_dif": 0
+      }
+    },
+    "flor-essence": {
+      "id": "flor-essence",
+      "title": "雨露调香所 · 香氛工坊",
+      "zone": "west-south",
+      "kind": "experience",
+      "anchor_blender_m": [
+        -680.0,
+        -199.0,
+        0.0
+      ],
+      "before_triangles": 121886,
+      "before_roofs": 7,
+      "member_objects": 105,
+      "triangles": 134586,
+      "roof_objects": 8,
+      "geometry": 101,
+      "world_bounds_blender_m": [
+        [
+          -715.088,
+          -228.0,
+          0.0
+        ],
+        [
+          -645.1382,
+          -183.73,
+          21.402
+        ]
+      ],
+      "fingerprint": "6cc1b3c333ab5bb6d95916d2fa1e0f3745c2377dbc208e3a2c8e89a6dd2d8061",
+      "keyframes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "door": {
+        "entry": [
+          -680.0,
+          -213.0,
+          0.225
+        ],
+        "depth": 5.0,
+        "width": 2.4,
+        "tests": 9,
+        "failed": []
+      },
+      "stairs": null,
+      "walk_samples": null,
+      "roof_hit_then_open": 7,
+      "glb": {
+        "file": "flor-essence.glb",
+        "bytes": 9993600,
+        "local_root_max_error_m": 0.0,
+        "pose_signature": {
+          "named_nodes_sha256": "fa9213decc294484faf0cb6d81e53aae2d3d659a445815f4da96276f52764b8c",
+          "signed_extrema_m": [
+            [
+              -753.87333,
+              -227.02181,
+              2.43958,
+              -723.78858,
+              -207.63674,
+              6.81326
+            ],
+            [
+              732.80736,
+              221.52974,
+              -3.55577,
+              739.19888,
+              223.44504,
+              -9.31403
+            ],
+            [
+              1167.76793,
+              358.35832,
+              -0.31555,
+              1157.73548,
+              348.48843,
+              -2.32862
+            ],
+            [
+              -365.2654,
+              -100.99244,
+              -2.35917,
+              -369.59785,
+              -102.22009,
+              -0.70921
+            ],
+            [
+              -367.41943,
+              -105.31773,
+              1.27465,
+              -356.90913,
+              -92.31503,
+              4.80164
+            ],
+            [
+              -65.53832,
+              -13.02399,
+              -1.53185,
+              -76.17434,
+              -15.89709,
+              -2.06331
+            ]
+          ]
+        },
+        "motion": {
+          "clips": 0,
+          "channels": 0,
+          "validated_motion": false,
+          "issues": []
+        },
+        "textures": {
+          "materials": 13,
+          "embedded_images": 39,
+          "unique_images": 39,
+          "complete_pbr_sets": [
+            "brass",
+            "copper",
+            "cream",
+            "darkwood",
+            "grass",
+            "grass_dark",
+            "ivory",
+            "jade",
+            "lightwood",
+            "limestone",
+            "sandstone",
+            "stone",
+            "wood"
+          ],
+          "incomplete_pbr_sets": [],
+          "png_dimensions": [
+            [
+              160,
+              160
+            ]
+          ],
+          "textured_primitives": 152,
+          "review_objects": []
+        },
+        "color_drift": [],
+        "sha256": "14aa1fbccea13ed53577dcb170b518e9ad3627ba035f44d8c3bc825c466d4be0",
+        "mesh_nodes": 101,
+        "triangles": 134586,
+        "materials": 44,
+        "roof_mesh_nodes": 8,
+        "world_min": [
+          -715.088,
+          -228.0,
+          0.0
+        ],
+        "world_max": [
+          -645.138,
+          -183.73,
+          21.402
+        ],
+        "max_bounds_delta_m": 0.0002
+      },
+      "mesh_comparison": {
+        "sha256": "14aa1fbccea13ed53577dcb170b518e9ad3627ba035f44d8c3bc825c466d4be0",
+        "meshes": 101,
+        "source_vertices": 78711,
+        "glb_vertices": 260460,
+        "triangles": 134586,
+        "source_to_glb_max_mm": 5.15e-05,
+        "glb_to_source_max_mm": 5.15e-05,
+        "peak_object": "FL | Lettering.006"
+      },
+      "blender_reimport": {
+        "error_mm": 0.02619,
+        "meshes": 101,
+        "faces": 134586,
+        "tri_dif": 0
+      }
+    },
+    "flor-morpho": {
+      "id": "flor-morpho",
+      "title": "翅脉苍穹 · 玻璃蝶馆",
+      "zone": "west-south",
+      "kind": "experience",
+      "anchor_blender_m": [
+        -767.0,
+        -120.0,
+        0.0
+      ],
+      "before_triangles": 117806,
+      "before_roofs": 15,
+      "member_objects": 213,
+      "triangles": 163356,
+      "roof_objects": 12,
+      "geometry": 201,
+      "world_bounds_blender_m": [
+        [
+          -805.1107,
+          -180.0,
+          0.0
+        ],
+        [
+          -728.7457,
+          -64.0,
+          43.1273
+        ]
+      ],
+      "fingerprint": "db1ce139c0425c5e58992c47063605692d0d9dcb3ac808c939f129e8fff778b2",
+      "keyframes_sha256": "d9c9b88f701b5bdefffa4a464561c37c2f453c8b9633c152f6de93a15f3dfc39",
+      "door": {
+        "entry": [
+          -767.0,
+          -158.66634959357862,
+          0.225
+        ],
+        "depth": 5.0,
+        "width": 2.4,
+        "tests": 9,
+        "failed": []
+      },
+      "stairs": null,
+      "walk_samples": null,
+      "roof_hit_then_open": 9,
+      "glb": {
+        "file": "flor-morpho.glb",
+        "bytes": 12689836,
+        "local_root_max_error_m": 0.0,
+        "pose_signature": {
+          "named_nodes_sha256": "366c08021e64e79d901dbb814a79bbeea6b4e4a44198a1bb9cacc2b1425895e0",
+          "signed_extrema_m": [
+            [
+              620.81916,
+              57.89382,
+              4.04503,
+              630.47121,
+              70.33211,
+              7.74765
+            ],
+            [
+              -920.83031,
+              -159.62984,
+              3.3114,
+              -918.88789,
+              -151.88724,
+              7.32439
+            ],
+            [
+              -322.63023,
+              -73.92517,
+              0.73653,
+              -309.86128,
+              -55.81229,
+              3.16993
+            ],
+            [
+              1360.59755,
+              245.61698,
+              -4.18864,
+              1341.11174,
+              220.05501,
+              -15.90758
+            ],
+            [
+              -380.7197,
+              -70.0956,
+              -1.02382,
+              -376.69192,
+              -72.03069,
+              -1.24116
+            ],
+            [
+              344.45201,
+              10.8674,
+              -0.27683,
+              347.05759,
+              13.07333,
+              -1.38672
+            ]
+          ]
+        },
+        "motion": {
+          "clips": 1,
+          "channels": 6,
+          "keyed_nodes": 6,
+          "time_range_s": [
+            0.0,
+            20.0
+          ],
+          "validated_motion": true,
+          "mesh_witnesses": 6,
+          "moving_witnesses": 6,
+          "samples": 72,
+          "max_support_delta_m": 0.00052,
+          "worst_at": [
+            "FL | Prismatic wing | -1.002",
+            301
+          ],
+          "missing_witnesses": [],
+          "issues": []
+        },
+        "textures": {
+          "materials": 13,
+          "embedded_images": 39,
+          "unique_images": 39,
+          "complete_pbr_sets": [
+            "brass",
+            "copper",
+            "cream",
+            "darkwood",
+            "grass",
+            "grass_dark",
+            "ivory",
+            "jade",
+            "lightwood",
+            "limestone",
+            "sandstone",
+            "stone",
+            "wood"
+          ],
+          "incomplete_pbr_sets": [],
+          "png_dimensions": [
+            [
+              160,
+              160
+            ]
+          ],
+          "textured_primitives": 187,
+          "review_objects": []
+        },
+        "color_drift": [],
+        "sha256": "d117cfaf4460ac19ef111ca63db16bd7653ac5d113dccf6622b72005bc3323f8",
+        "mesh_nodes": 201,
+        "triangles": 163356,
+        "materials": 39,
+        "roof_mesh_nodes": 12,
+        "world_min": [
+          -805.111,
+          -180.0,
+          0.0
+        ],
+        "world_max": [
+          -728.746,
+          -64.0,
+          43.127
+        ],
+        "max_bounds_delta_m": 0.0003
+      },
+      "mesh_comparison": {
+        "sha256": "d117cfaf4460ac19ef111ca63db16bd7653ac5d113dccf6622b72005bc3323f8",
+        "meshes": 201,
+        "source_vertices": 116898,
+        "glb_vertices": 330262,
+        "triangles": 163356,
+        "source_to_glb_max_mm": 0.0286522,
+        "glb_to_source_max_mm": 0.0286522,
+        "peak_object": "FL | Prismatic wing | 1.008"
+      },
+      "blender_reimport": {
+        "error_mm": 0.04527,
+        "meshes": 201,
+        "faces": 163356,
+        "tri_dif": 0
+      }
+    },
+    "flor-post": {
+      "id": "flor-post",
+      "title": "鸢尾邮政局 · 压花邮戳",
+      "zone": "west-south",
+      "kind": "experience",
+      "anchor_blender_m": [
+        -582.0,
+        -292.0,
+        0.0
+      ],
+      "before_triangles": 45320,
+      "before_roofs": 7,
+      "member_objects": 99,
+      "triangles": 62413,
+      "roof_objects": 5,
+      "geometry": 95,
+      "world_bounds_blender_m": [
+        [
+          -614.0995,
+          -315.7855,
+          0.0
+        ],
+        [
+          -550.6065,
+          -272.6571,
+          23.17
+        ]
+      ],
+      "fingerprint": "4de047fbb911d4980af6f396eabfe8ea058d520340daa5ad0d55b4f5d1d0b7c3",
+      "keyframes_sha256": "cb7ca12adcfa02cfab4345aa3c0605b9b32f7b4b76020643df939de4c7dca45c",
+      "door": {
+        "entry": [
+          -582.0,
+          -303.0,
+          0.225
+        ],
+        "depth": 5.0,
+        "width": 2.4,
+        "tests": 9,
+        "failed": []
+      },
+      "stairs": null,
+      "walk_samples": null,
+      "roof_hit_then_open": 9,
+      "glb": {
+        "file": "flor-post.glb",
+        "bytes": 5181660,
+        "local_root_max_error_m": 0.0,
+        "pose_signature": {
+          "named_nodes_sha256": "e9f60d3bceb3cbdcefb32b13f7242c06a27374e38c7f137abd6d1ba105fbfff6",
+          "signed_extrema_m": [
+            [
+              -31.90035,
+              -44.62415,
+              -2.14452,
+              -28.70687,
+              -45.6558,
+              -5.58898
+            ],
+            [
+              436.72475,
+              208.27023,
+              0.45887,
+              437.16635,
+              211.75695,
+              0.5494
+            ],
+            [
+              164.10387,
+              95.79826,
+              -1.74459,
+              150.66195,
+              85.01981,
+              -6.37112
+            ],
+            [
+              322.12802,
+              133.58851,
+              0.61228,
+              339.0178,
+              143.79514,
+              -0.83242
+            ],
+            [
+              -88.12145,
+              -9.64456,
+              -1.57075,
+              -86.63127,
+              -8.60193,
+              -1.36606
+            ],
+            [
+              -516.11759,
+              -277.75048,
+              2.62609,
+              -518.8105,
+              -275.53054,
+              3.64348
+            ]
+          ]
+        },
+        "motion": {
+          "clips": 1,
+          "channels": 2,
+          "keyed_nodes": 2,
+          "time_range_s": [
+            0.0,
+            20.0
+          ],
+          "validated_motion": true,
+          "mesh_witnesses": 2,
+          "moving_witnesses": 2,
+          "samples": 24,
+          "max_support_delta_m": 0.0005,
+          "worst_at": [
+            "FL | Postcard turnstile | four faces",
+            1
+          ],
+          "missing_witnesses": [],
+          "issues": []
+        },
+        "textures": {
+          "materials": 13,
+          "embedded_images": 39,
+          "unique_images": 39,
+          "complete_pbr_sets": [
+            "brass",
+            "copper",
+            "cream",
+            "darkwood",
+            "grass",
+            "grass_dark",
+            "ivory",
+            "jade",
+            "lightwood",
+            "limestone",
+            "sandstone",
+            "stone",
+            "wood"
+          ],
+          "incomplete_pbr_sets": [],
+          "png_dimensions": [
+            [
+              160,
+              160
+            ]
+          ],
+          "textured_primitives": 133,
+          "review_objects": []
+        },
+        "color_drift": [],
+        "sha256": "5d89107033117eeee466febf7a862cf2bb7e4590c408ac2da2e7dbc16ccad5d8",
+        "mesh_nodes": 95,
+        "triangles": 62413,
+        "materials": 39,
+        "roof_mesh_nodes": 5,
+        "world_min": [
+          -614.1,
+          -315.785,
+          0.0
+        ],
+        "world_max": [
+          -550.607,
+          -272.657,
+          23.17
+        ],
+        "max_bounds_delta_m": 0.0005
+      },
+      "mesh_comparison": {
+        "sha256": "5d89107033117eeee466febf7a862cf2bb7e4590c408ac2da2e7dbc16ccad5d8",
+        "meshes": 95,
+        "source_vertices": 38090,
+        "glb_vertices": 114934,
+        "triangles": 62413,
+        "source_to_glb_max_mm": 0.0217471,
+        "glb_to_source_max_mm": 0.0217471,
+        "peak_object": "FL | Postcard turnstile | four faces"
+      },
+      "blender_reimport": {
+        "error_mm": 0.0373,
+        "meshes": 95,
+        "faces": 62413,
+        "tri_dif": 0
+      }
+    },
+    "lucent-arcade": {
+      "id": "lucent-arcade",
+      "title": "星潮游艺厅",
+      "zone": "indoor-quarter",
+      "kind": "ride",
+      "anchor_blender_m": [
+        -386.0,
+        -306.0,
+        0.0
+      ],
+      "before_triangles": 62911,
+      "before_roofs": 4,
+      "member_objects": 41,
+      "triangles": 71949,
+      "roof_objects": 3,
+      "geometry": 41,
+      "world_bounds_blender_m": [
+        [
+          -429.236,
+          -331.0695,
+          0.0
+        ],
+        [
+          -342.764,
+          -274.89,
+          30.808
+        ]
+      ],
+      "fingerprint": "10932b40e1ce827f467d0470ef5492f2d3a23abbe342cbf34dc0ea66b765c2f1",
+      "keyframes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "door": {
+        "entry": [
+          -386.0,
+          -282.0,
+          0.17
+        ],
+        "depth": 5.0,
+        "width": 2.4,
+        "tests": 9,
+        "failed": []
+      },
+      "stairs": null,
+      "walk_samples": null,
+      "roof_hit_then_open": 9,
+      "glb": {
+        "file": "lucent-arcade.glb",
+        "bytes": 5439488,
+        "local_root_max_error_m": 0.0,
+        "pose_signature": {
+          "named_nodes_sha256": "5dc47007cfb88354cb300b783e4c3a34dd0d34e64b9a03aba9aada173be7da69",
+          "signed_extrema_m": [
+            [
+              111.12983,
+              35.79199,
+              -1.12688,
+              71.02605,
+              22.54322,
+              -3.60418
+            ],
+            [
+              259.50814,
+              225.83505,
+              -0.88416,
+              262.56661,
+              224.84415,
+              -4.44329
+            ],
+            [
+              -73.88358,
+              -50.92906,
+              0.49652,
+              -61.47434,
+              -41.47022,
+              -1.73583
+            ],
+            [
+              526.85846,
+              428.43165,
+              1.49614,
+              531.8951,
+              423.30882,
+              0.39158
+            ],
+            [
+              205.64333,
+              151.54397,
+              -4.70376,
+              182.37809,
+              148.84968,
+              -8.05537
+            ],
+            [
+              -32.47131,
+              -38.36827,
+              -1.42517,
+              -69.09679,
+              -54.18058,
+              -9.40562
+            ]
+          ]
+        },
+        "motion": {
+          "clips": 0,
+          "channels": 0,
+          "validated_motion": false,
+          "issues": []
+        },
+        "textures": {
+          "materials": 10,
+          "embedded_images": 30,
+          "unique_images": 30,
+          "complete_pbr_sets": [
+            "brass",
+            "copper",
+            "cream",
+            "darkwood",
+            "ivory",
+            "lightwood",
+            "limestone",
+            "stone",
+            "terra",
+            "wood"
+          ],
+          "incomplete_pbr_sets": [],
+          "png_dimensions": [
+            [
+              160,
+              160
+            ]
+          ],
+          "textured_primitives": 80,
+          "review_objects": []
+        },
+        "color_drift": [],
+        "sha256": "8b87176c00ff369428d7a61f8876624a99521a68eba2656544facd7cfdd68d37",
+        "mesh_nodes": 41,
+        "triangles": 71949,
+        "materials": 37,
+        "roof_mesh_nodes": 3,
+        "world_min": [
+          -429.236,
+          -331.069,
+          0.0
+        ],
+        "world_max": [
+          -342.764,
+          -274.89,
+          30.808
+        ],
+        "max_bounds_delta_m": 0.0005
+      },
+      "mesh_comparison": {
+        "sha256": "8b87176c00ff369428d7a61f8876624a99521a68eba2656544facd7cfdd68d37",
+        "meshes": 41,
+        "source_vertices": 45076,
+        "glb_vertices": 133227,
+        "triangles": 71949,
+        "source_to_glb_max_mm": 0.001343,
+        "glb_to_source_max_mm": 0.001343,
+        "peak_object": "Marquee | S T A R   A R C A D E"
+      },
+      "blender_reimport": {
+        "error_mm": 0.00056,
+        "meshes": 41,
+        "faces": 71949,
+        "tri_dif": 0
+      }
+    },
+    "lucent-curio": {
+      "id": "lucent-curio",
+      "title": "拾光纪念铺",
+      "zone": "indoor-quarter",
+      "kind": "service",
+      "anchor_blender_m": [
+        -251.0,
+        -306.0,
+        0.0
+      ],
+      "before_triangles": 29809,
+      "before_roofs": 3,
+      "member_objects": 20,
+      "triangles": 62618,
+      "roof_objects": 3,
+      "geometry": 20,
+      "world_bounds_blender_m": [
+        [
+          -269.9765,
+          -330.81,
+          0.0
+        ],
+        [
+          -232.0235,
+          -274.89,
+          37.674
+        ]
+      ],
+      "fingerprint": "e43d82498dc021156b9096178b8cdc16f3e06c2c8613004a2afcac7120bc79c2",
+      "keyframes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "door": {
+        "entry": [
+          -251.0,
+          -282.0,
+          0.17
+        ],
+        "depth": 5.0,
+        "width": 2.4,
+        "tests": 9,
+        "failed": []
+      },
+      "stairs": null,
+      "walk_samples": null,
+      "roof_hit_then_open": 9,
+      "glb": {
+        "file": "lucent-curio.glb",
+        "bytes": 4867684,
+        "local_root_max_error_m": 0.0,
+        "pose_signature": {
+          "named_nodes_sha256": "67355a4d610a8388c1e1ad0fb8f843a93bf378e5e09d16f9d901feac27d24997",
+          "signed_extrema_m": [
+            [
+              -225.61407,
+              -275.19449,
+              1.89281,
+              -210.32616,
+              -269.94256,
+              10.03329
+            ],
+            [
+              17.7696,
+              56.26555,
+              -3.72442,
+              -17.77826,
+              8.84137,
+              -10.90665
+            ],
+            [
+              593.13983,
+              713.76434,
+              -8.89465,
+              535.54143,
+              626.73001,
+              -24.70962
+            ],
+            [
+              -360.60262,
+              -415.52431,
+              10.38718,
+              -325.96327,
+              -369.20296,
+              20.96
+            ],
+            [
+              235.89956,
+              255.04758,
+              3.23494,
+              219.99863,
+              256.07441,
+              5.35293
+            ],
+            [
+              107.4786,
+              125.87644,
+              -4.59358,
+              110.83676,
+              157.3768,
+              -4.58232
+            ]
+          ]
+        },
+        "motion": {
+          "clips": 0,
+          "channels": 0,
+          "validated_motion": false,
+          "issues": []
+        },
+        "textures": {
+          "materials": 9,
+          "embedded_images": 27,
+          "unique_images": 27,
+          "complete_pbr_sets": [
+            "brass",
+            "copper",
+            "cream",
+            "ivory",
+            "jade",
+            "lightwood",
+            "limestone",
+            "stone",
+            "wood"
+          ],
+          "incomplete_pbr_sets": [],
+          "png_dimensions": [
+            [
+              160,
+              160
+            ]
+          ],
+          "textured_primitives": 52,
+          "review_objects": []
+        },
+        "color_drift": [],
+        "sha256": "324405c8deadca52424d790128df4bcf205e70c59f03d1b732658f1f0b65a623",
+        "mesh_nodes": 20,
+        "triangles": 62618,
+        "materials": 30,
+        "roof_mesh_nodes": 3,
+        "world_min": [
+          -269.976,
+          -330.81,
+          0.0
+        ],
+        "world_max": [
+          -232.024,
+          -274.89,
+          37.674
+        ],
+        "max_bounds_delta_m": 0.0005
+      },
+      "mesh_comparison": {
+        "sha256": "324405c8deadca52424d790128df4bcf205e70c59f03d1b732658f1f0b65a623",
+        "meshes": 20,
+        "source_vertices": 41200,
+        "glb_vertices": 116704,
+        "triangles": 62618,
+        "source_to_glb_max_mm": 0.0009409,
+        "glb_to_source_max_mm": 0.0009409,
+        "peak_object": "Marquee | S O U V E N I R S"
+      },
+      "blender_reimport": {
+        "error_mm": 0.00053,
+        "meshes": 20,
+        "faces": 62618,
+        "tri_dif": 0
+      }
+    },
+    "lucent-opera": {
+      "id": "lucent-opera",
+      "title": "琉光大剧院",
+      "zone": "indoor-quarter",
+      "kind": "building",
+      "anchor_blender_m": [
+        -274.0,
+        -111.0,
+        0.0
+      ],
+      "before_triangles": 165355,
+      "before_roofs": 8,
+      "member_objects": 79,
+      "triangles": 208173,
+      "roof_objects": 6,
+      "geometry": 76,
+      "world_bounds_blender_m": [
+        [
+          -316.46,
+          -153.11,
+          0.0
+        ],
+        [
+          -231.54,
+          -74.54,
+          45.11
+        ]
+      ],
+      "fingerprint": "310393c3ff6b3a799252a7534f8e8b8671fdee6bdc04ef36b8a1ab1d0ac98db9",
+      "keyframes_sha256": "b522489df830fc539277840b1dbe38075ad02b215775c36b03b167fb6271618f",
+      "door": {
+        "entry": [
+          -274.0,
+          -146.0,
+          0.17
+        ],
+        "depth": 5.0,
+        "width": 2.4,
+        "tests": 9,
+        "failed": []
+      },
+      "stairs": null,
+      "walk_samples": null,
+      "roof_hit_then_open": 9,
+      "glb": {
+        "file": "lucent-opera.glb",
+        "bytes": 14422504,
+        "local_root_max_error_m": 0.0,
+        "pose_signature": {
+          "named_nodes_sha256": "cdb386304498f884de5c46c46672ac3604785e52d4d17868e0ef6dfca76f6794",
+          "signed_extrema_m": [
+            [
+              327.94556,
+              152.19962,
+              0.10886,
+              304.05221,
+              148.82308,
+              -1.98942
+            ],
+            [
+              0.02436,
+              20.59039,
+              -9.01886,
+              -5.61533,
+              13.13568,
+              -19.96339
+            ],
+            [
+              367.50897,
+              154.3608,
+              -1.70541,
+              320.98741,
+              150.90153,
+              -7.23757
+            ],
+            [
+              -13.28649,
+              0.08386,
+              -2.94145,
+              22.64582,
+              20.74335,
+              -10.66131
+            ],
+            [
+              121.00445,
+              65.76068,
+              -4.68487,
+              80.14486,
+              18.28845,
+              -9.18021
+            ],
+            [
+              656.7086,
+              267.10678,
+              -6.15509,
+              586.31214,
+              247.2037,
+              -19.32296
+            ]
+          ]
+        },
+        "motion": {
+          "clips": 1,
+          "channels": 3,
+          "keyed_nodes": 3,
+          "time_range_s": [
+            0.0,
+            20.0
+          ],
+          "validated_motion": true,
+          "mesh_witnesses": 3,
+          "moving_witnesses": 3,
+          "samples": 36,
+          "max_support_delta_m": 0.000504,
+          "worst_at": [
+            "Nocturne | folded mechanical swift.001",
+            121
+          ],
+          "missing_witnesses": [],
+          "issues": []
+        },
+        "textures": {
+          "materials": 10,
+          "embedded_images": 30,
+          "unique_images": 30,
+          "complete_pbr_sets": [
+            "brass",
+            "copper",
+            "cream",
+            "darkwood",
+            "ivory",
+            "lightwood",
+            "limestone",
+            "sandstone",
+            "stone",
+            "wood"
+          ],
+          "incomplete_pbr_sets": [],
+          "png_dimensions": [
+            [
+              160,
+              160
+            ]
+          ],
+          "textured_primitives": 169,
+          "review_objects": []
+        },
+        "color_drift": [],
+        "sha256": "fd93db02939933a978a655102380a3e3483c0849cb7043126fa68e8d578d1918",
+        "mesh_nodes": 76,
+        "triangles": 208173,
+        "materials": 38,
+        "roof_mesh_nodes": 6,
+        "world_min": [
+          -316.46,
+          -153.11,
+          0.0
+        ],
+        "world_max": [
+          -231.54,
+          -74.54,
+          45.11
+        ],
+        "max_bounds_delta_m": 0.0
+      },
+      "mesh_comparison": {
+        "sha256": "fd93db02939933a978a655102380a3e3483c0849cb7043126fa68e8d578d1918",
+        "meshes": 76,
+        "source_vertices": 138476,
+        "glb_vertices": 390880,
+        "triangles": 208173,
+        "source_to_glb_max_mm": 7.48e-05,
+        "glb_to_source_max_mm": 7.48e-05,
+        "peak_object": "Marquee | T H E   O P E R A"
+      },
+      "blender_reimport": {
+        "error_mm": 0.00061,
+        "meshes": 76,
+        "faces": 208173,
+        "tri_dif": 0
+      }
+    },
+    "mist-oven": {
+      "id": "mist-oven",
+      "title": "北岸·暖麦面包铺",
+      "zone": "park-infrastructure",
+      "kind": "service",
+      "anchor_blender_m": [
+        155.66,
+        357.81,
+        0.0
+      ],
+      "before_triangles": 17486,
+      "before_roofs": 6,
+      "member_objects": 69,
+      "triangles": 20064,
+      "roof_objects": 19,
+      "geometry": 68,
+      "world_bounds_blender_m": [
+        [
+          148.1417,
+          351.0872,
+          0.0
+        ],
+        [
+          163.1783,
+          363.8086,
+          10.81
+        ]
+      ],
+      "fingerprint": "6a4b2f73c03695ec8176a7c4e0e06ac7691ad01281a2288daf787f5cafb46e03",
+      "keyframes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "door": {
+        "entry": [
+          155.869378268646,
+          352.8143858495057,
+          0.21
+        ],
+        "depth": 5.0,
+        "width": 2.1,
+        "tests": 9,
+        "failed": []
+      },
+      "stairs": {
+        "tests": 145,
+        "failures": [],
+        "failed": 0,
+        "treads": 20
+      },
+      "walk_samples": 156,
+      "roof_hit_then_open": 9,
+      "glb": {
+        "file": "mist-oven.glb",
+        "bytes": 1731348,
+        "local_root_max_error_m": 4e-06,
+        "pose_signature": {
+          "named_nodes_sha256": "a0ee3aaffb49533d1e58b8957fdb5790cedebea06eaed96807dea0851b870ccf",
+          "signed_extrema_m": [
+            [
+              -138.11153,
+              -339.34027,
+              -6.70448,
+              -157.20029,
+              -342.65082,
+              -8.1067
+            ],
+            [
+              143.81614,
+              346.11201,
+              -3.52289,
+              157.15904,
+              350.52379,
+              -0.20223
+            ],
+            [
+              219.85514,
+              513.94692,
+              9.59632,
+              233.82513,
+              515.40225,
+              11.27352
+            ],
+            [
+              -41.55216,
+              -86.69001,
+              2.67924,
+              -38.65855,
+              -86.43565,
+              0.55391
+            ],
+            [
+              181.23329,
+              434.47314,
+              2.38451,
+              190.23521,
+              439.87184,
+              7.64663
+            ],
+            [
+              -76.66449,
+              -172.20032,
+              -3.7815,
+              -74.9275,
+              -167.64772,
+              -3.78164
+            ]
+          ]
+        },
+        "motion": {
+          "clips": 0,
+          "channels": 0,
+          "validated_motion": false,
+          "issues": []
+        },
+        "textures": {
+          "materials": 11,
+          "embedded_images": 33,
+          "unique_images": 33,
+          "complete_pbr_sets": [
+            "brass",
+            "copper",
+            "cream",
+            "darkwood",
+            "ivory",
+            "jade",
+            "lightwood",
+            "limestone",
+            "stone",
+            "terra",
+            "wood"
+          ],
+          "incomplete_pbr_sets": [],
+          "png_dimensions": [
+            [
+              160,
+              160
+            ]
+          ],
+          "textured_primitives": 47,
+          "review_objects": []
+        },
+        "color_drift": [],
+        "sha256": "dbe1fe0fce5eda7023834195335b75a1d8fac2ebab320faee111fd82f77dfa4d",
+        "mesh_nodes": 68,
+        "triangles": 20064,
+        "materials": 24,
+        "roof_mesh_nodes": 19,
+        "world_min": [
+          148.142,
+          351.087,
+          0.0
+        ],
+        "world_max": [
+          163.178,
+          363.809,
+          10.81
+        ],
+        "max_bounds_delta_m": 0.0004
+      },
+      "mesh_comparison": {
+        "sha256": "dbe1fe0fce5eda7023834195335b75a1d8fac2ebab320faee111fd82f77dfa4d",
+        "meshes": 68,
+        "source_vertices": 12153,
+        "glb_vertices": 21889,
+        "triangles": 20064,
+        "source_to_glb_max_mm": 0.0046499,
+        "glb_to_source_max_mm": 0.0046499,
+        "peak_object": "Mist • awnings and flower boxes | red"
+      },
+      "blender_reimport": {
+        "error_mm": 0.03157,
+        "meshes": 68,
+        "faces": 20064,
+        "tri_dif": 0
+      }
+    },
+    "mist-paper": {
+      "id": "mist-paper",
+      "title": "北岸·藤纸书房",
+      "zone": "park-infrastructure",
+      "kind": "service",
+      "anchor_blender_m": [
+        139.3,
+        358.55,
+        0.0
+      ],
+      "before_triangles": 16676,
+      "before_roofs": 8,
+      "member_objects": 151,
+      "triangles": 19212,
+      "roof_objects": 63,
+      "geometry": 150,
+      "world_bounds_blender_m": [
+        [
+          131.5904,
+          351.6091,
+          0.0
+        ],
+        [
+          147.0096,
+          365.0006,
+          9.315
+        ]
+      ],
+      "fingerprint": "62017822af24152ef3465056c405b47b515c33bd08177bc85c42693164de9179",
+      "keyframes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "door": {
+        "entry": [
+          138.90770452136078,
+          353.56541333133436,
+          0.21
+        ],
+        "depth": 5.0,
+        "width": 2.1,
+        "tests": 9,
+        "failed": []
+      },
+      "stairs": {
+        "tests": 145,
+        "failures": [],
+        "failed": 0,
+        "treads": 20
+      },
+      "walk_samples": 156,
+      "roof_hit_then_open": 9,
+      "glb": {
+        "file": "mist-paper.glb",
+        "bytes": 1684964,
+        "local_root_max_error_m": 1.2e-05,
+        "pose_signature": {
+          "named_nodes_sha256": "846314bf9e2a0953f938162edef7eed6ed310bbf22aeeb6fd23c72d7e3768ee2",
+          "signed_extrema_m": [
+            [
+              84.484,
+              228.96996,
+              4.63574,
+              83.67219,
+              237.45146,
+              5.91386
+            ],
+            [
+              202.2211,
+              520.21566,
+              8.61515,
+              207.26957,
+              525.50204,
+              9.54026
+            ],
+            [
+              198.35951,
+              520.99201,
+              9.87447,
+              206.92648,
+              528.34052,
+              12.62007
+            ],
+            [
+              -63.78385,
+              -176.33288,
+              1.02777,
+              -74.74786,
+              -174.23119,
+              -2.67265
+            ],
+            [
+              -137.69345,
+              -344.73686,
+              -7.82773,
+              -135.12783,
+              -342.9239,
+              -7.18973
+            ],
+            [
+              17.89927,
+              59.56294,
+              -0.73397,
+              20.74488,
+              58.60186,
+              -0.80081
+            ]
+          ]
+        },
+        "motion": {
+          "clips": 0,
+          "channels": 0,
+          "validated_motion": false,
+          "issues": []
+        },
+        "textures": {
+          "materials": 10,
+          "embedded_images": 30,
+          "unique_images": 30,
+          "complete_pbr_sets": [
+            "brass",
+            "copper",
+            "cream",
+            "darkwood",
+            "ivory",
+            "jade",
+            "lightwood",
+            "stone",
+            "terra",
+            "wood"
+          ],
+          "incomplete_pbr_sets": [],
+          "png_dimensions": [
+            [
+              160,
+              160
+            ]
+          ],
+          "textured_primitives": 90,
+          "review_objects": []
+        },
+        "color_drift": [],
+        "sha256": "deb125c349e5d01f6a89b764934ccc42c82f9c69f6f142e595eee71f0436ca91",
+        "mesh_nodes": 150,
+        "triangles": 19212,
+        "materials": 23,
+        "roof_mesh_nodes": 63,
+        "world_min": [
+          131.59,
+          351.609,
+          0.0
+        ],
+        "world_max": [
+          147.01,
+          365.001,
+          9.315
+        ],
+        "max_bounds_delta_m": 0.0004
+      },
+      "mesh_comparison": {
+        "sha256": "deb125c349e5d01f6a89b764934ccc42c82f9c69f6f142e595eee71f0436ca91",
+        "meshes": 150,
+        "source_vertices": 12313,
+        "glb_vertices": 26980,
+        "triangles": 19212,
+        "source_to_glb_max_mm": 0.0128077,
+        "glb_to_source_max_mm": 0.0128077,
+        "peak_object": "Mist • joinery and stairs | cream"
+      },
+      "blender_reimport": {
+        "error_mm": 0.04087,
+        "meshes": 150,
+        "faces": 19212,
+        "tri_dif": 0
+      }
+    },
+    "mist-rail": {
+      "id": "mist-rail",
+      "title": "北岸·月台纪念商店",
+      "zone": "park-infrastructure",
+      "kind": "service",
+      "anchor_blender_m": [
+        193.62,
+        357.97,
+        0.0
+      ],
+      "before_triangles": 15444,
+      "before_roofs": 5,
+      "member_objects": 85,
+      "triangles": 22274,
+      "roof_objects": 28,
+      "geometry": 84,
+      "world_bounds_blender_m": [
+        [
+          185.9819,
+          351.1774,
+          0.0
+        ],
+        [
+          201.2581,
+          364.1536,
+          9.71
+        ]
+      ],
+      "fingerprint": "a94960a0b26063969966d70fe8a82f219076778c0ff7fc26dd7577a5aebee12f",
+      "keyframes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "door": {
+        "entry": [
+          193.34960593507614,
+          352.97731664836897,
+          0.21
+        ],
+        "depth": 5.0,
+        "width": 2.1,
+        "tests": 9,
+        "failed": []
+      },
+      "stairs": {
+        "tests": 145,
+        "failures": [],
+        "failed": 0,
+        "treads": 20
+      },
+      "walk_samples": 156,
+      "roof_hit_then_open": 9,
+      "glb": {
+        "file": "mist-rail.glb",
+        "bytes": 1735048,
+        "local_root_max_error_m": 5e-06,
+        "pose_signature": {
+          "named_nodes_sha256": "b0026b72d43a3b88693a326705ebee9b64867edc90801eb76798037830c811d0",
+          "signed_extrema_m": [
+            [
+              2.4421,
+              -3.24195,
+              -1.43182,
+              -6.14672,
+              -8.64063,
+              -2.96943
+            ],
+            [
+              -44.17766,
+              -78.40458,
+              4.64791,
+              -44.66489,
+              -82.63671,
+              2.89771
+            ],
+            [
+              -250.81716,
+              -461.07551,
+              -7.098,
+              -256.54337,
+              -465.96715,
+              -11.8415
+            ],
+            [
+              43.21487,
+              83.55722,
+              -1.31545,
+              46.53678,
+              84.46733,
+              1.96167
+            ],
+            [
+              -245.48283,
+              -463.56154,
+              -4.38554,
+              -256.39416,
+              -466.68524,
+              -9.54917
+            ],
+            [
+              -168.45846,
+              -307.90521,
+              -8.4913,
+              -174.48397,
+              -310.123,
+              -9.81181
+            ]
+          ]
+        },
+        "motion": {
+          "clips": 0,
+          "channels": 0,
+          "validated_motion": false,
+          "issues": []
+        },
+        "textures": {
+          "materials": 10,
+          "embedded_images": 30,
+          "unique_images": 30,
+          "complete_pbr_sets": [
+            "brass",
+            "copper",
+            "cream",
+            "darkwood",
+            "jade",
+            "lightwood",
+            "roof",
+            "stone",
+            "terra",
+            "wood"
+          ],
+          "incomplete_pbr_sets": [],
+          "png_dimensions": [
+            [
+              160,
+              160
+            ]
+          ],
+          "textured_primitives": 55,
+          "review_objects": []
+        },
+        "color_drift": [],
+        "sha256": "7b327b3f3ede817e0023f73e7e2c8a5cc70295abf646621fad74929ffdbf8296",
+        "mesh_nodes": 84,
+        "triangles": 22274,
+        "materials": 23,
+        "roof_mesh_nodes": 28,
+        "world_min": [
+          185.982,
+          351.177,
+          0.0
+        ],
+        "world_max": [
+          201.258,
+          364.154,
+          9.71
+        ],
+        "max_bounds_delta_m": 0.0004
+      },
+      "mesh_comparison": {
+        "sha256": "7b327b3f3ede817e0023f73e7e2c8a5cc70295abf646621fad74929ffdbf8296",
+        "meshes": 84,
+        "source_vertices": 13326,
+        "glb_vertices": 25984,
+        "triangles": 22274,
+        "source_to_glb_max_mm": 0.0052146,
+        "glb_to_source_max_mm": 0.0052146,
+        "peak_object": "Mist • joinery and stairs | wood.003"
+      },
+      "blender_reimport": {
+        "error_mm": 0.0281,
+        "meshes": 84,
+        "faces": 22274,
+        "tri_dif": 0
+      }
+    },
+    "mist-tea": {
+      "id": "mist-tea",
+      "title": "北岸·雾凇茶舍",
+      "zone": "park-infrastructure",
+      "kind": "service",
+      "anchor_blender_m": [
+        176.46,
+        359.21,
+        0.0
+      ],
+      "before_triangles": 22520,
+      "before_roofs": 8,
+      "member_objects": 168,
+      "triangles": 29110,
+      "roof_objects": 56,
+      "geometry": 167,
+      "world_bounds_blender_m": [
+        [
+          168.5207,
+          352.0483,
+          0.0
+        ],
+        [
+          184.3993,
+          365.8603,
+          10.92
+        ]
+      ],
+      "fingerprint": "0c1652c655569b775bd95ee2075526daf7e12f69267ef82ab7f6420a6931deab",
+      "keyframes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "door": {
+        "entry": [
+          177.03468575246433,
+          354.243136171998,
+          0.21
+        ],
+        "depth": 5.0,
+        "width": 2.1,
+        "tests": 9,
+        "failed": []
+      },
+      "stairs": {
+        "tests": 145,
+        "failures": [],
+        "failed": 0,
+        "treads": 20
+      },
+      "walk_samples": 156,
+      "roof_hit_then_open": 9,
+      "glb": {
+        "file": "mist-tea.glb",
+        "bytes": 2118892,
+        "local_root_max_error_m": 9e-06,
+        "pose_signature": {
+          "named_nodes_sha256": "af8ca972d98a9bd158257558ee76c36e0d1d9c6d963d926607af9d0eb7f51e73",
+          "signed_extrema_m": [
+            [
+              391.41316,
+              792.7248,
+              12.75967,
+              397.98886,
+              806.26254,
+              13.88991
+            ],
+            [
+              -90.49722,
+              -193.6293,
+              4.07224,
+              -101.31582,
+              -193.65028,
+              -0.2326
+            ],
+            [
+              14.17052,
+              26.81913,
+              -0.91419,
+              17.40873,
+              21.07694,
+              -0.09727
+            ],
+            [
+              151.70533,
+              302.59769,
+              6.62086,
+              144.90944,
+              302.33113,
+              3.9207
+            ],
+            [
+              -10.47714,
+              -25.31416,
+              -0.34078,
+              -14.35274,
+              -27.33909,
+              -1.38399
+            ],
+            [
+              13.08082,
+              22.69026,
+              0.26963,
+              15.81168,
+              25.57661,
+              1.61021
+            ]
+          ]
+        },
+        "motion": {
+          "clips": 0,
+          "channels": 0,
+          "validated_motion": false,
+          "issues": []
+        },
+        "textures": {
+          "materials": 10,
+          "embedded_images": 30,
+          "unique_images": 30,
+          "complete_pbr_sets": [
+            "brass",
+            "copper",
+            "cream",
+            "darkwood",
+            "ivory",
+            "jade",
+            "lightwood",
+            "stone",
+            "terra",
+            "wood"
+          ],
+          "incomplete_pbr_sets": [],
+          "png_dimensions": [
+            [
+              160,
+              160
+            ]
+          ],
+          "textured_primitives": 103,
+          "review_objects": []
+        },
+        "color_drift": [],
+        "sha256": "8a8309ad0704ee4ae3205286cba68bf78205bab3e01ae94942007770a45acecb",
+        "mesh_nodes": 167,
+        "triangles": 29110,
+        "materials": 22,
+        "roof_mesh_nodes": 56,
+        "world_min": [
+          168.521,
+          352.048,
+          0.0
+        ],
+        "world_max": [
+          184.399,
+          365.86,
+          10.92
+        ],
+        "max_bounds_delta_m": 0.0003
+      },
+      "mesh_comparison": {
+        "sha256": "8a8309ad0704ee4ae3205286cba68bf78205bab3e01ae94942007770a45acecb",
+        "meshes": 167,
+        "source_vertices": 16791,
+        "glb_vertices": 40222,
+        "triangles": 29110,
+        "source_to_glb_max_mm": 0.0110554,
+        "glb_to_source_max_mm": 0.0110554,
+        "peak_object": "Mist • joinery and stairs | ivory"
+      },
+      "blender_reimport": {
+        "error_mm": 0.03999,
+        "meshes": 167,
+        "faces": 29110,
+        "tri_dif": 0
+      }
+    },
+    "ridge-aid": {
+      "id": "ridge-aid",
+      "title": "松石驿 · 急救与咨询站",
+      "zone": "thrill-ridge",
+      "kind": "service",
+      "anchor_blender_m": [
+        390.0,
+        187.0,
+        0.0
+      ],
+      "before_triangles": 9480,
+      "before_roofs": 6,
+      "member_objects": 78,
+      "triangles": 9008,
+      "roof_objects": 9,
+      "geometry": 78,
+      "world_bounds_blender_m": [
+        [
+          371.92,
+          175.015,
+          0.115
+        ],
+        [
+          408.08,
+          197.33,
+          12.48
+        ]
+      ],
+      "fingerprint": "b3c23c5abafa7a2606b65a175b3f1248c6ec2918eb40d87b92b1826818c77e6a",
+      "keyframes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "door": {
+        "entry": [
+          387.17,
+          178,
+          0.475
+        ],
+        "depth": 5.0,
+        "width": 2.4,
+        "tests": 9,
+        "failed": []
+      },
+      "stairs": null,
+      "walk_samples": null,
+      "roof_hit_then_open": 9,
+      "glb": {
+        "file": "ridge-aid.glb",
+        "bytes": 1093780,
+        "local_root_max_error_m": 0.0,
+        "pose_signature": {
+          "named_nodes_sha256": "d178ff00de5bce5a3ed7b2bb81b90774a2927d3fe80649f1499057190f6cbb87",
+          "signed_extrema_m": [
+            [
+              266.49923,
+              119.94703,
+              3.94676,
+              279.89775,
+              126.25355,
+              6.43358
+            ],
+            [
+              -179.57049,
+              -82.25002,
+              -3.69816,
+              -176.51358,
+              -83.44187,
+              -3.63232
+            ],
+            [
+              151.59111,
+              79.96512,
+              1.76881,
+              197.16424,
+              90.14628,
+              5.1987
+            ],
+            [
+              -433.15977,
+              -206.9996,
+              -1.37142,
+              -448.6245,
+              -209.7978,
+              -3.48409
+            ],
+            [
+              416.4348,
+              212.57107,
+              0.53008,
+              450.83073,
+              211.26749,
+              -1.84187
+            ],
+            [
+              432.74828,
+              211.85991,
+              2.59679,
+              451.41198,
+              214.49166,
+              3.84032
+            ]
+          ]
+        },
+        "motion": {
+          "clips": 0,
+          "channels": 0,
+          "validated_motion": false,
+          "issues": []
+        },
+        "textures": {
+          "materials": 7,
+          "embedded_images": 21,
+          "unique_images": 21,
+          "complete_pbr_sets": [
+            "brass",
+            "cream",
+            "ivory",
+            "jade",
+            "sandstone",
+            "stone",
+            "wood"
+          ],
+          "incomplete_pbr_sets": [],
+          "png_dimensions": [
+            [
+              160,
+              160
+            ]
+          ],
+          "textured_primitives": 28,
+          "review_objects": []
+        },
+        "color_drift": [],
+        "sha256": "acc493581c74e8a3351e87ee36d751802683b5ba10f947cf3e871aecff945af1",
+        "mesh_nodes": 78,
+        "triangles": 9008,
+        "materials": 20,
+        "roof_mesh_nodes": 9,
+        "world_min": [
+          371.92,
+          175.015,
+          0.115
+        ],
+        "world_max": [
+          408.08,
+          197.33,
+          12.48
+        ],
+        "max_bounds_delta_m": 0.0
+      },
+      "mesh_comparison": {
+        "sha256": "acc493581c74e8a3351e87ee36d751802683b5ba10f947cf3e871aecff945af1",
+        "meshes": 78,
+        "source_vertices": 5980,
+        "glb_vertices": 15010,
+        "triangles": 9008,
+        "source_to_glb_max_mm": 6.4e-05,
+        "glb_to_source_max_mm": 6.4e-05,
+        "peak_object": "Aid | reception"
+      },
+      "blender_reimport": {
+        "error_mm": 0.01343,
+        "meshes": 78,
+        "faces": 9008,
+        "tri_dif": 0
+      }
+    },
+    "rosewater-patisserie": {
+      "id": "rosewater-patisserie",
+      "title": "蔷薇水糕点屋",
+      "zone": "central-spine",
+      "kind": "building",
+      "anchor_blender_m": [
+        50.0,
+        -288.0,
+        0.0
+      ],
+      "before_triangles": 22964,
+      "before_roofs": 9,
+      "member_objects": 41,
+      "triangles": 50516,
+      "roof_objects": 11,
+      "geometry": 41,
+      "world_bounds_blender_m": [
+        [
+          28.16,
+          -305.2285,
+          0.037
+        ],
+        [
+          71.84,
+          -272.14,
+          26.756
+        ]
+      ],
+      "fingerprint": "142977e8794334b524b69455452d9517b2fa785aa8aa67f3968a07cb598d3bec",
+      "keyframes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "door": {
+        "entry": [
+          50.0,
+          -298.0,
+          0.497
+        ],
+        "depth": 5.0,
+        "width": 2.4,
+        "tests": 9,
+        "failed": []
+      },
+      "stairs": null,
+      "walk_samples": null,
+      "roof_hit_then_open": 9,
+      "glb": {
+        "file": "rosewater-patisserie.glb",
+        "bytes": 2950432,
+        "local_root_max_error_m": 0.0,
+        "pose_signature": {
+          "named_nodes_sha256": "5545f6ab3fbe738c0f44871eb81d73bb6bcfc4d8fa60729f9b66e7dcf87af39b",
+          "signed_extrema_m": [
+            [
+              -60.86713,
+              506.58976,
+              -2.28493,
+              -111.21277,
+              473.25305,
+              -10.56594
+            ],
+            [
+              58.31754,
+              -516.33033,
+              -0.60788,
+              113.89789,
+              -506.24221,
+              -0.45026
+            ],
+            [
+              16.29136,
+              -146.77878,
+              2.99665,
+              30.7589,
+              -145.72784,
+              8.30608
+            ],
+            [
+              -34.09802,
+              332.19737,
+              0.24534,
+              -74.22459,
+              318.69664,
+              -0.77839
+            ],
+            [
+              -29.1511,
+              227.48694,
+              -8.68915,
+              -49.1139,
+              202.98353,
+              -16.09999
+            ],
+            [
+              5.40774,
+              -42.99294,
+              6.21177,
+              10.1435,
+              -31.52721,
+              7.67909
+            ]
+          ]
+        },
+        "motion": {
+          "clips": 0,
+          "channels": 0,
+          "validated_motion": false,
+          "issues": []
+        },
+        "textures": {
+          "materials": 12,
+          "embedded_images": 36,
+          "unique_images": 36,
+          "complete_pbr_sets": [
+            "brass",
+            "copper",
+            "cream",
+            "darkwood",
+            "ivory",
+            "jade",
+            "lightwood",
+            "limestone",
+            "sandstone",
+            "stone",
+            "terra",
+            "wood"
+          ],
+          "incomplete_pbr_sets": [],
+          "png_dimensions": [
+            [
+              160,
+              160
+            ]
+          ],
+          "textured_primitives": 18,
+          "review_objects": []
+        },
+        "color_drift": [],
+        "sha256": "5da40a9dcc8c8e3041e317f3f83e53f6fbd7d0d5de34ab4cc1b64a3a7bcc9158",
+        "mesh_nodes": 41,
+        "triangles": 50516,
+        "materials": 29,
+        "roof_mesh_nodes": 11,
+        "world_min": [
+          28.16,
+          -305.229,
+          0.037
+        ],
+        "world_max": [
+          71.84,
+          -272.14,
+          26.756
+        ],
+        "max_bounds_delta_m": 0.0005
+      },
+      "mesh_comparison": {
+        "sha256": "5da40a9dcc8c8e3041e317f3f83e53f6fbd7d0d5de34ab4cc1b64a3a7bcc9158",
+        "meshes": 41,
+        "source_vertices": 29228,
+        "glb_vertices": 55610,
+        "triangles": 50516,
+        "source_to_glb_max_mm": 6.77e-05,
+        "glb_to_source_max_mm": 6.77e-05,
+        "peak_object": "Enamel lettering / ROSEWATER"
+      },
+      "blender_reimport": {
+        "error_mm": 0.00052,
+        "meshes": 41,
+        "faces": 50516,
+        "tri_dif": 0
+      }
+    },
+    "social-teahouse": {
+      "id": "social-teahouse",
+      "title": "竹影棋牌茶室",
+      "zone": "social-quarter",
+      "kind": "experience",
+      "anchor_blender_m": [
+        205.0,
+        37.0,
+        0.0
+      ],
+      "before_triangles": 97258,
+      "before_roofs": 5,
+      "member_objects": 33,
+      "triangles": 174842,
+      "roof_objects": 3,
+      "geometry": 31,
+      "world_bounds_blender_m": [
+        [
+          184.383,
+          24.65,
+          0.0
+        ],
+        [
+          225.617,
+          49.2093,
+          16.481
+        ]
+      ],
+      "fingerprint": "7bff1f2bad844ddf5d5ded315da13998da64ee82d25ea2337ba5daa45600b1a1",
+      "keyframes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "door": {
+        "entry": [
+          205.0,
+          27.0,
+          0.17
+        ],
+        "depth": 5.0,
+        "width": 2.4,
+        "tests": 9,
+        "failed": []
+      },
+      "stairs": null,
+      "walk_samples": null,
+      "roof_hit_then_open": 9,
+      "glb": {
+        "file": "social-teahouse.glb",
+        "bytes": 12552372,
+        "local_root_max_error_m": 0.0,
+        "pose_signature": {
+          "named_nodes_sha256": "c5053b02ca36267cddb607d54b33fc54f9c0b8d644dd7b8668bff87457004969",
+          "signed_extrema_m": [
+            [
+              -333.79987,
+              -55.33255,
+              -1.74619,
+              -340.62254,
+              -69.29045,
+              -2.11532
+            ],
+            [
+              -245.49495,
+              -31.52018,
+              -0.55327,
+              -271.13879,
+              -46.94767,
+              -1.55206
+            ],
+            [
+              322.49839,
+              52.27593,
+              2.91973,
+              337.77832,
+              69.4662,
+              9.82435
+            ],
+            [
+              -257.93713,
+              -40.67055,
+              -2.86944,
+              -259.07201,
+              -49.10542,
+              -5.25644
+            ],
+            [
+              92.54582,
+              18.91192,
+              -0.45764,
+              116.58392,
+              21.81804,
+              2.33681
+            ],
+            [
+              -51.66559,
+              -6.17536,
+              1.59408,
+              -46.5902,
+              -0.08799,
+              2.82924
+            ]
+          ]
+        },
+        "motion": {
+          "clips": 0,
+          "channels": 0,
+          "validated_motion": false,
+          "issues": []
+        },
+        "textures": {
+          "materials": 12,
+          "embedded_images": 36,
+          "unique_images": 36,
+          "complete_pbr_sets": [
+            "brass",
+            "copper",
+            "cream",
+            "darkwood",
+            "ivory",
+            "jade",
+            "lightwood",
+            "limestone",
+            "sandstone",
+            "stone",
+            "terra",
+            "wood"
+          ],
+          "incomplete_pbr_sets": [],
+          "png_dimensions": [
+            [
+              160,
+              160
+            ]
+          ],
+          "textured_primitives": 138,
+          "review_objects": []
+        },
+        "color_drift": [],
+        "sha256": "aa27a52574196b3f147a32dc74470d982c55abb331a9ad29fc611806d61bfbc4",
+        "mesh_nodes": 31,
+        "triangles": 174842,
+        "materials": 45,
+        "roof_mesh_nodes": 3,
+        "world_min": [
+          184.383,
+          24.65,
+          0.0
+        ],
+        "world_max": [
+          225.617,
+          49.209,
+          16.481
+        ],
+        "max_bounds_delta_m": 0.0003
+      },
+      "mesh_comparison": {
+        "sha256": "aa27a52574196b3f147a32dc74470d982c55abb331a9ad29fc611806d61bfbc4",
+        "meshes": 31,
+        "source_vertices": 114763,
+        "glb_vertices": 327863,
+        "triangles": 174842,
+        "source_to_glb_max_mm": 3.98e-05,
+        "glb_to_source_max_mm": 3.98e-05,
+        "peak_object": "Marquee | STONES  &  TEA"
+      },
+      "blender_reimport": {
+        "error_mm": 0.03524,
+        "meshes": 31,
+        "faces": 174842,
+        "tri_dif": 0
+      }
+    },
+    "tide-glass-bistro": {
+      "id": "tide-glass-bistro",
+      "title": "听澜玻璃餐厅",
+      "zone": "water-harbor",
+      "kind": "building",
+      "anchor_blender_m": [
+        157.0,
+        -245.0,
+        0.0
+      ],
+      "before_triangles": 66768,
+      "before_roofs": 177,
+      "member_objects": 1349,
+      "triangles": 91171,
+      "roof_objects": 150,
+      "geometry": 1347,
+      "world_bounds_blender_m": [
+        [
+          110.0,
+          -261.6,
+          -0.015
+        ],
+        [
+          180.18,
+          -205.0,
+          22.436
+        ]
+      ],
+      "fingerprint": "fab255ea3272f1409d2807037b8f05173a435e748a3cba7dfca9eef0b67addff",
+      "keyframes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "door": {
+        "entry": [
+          157.0,
+          -233.68,
+          1.04
+        ],
+        "depth": 5.0,
+        "width": 2.4,
+        "tests": 9,
+        "failed": []
+      },
+      "stairs": null,
+      "walk_samples": null,
+      "roof_hit_then_open": 3,
+      "glb": {
+        "file": "tide-glass-bistro.glb",
+        "bytes": 4689632,
+        "local_root_max_error_m": 0.0,
+        "pose_signature": {
+          "named_nodes_sha256": "e2b40e23186962b8ab91144984c2e67c686e181df576993a6ddcfe9946a46ef3",
+          "signed_extrema_m": [
+            [
+              -9.55054,
+              -0.20291,
+              -0.56519,
+              -1.71074,
+              5.67529,
+              -1.48866
+            ],
+            [
+              118.42167,
+              -173.15536,
+              0.55837,
+              122.17283,
+              -174.18624,
+              2.52659
+            ],
+            [
+              39.25108,
+              -46.38088,
+              -1.69956,
+              35.47168,
+              -48.47408,
+              -2.67554
+            ],
+            [
+              38.94061,
+              -43.77361,
+              -2.62275,
+              37.46672,
+              -46.22394,
+              -3.33529
+            ],
+            [
+              -216.81968,
+              355.65653,
+              -4.29017,
+              -222.85916,
+              357.68069,
+              -3.31374
+            ],
+            [
+              -0.46577,
+              10.52614,
+              0.28736,
+              -3.68557,
+              8.29372,
+              1.86499
+            ]
+          ]
+        },
+        "motion": {
+          "clips": 0,
+          "channels": 0,
+          "validated_motion": false,
+          "issues": []
+        },
+        "textures": {
+          "materials": 13,
+          "embedded_images": 39,
+          "unique_images": 39,
+          "complete_pbr_sets": [
+            "brass",
+            "copper",
+            "cream",
+            "darkwood",
+            "grass_dark",
+            "ivory",
+            "jade",
+            "lightwood",
+            "limestone",
+            "sandstone",
+            "stone",
+            "terra",
+            "wood"
+          ],
+          "incomplete_pbr_sets": [],
+          "png_dimensions": [
+            [
+              160,
+              160
+            ]
+          ],
+          "textured_primitives": 793,
+          "review_objects": []
+        },
+        "color_drift": [],
+        "sha256": "a3bd869e00e6eec44d7707b94be5ad0bceb16bc416c5c99f1feb4a8097daa9dc",
+        "mesh_nodes": 1347,
+        "triangles": 91171,
+        "materials": 31,
+        "roof_mesh_nodes": 150,
+        "world_min": [
+          110.0,
+          -261.6,
+          -0.015
+        ],
+        "world_max": [
+          180.18,
+          -205.0,
+          22.436
+        ],
+        "max_bounds_delta_m": 0.0
+      },
+      "mesh_comparison": {
+        "sha256": "a3bd869e00e6eec44d7707b94be5ad0bceb16bc416c5c99f1feb4a8097daa9dc",
+        "meshes": 1347,
+        "source_vertices": 58261,
+        "glb_vertices": 130648,
+        "triangles": 91171,
+        "source_to_glb_max_mm": 0.0023842,
+        "glb_to_source_max_mm": 0.0023842,
+        "peak_object": "Bistro | rim.006"
+      },
+      "blender_reimport": {
+        "error_mm": 0.0061,
+        "meshes": 1347,
+        "faces": 91171,
+        "tri_dif": 0
+      }
+    },
+    "tide-sorbet-arcade": {
+      "id": "tide-sorbet-arcade",
+      "title": "海盐冰铺",
+      "zone": "water-harbor",
+      "kind": "service",
+      "anchor_blender_m": [
+        406.0,
+        -317.0,
+        0.0
+      ],
+      "before_triangles": 18236,
+      "before_roofs": 0,
+      "member_objects": 330,
+      "triangles": 60284,
+      "roof_objects": 3,
+      "geometry": 330,
+      "world_bounds_blender_m": [
+        [
+          379.5,
+          -332.5,
+          0.0
+        ],
+        [
+          432.5,
+          -284.0,
+          12.5957
+        ]
+      ],
+      "fingerprint": "0d9175603b5d0523b0cc039008b61d1e03e750ee0dacb6a8599422a4ff411d72",
+      "keyframes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "door": null,
+      "stairs": null,
+      "walk_samples": null,
+      "roof_hit_then_open": 27,
+      "glb": {
+        "file": "tide-sorbet-arcade.glb",
+        "bytes": 4470356,
+        "local_root_max_error_m": 0.0,
+        "pose_signature": {
+          "named_nodes_sha256": "a6a518dc1993d3c6da0dfc981b0c984657dc73e6e091c25350b32a2772820bbd",
+          "signed_extrema_m": [
+            [
+              137.28959,
+              -104.22241,
+              -0.49214,
+              139.70072,
+              -102.01507,
+              0.24403
+            ],
+            [
+              260.7584,
+              -207.0746,
+              0.10703,
+              257.21868,
+              -209.19865,
+              0.69917
+            ],
+            [
+              -35.6574,
+              28.54385,
+              -2.98892,
+              -35.75725,
+              27.60835,
+              -1.08093
+            ],
+            [
+              -79.60771,
+              57.4415,
+              0.79595,
+              -79.29171,
+              56.36874,
+              0.17506
+            ],
+            [
+              -507.89303,
+              408.68001,
+              -1.62317,
+              -516.40998,
+              401.52229,
+              -3.80526
+            ],
+            [
+              88.94935,
+              -73.53588,
+              -0.14302,
+              89.11081,
+              -71.86278,
+              2.28847
+            ]
+          ]
+        },
+        "motion": {
+          "clips": 0,
+          "channels": 0,
+          "validated_motion": false,
+          "issues": []
+        },
+        "textures": {
+          "materials": 13,
+          "embedded_images": 39,
+          "unique_images": 39,
+          "complete_pbr_sets": [
+            "brass",
+            "copper",
+            "cream",
+            "darkwood",
+            "grass_dark",
+            "ivory",
+            "jade",
+            "lightwood",
+            "limestone",
+            "sandstone",
+            "stone",
+            "terra",
+            "wood"
+          ],
+          "incomplete_pbr_sets": [],
+          "png_dimensions": [
+            [
+              160,
+              160
+            ]
+          ],
+          "textured_primitives": 252,
+          "review_objects": []
+        },
+        "color_drift": [],
+        "sha256": "8b84c33472e2da7e6aca7099c7af619162f0031eaafbf88a4fc588b7cd6e806a",
+        "mesh_nodes": 330,
+        "triangles": 60284,
+        "materials": 34,
+        "roof_mesh_nodes": 3,
+        "world_min": [
+          379.5,
+          -332.5,
+          0.0
+        ],
+        "world_max": [
+          432.5,
+          -284.0,
+          12.596
+        ],
+        "max_bounds_delta_m": 0.0003
+      },
+      "mesh_comparison": {
+        "sha256": "8b84c33472e2da7e6aca7099c7af619162f0031eaafbf88a4fc588b7cd6e806a",
+        "meshes": 330,
+        "source_vertices": 35345,
+        "glb_vertices": 103782,
+        "triangles": 60284,
+        "source_to_glb_max_mm": 0.0005229,
+        "glb_to_source_max_mm": 0.0005229,
+        "peak_object": "Sorbet | handpainted sign.002"
+      },
+      "blender_reimport": {
+        "error_mm": 0.00069,
+        "meshes": 330,
+        "faces": 60284,
+        "tri_dif": 0
+      }
+    },
+    "travellers-curios": {
+      "id": "travellers-curios",
+      "title": "星羽纪念品铺",
+      "zone": "wonder-gardens",
+      "kind": "service",
+      "anchor_blender_m": [
+        -297.0,
+        111.0,
+        0.0
+      ],
+      "before_triangles": 13226,
+      "before_roofs": 0,
+      "member_objects": 65,
+      "triangles": 19402,
+      "roof_objects": 1,
+      "geometry": 65,
+      "world_bounds_blender_m": [
+        [
+          -311.0,
+          89.5,
+          0.0005
+        ],
+        [
+          -270.0,
+          132.5,
+          18.3729
+        ]
+      ],
+      "fingerprint": "9b6d728e49098022803beb5eb4681ef4111f69affe22e9439b0c26bcca0dbdad",
+      "keyframes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "door": {
+        "entry": [
+          -291.55,
+          111.0,
+          0.39
+        ],
+        "depth": 5.0,
+        "width": 2.4,
+        "tests": 9,
+        "failed": []
+      },
+      "stairs": null,
+      "walk_samples": null,
+      "roof_hit_then_open": 6,
+      "glb": {
+        "file": "travellers-curios.glb",
+        "bytes": 1960684,
+        "local_root_max_error_m": 0.0,
+        "pose_signature": {
+          "named_nodes_sha256": "36e371777e7d902db7a2a61257e803529e67f3d9f6f41ebf8d7f92bbea9cae34",
+          "signed_extrema_m": [
+            [
+              -333.17001,
+              117.62161,
+              2.97348,
+              -336.71777,
+              118.66815,
+              1.11757
+            ],
+            [
+              -103.83465,
+              39.43275,
+              0.29409,
+              -101.47012,
+              44.57917,
+              0.16325
+            ],
+            [
+              -33.16922,
+              4.05151,
+              -1.85072,
+              -35.47003,
+              4.50182,
+              -3.07207
+            ],
+            [
+              -109.48622,
+              33.17663,
+              -0.92269,
+              -107.97528,
+              33.35549,
+              -5.84787
+            ],
+            [
+              401.92337,
+              -137.38157,
+              -0.3881,
+              399.25689,
+              -147.09209,
+              -3.0966
+            ],
+            [
+              -394.79814,
+              152.29341,
+              1.70771,
+              -399.21455,
+              148.73492,
+              2.6115
+            ]
+          ]
+        },
+        "motion": {
+          "clips": 0,
+          "channels": 0,
+          "validated_motion": false,
+          "issues": []
+        },
+        "textures": {
+          "materials": 10,
+          "embedded_images": 30,
+          "unique_images": 30,
+          "complete_pbr_sets": [
+            "brass",
+            "cream",
+            "darkwood",
+            "grass_dark",
+            "ivory",
+            "jade",
+            "limestone",
+            "sandstone",
+            "stone",
+            "wood"
+          ],
+          "incomplete_pbr_sets": [],
+          "png_dimensions": [
+            [
+              160,
+              160
+            ]
+          ],
+          "textured_primitives": 47,
+          "review_objects": []
+        },
+        "color_drift": [],
+        "sha256": "b4add4ecfa63fe72ec9c1edc6f2c336ee3992535e60127ffcbb30e27744ebb5d",
+        "mesh_nodes": 65,
+        "triangles": 19402,
+        "materials": 30,
+        "roof_mesh_nodes": 1,
+        "world_min": [
+          -311.0,
+          89.5,
+          0.001
+        ],
+        "world_max": [
+          -270.0,
+          132.5,
+          18.373
+        ],
+        "max_bounds_delta_m": 0.0005
+      },
+      "mesh_comparison": {
+        "sha256": "b4add4ecfa63fe72ec9c1edc6f2c336ee3992535e60127ffcbb30e27744ebb5d",
+        "meshes": 65,
+        "source_vertices": 11420,
+        "glb_vertices": 30980,
+        "triangles": 19402,
+        "source_to_glb_max_mm": 0.0018382,
+        "glb_to_source_max_mm": 0.0018382,
+        "peak_object": "ROOF_Night compass • crystal lantern"
+      },
+      "blender_reimport": {
+        "error_mm": 0.02808,
+        "meshes": 65,
+        "faces": 19402,
+        "tri_dif": 0
+      }
+    },
+    "west-welcome-house": {
+      "id": "west-welcome-house",
+      "title": "西庭游客服务所",
+      "zone": "central-spine",
+      "kind": "service",
+      "anchor_blender_m": [
+        -50.0,
+        -288.0,
+        0.0
+      ],
+      "before_triangles": 20260,
+      "before_roofs": 10,
+      "member_objects": 54,
+      "triangles": 85036,
+      "roof_objects": 9,
+      "geometry": 54,
+      "world_bounds_blender_m": [
+        [
+          -73.128,
+          -306.1492,
+          0.037
+        ],
+        [
+          -26.8625,
+          -270.6692,
+          20.125
+        ]
+      ],
+      "fingerprint": "4fb66cbde1524b06517fe9f7652063895efe696d936efb654a4a26238cf06f37",
+      "keyframes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "door": {
+        "entry": [
+          -50.0,
+          -298.0,
+          0.497
+        ],
+        "depth": 5.0,
+        "width": 2.4,
+        "tests": 9,
+        "failed": []
+      },
+      "stairs": null,
+      "walk_samples": null,
+      "roof_hit_then_open": 9,
+      "glb": {
+        "file": "west-welcome-house.glb",
+        "bytes": 4767080,
+        "local_root_max_error_m": 0.0,
+        "pose_signature": {
+          "named_nodes_sha256": "0ae1ea6801cbc90094dd742ae67acbd05401427591391dc002289c821f084992",
+          "signed_extrema_m": [
+            [
+              -55.80486,
+              -251.2945,
+              -2.64137,
+              -17.58237,
+              -221.70104,
+              4.18437
+            ],
+            [
+              41.55068,
+              248.43989,
+              -4.77893,
+              17.8932,
+              230.1016,
+              -11.99848
+            ],
+            [
+              25.99101,
+              171.75738,
+              0.55005,
+              13.10998,
+              169.03027,
+              0.52977
+            ],
+            [
+              47.05844,
+              237.3409,
+              1.87344,
+              41.04202,
+              233.24794,
+              2.64004
+            ],
+            [
+              16.08602,
+              158.05017,
+              -3.70764,
+              30.99176,
+              184.32123,
+              -0.13924
+            ],
+            [
+              95.27237,
+              404.46614,
+              1.39512,
+              39.97789,
+              398.43449,
+              -4.24123
+            ]
+          ]
+        },
+        "motion": {
+          "clips": 0,
+          "channels": 0,
+          "validated_motion": false,
+          "issues": []
+        },
+        "textures": {
+          "materials": 11,
+          "embedded_images": 33,
+          "unique_images": 33,
+          "complete_pbr_sets": [
+            "brass",
+            "copper",
+            "cream",
+            "darkwood",
+            "ivory",
+            "jade",
+            "lightwood",
+            "limestone",
+            "sandstone",
+            "stone",
+            "wood"
+          ],
+          "incomplete_pbr_sets": [],
+          "png_dimensions": [
+            [
+              160,
+              160
+            ]
+          ],
+          "textured_primitives": 25,
+          "review_objects": []
+        },
+        "color_drift": [],
+        "sha256": "a27fa6e0e7e6e30a64d2909f248f41627f4ad04fbf1ebac88ad6cb460bdd6f48",
+        "mesh_nodes": 54,
+        "triangles": 85036,
+        "materials": 30,
+        "roof_mesh_nodes": 9,
+        "world_min": [
+          -73.128,
+          -306.149,
+          0.037
+        ],
+        "world_max": [
+          -26.862,
+          -270.669,
+          20.125
+        ],
+        "max_bounds_delta_m": 0.0005
+      },
+      "mesh_comparison": {
+        "sha256": "a27fa6e0e7e6e30a64d2909f248f41627f4ad04fbf1ebac88ad6cb460bdd6f48",
+        "meshes": 54,
+        "source_vertices": 48066,
+        "glb_vertices": 107991,
+        "triangles": 85036,
+        "source_to_glb_max_mm": 6.77e-05,
+        "glb_to_source_max_mm": 6.77e-05,
+        "peak_object": "Enamel lettering / VISITOR CENTRE"
+      },
+      "blender_reimport": {
+        "error_mm": 0.03268,
+        "meshes": 54,
+        "faces": 85036,
+        "tri_dif": 0
+      }
+    },
+    "wisp-diorama": {
+      "id": "wisp-diorama",
+      "title": "掌心群山 · 微缩列车大展厅",
+      "zone": "west-north",
+      "kind": "experience",
+      "anchor_blender_m": [
+        -605.0,
+        293.0,
+        0.0
+      ],
+      "before_triangles": 67360,
+      "before_roofs": 10,
+      "member_objects": 110,
+      "triangles": 63200,
+      "roof_objects": 14,
+      "geometry": 101,
+      "world_bounds_blender_m": [
+        [
+          -642.5751,
+          256.9947,
+          0.008
+        ],
+        [
+          -567.4249,
+          323.7917,
+          24.4318
+        ]
+      ],
+      "fingerprint": "2cea057369cf8a69456b23d8c0515047bc0e481dc04deb2034cf82315ac93e41",
+      "keyframes_sha256": "dadef0425343e54328d44dc7fc754188e6eb5f9a82d59415a52eb1a3473ffa82",
+      "door": {
+        "entry": [
+          -608.6576904508844,
+          269.2803604461301,
+          0.3
+        ],
+        "depth": 5.0,
+        "width": 2.4,
+        "tests": 9,
+        "failed": []
+      },
+      "stairs": null,
+      "walk_samples": null,
+      "roof_hit_then_open": 9,
+      "glb": {
+        "file": "wisp-diorama.glb",
+        "bytes": 3933124,
+        "local_root_max_error_m": 0.0,
+        "pose_signature": {
+          "named_nodes_sha256": "2f4e98a93baea836468582964c4799dde3f63b3ae44fb64fca0b0727479deb8d",
+          "signed_extrema_m": [
+            [
+              -196.8546,
+              74.82002,
+              8.3348,
+              -149.94427,
+              75.57811,
+              14.91643
+            ],
+            [
+              -563.56139,
+              259.52531,
+              3.58537,
+              -522.03025,
+              282.09497,
+              12.34542
+            ],
+            [
+              -311.45826,
+              118.4003,
+              4.63623,
+              -289.61023,
+              142.70667,
+              15.40519
+            ],
+            [
+              50.88091,
+              -34.09829,
+              4.44313,
+              82.0646,
+              -13.35464,
+              8.9258
+            ],
+            [
+              -295.37215,
+              150.79275,
+              2.12992,
+              -300.31276,
+              129.52537,
+              -1.152
+            ],
+            [
+              48.47151,
+              -22.79681,
+              -2.75679,
+              62.78183,
+              -11.43644,
+              -9.04784
+            ]
+          ]
+        },
+        "motion": {
+          "clips": 1,
+          "channels": 1,
+          "keyed_nodes": 1,
+          "time_range_s": [
+            0.0,
+            20.0
+          ],
+          "validated_motion": true,
+          "mesh_witnesses": 8,
+          "moving_witnesses": 8,
+          "samples": 96,
+          "max_support_delta_m": 0.0005,
+          "worst_at": [
+            "WN_ModelTrain | wn_cranberry",
+            1
+          ],
+          "missing_witnesses": [],
+          "issues": []
+        },
+        "textures": {
+          "materials": 14,
+          "embedded_images": 42,
+          "unique_images": 42,
+          "complete_pbr_sets": [
+            "brass",
+            "copper",
+            "cream",
+            "darkwood",
+            "grass",
+            "grass_dark",
+            "ivory",
+            "jade",
+            "lightwood",
+            "limestone",
+            "sandstone",
+            "terra",
+            "water",
+            "wood"
+          ],
+          "incomplete_pbr_sets": [],
+          "png_dimensions": [
+            [
+              160,
+              160
+            ]
+          ],
+          "textured_primitives": 43,
+          "review_objects": []
+        },
+        "color_drift": [],
+        "sha256": "207d466769aa5d4b9dac9e131a8c0563da5e4d26f00b139006f02824a6fef01c",
+        "mesh_nodes": 101,
+        "triangles": 63200,
+        "materials": 34,
+        "roof_mesh_nodes": 14,
+        "world_min": [
+          -642.575,
+          256.995,
+          0.008
+        ],
+        "world_max": [
+          -567.425,
+          323.792,
+          24.432
+        ],
+        "max_bounds_delta_m": 0.0003
+      },
+      "mesh_comparison": {
+        "sha256": "207d466769aa5d4b9dac9e131a8c0563da5e4d26f00b139006f02824a6fef01c",
+        "meshes": 101,
+        "source_vertices": 37839,
+        "glb_vertices": 84011,
+        "triangles": 63200,
+        "source_to_glb_max_mm": 0.0064313,
+        "glb_to_source_max_mm": 0.0064313,
+        "peak_object": "II | Topographic hall | V-truss curtain wall | cream.003"
+      },
+      "blender_reimport": {
+        "error_mm": 0.04464,
+        "meshes": 101,
+        "faces": 63200,
+        "tri_dif": 0
+      }
+    },
+    "wisp-kiln": {
+      "id": "wisp-kiln",
+      "title": "融霞作坊 · 玻璃吹制馆",
+      "zone": "west-north",
+      "kind": "experience",
+      "anchor_blender_m": [
+        -574.0,
+        217.0,
+        0.0
+      ],
+      "before_triangles": 101011,
+      "before_roofs": 13,
+      "member_objects": 120,
+      "triangles": 114614,
+      "roof_objects": 18,
+      "geometry": 114,
+      "world_bounds_blender_m": [
+        [
+          -599.2196,
+          186.9128,
+          0.008
+        ],
+        [
+          -548.734,
+          239.8351,
+          29.441
+        ]
+      ],
+      "fingerprint": "9a50579acdd9a81846231b0782f8bd4fe790060a9442e688afd8b40b8dedc5b0",
+      "keyframes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "door": {
+        "entry": [
+          -570.9724597622827,
+          199.2564377841144,
+          0.3
+        ],
+        "depth": 5.0,
+        "width": 2.4,
+        "tests": 9,
+        "failed": []
+      },
+      "stairs": null,
+      "walk_samples": null,
+      "roof_hit_then_open": 9,
+      "glb": {
+        "file": "wisp-kiln.glb",
+        "bytes": 6071636,
+        "local_root_max_error_m": 0.0,
+        "pose_signature": {
+          "named_nodes_sha256": "706d8dd091130cc8ed8ae2bcab4d3e8a0a129432b5ca6cf5270700e52333a46e",
+          "signed_extrema_m": [
+            [
+              -10.3834,
+              -8.55222,
+              -3.19047,
+              -3.10557,
+              -2.39612,
+              -0.83632
+            ],
+            [
+              -1198.52557,
+              436.48635,
+              11.69062,
+              -1144.3393,
+              470.28759,
+              32.62064
+            ],
+            [
+              -103.20995,
+              36.77843,
+              5.6479,
+              -96.65399,
+              27.32556,
+              3.65995
+            ],
+            [
+              -995.1363,
+              341.89006,
+              0.863,
+              -957.2211,
+              383.2579,
+              10.35591
+            ],
+            [
+              -216.1594,
+              61.8463,
+              4.22129,
+              -203.03764,
+              87.49674,
+              10.95668
+            ],
+            [
+              897.60986,
+              -305.7899,
+              -12.04133,
+              847.54812,
+              -331.95279,
+              -15.62106
+            ]
+          ]
+        },
+        "motion": {
+          "clips": 0,
+          "channels": 0,
+          "validated_motion": false,
+          "issues": []
+        },
+        "textures": {
+          "materials": 12,
+          "embedded_images": 36,
+          "unique_images": 36,
+          "complete_pbr_sets": [
+            "brass",
+            "copper",
+            "cream",
+            "darkwood",
+            "grass_dark",
+            "jade",
+            "lightwood",
+            "limestone",
+            "sandstone",
+            "stone",
+            "terra",
+            "wood"
+          ],
+          "incomplete_pbr_sets": [],
+          "png_dimensions": [
+            [
+              160,
+              160
+            ]
+          ],
+          "textured_primitives": 56,
+          "review_objects": []
+        },
+        "color_drift": [],
+        "sha256": "93b96d308bf7ed450d34227a8da7fd1b3f3a26fbb42db08df3c7392ce1064830",
+        "mesh_nodes": 114,
+        "triangles": 114614,
+        "materials": 28,
+        "roof_mesh_nodes": 18,
+        "world_min": [
+          -599.22,
+          186.913,
+          0.008
+        ],
+        "world_max": [
+          -548.734,
+          239.835,
+          29.441
+        ],
+        "max_bounds_delta_m": 0.0004
+      },
+      "mesh_comparison": {
+        "sha256": "93b96d308bf7ed450d34227a8da7fd1b3f3a26fbb42db08df3c7392ce1064830",
+        "meshes": 114,
+        "source_vertices": 64494,
+        "glb_vertices": 161301,
+        "triangles": 114614,
+        "source_to_glb_max_mm": 0.0053544,
+        "glb_to_source_max_mm": 0.0053544,
+        "peak_object": "II | Annealing shop | kiln portals | copper.003"
+      },
+      "blender_reimport": {
+        "error_mm": 0.04858,
+        "meshes": 114,
+        "faces": 114614,
+        "tri_dif": 0
+      }
+    },
+    "wisp-post": {
+      "id": "wisp-post",
+      "title": "风笺驿 · 气动邮局",
+      "zone": "west-north",
+      "kind": "service",
+      "anchor_blender_m": [
+        -580.0,
+        128.0,
+        0.0
+      ],
+      "before_triangles": 58207,
+      "before_roofs": 37,
+      "member_objects": 217,
+      "triangles": 72034,
+      "roof_objects": 43,
+      "geometry": 209,
+      "world_bounds_blender_m": [
+        [
+          -600.323,
+          102.8089,
+          0.0
+        ],
+        [
+          -559.677,
+          145.632,
+          31.172
+        ]
+      ],
+      "fingerprint": "8353744d5b305c1a05cb6af8df92d3ba73f1b8c4444ff9f58c2d2048c3c7132a",
+      "keyframes_sha256": "9187806bbfbe0ac44bffb41824c8c59155d29952780c6ba0ff0c53baf6c23768",
+      "door": {
+        "entry": [
+          -583.0522381137636,
+          115.36339276162747,
+          0.3
+        ],
+        "depth": 5.0,
+        "width": 2.4,
+        "tests": 9,
+        "failed": []
+      },
+      "stairs": null,
+      "walk_samples": null,
+      "roof_hit_then_open": 9,
+      "glb": {
+        "file": "wisp-post.glb",
+        "bytes": 4434152,
+        "local_root_max_error_m": 0.0,
+        "pose_signature": {
+          "named_nodes_sha256": "7362463e0e6233191a9b171cba0c375130103485f9e8667969902becb2324462",
+          "signed_extrema_m": [
+            [
+              1090.92689,
+              -232.29798,
+              -12.29755,
+              1074.48808,
+              -223.23933,
+              -20.36176
+            ],
+            [
+              -462.13617,
+              90.68088,
+              4.16226,
+              -447.0767,
+              77.13591,
+              4.00883
+            ],
+            [
+              598.9184,
+              -125.05913,
+              -11.377,
+              591.26394,
+              -129.37117,
+              -15.13288
+            ],
+            [
+              117.83061,
+              -23.1274,
+              -0.08005,
+              118.35993,
+              -21.09349,
+              -2.06419
+            ],
+            [
+              -363.6753,
+              71.7521,
+              6.49764,
+              -354.19463,
+              82.93021,
+              8.1952
+            ],
+            [
+              -41.67156,
+              7.47602,
+              9.9007,
+              -40.89838,
+              18.76001,
+              13.71628
+            ]
+          ]
+        },
+        "motion": {
+          "clips": 1,
+          "channels": 1,
+          "keyed_nodes": 1,
+          "time_range_s": [
+            0.0,
+            20.0
+          ],
+          "validated_motion": true,
+          "mesh_witnesses": 3,
+          "moving_witnesses": 3,
+          "samples": 36,
+          "max_support_delta_m": 0.000499,
+          "worst_at": [
+            "WN_PostCarrier | cream",
+            457
+          ],
+          "missing_witnesses": [],
+          "issues": []
+        },
+        "textures": {
+          "materials": 13,
+          "embedded_images": 39,
+          "unique_images": 39,
+          "complete_pbr_sets": [
+            "brass",
+            "copper",
+            "cream",
+            "darkwood",
+            "grass_dark",
+            "ivory",
+            "jade",
+            "lightwood",
+            "limestone",
+            "sandstone",
+            "stone",
+            "terra",
+            "wood"
+          ],
+          "incomplete_pbr_sets": [],
+          "png_dimensions": [
+            [
+              160,
+              160
+            ]
+          ],
+          "textured_primitives": 129,
+          "review_objects": []
+        },
+        "color_drift": [],
+        "sha256": "84f17f0fbd1754ce44dccd13e4bd3e2d0f390a53bb92eb07398d66b77678c18f",
+        "mesh_nodes": 209,
+        "triangles": 72034,
+        "materials": 29,
+        "roof_mesh_nodes": 43,
+        "world_min": [
+          -600.323,
+          102.809,
+          0.0
+        ],
+        "world_max": [
+          -559.677,
+          145.632,
+          31.172
+        ],
+        "max_bounds_delta_m": 0.0001
+      },
+      "mesh_comparison": {
+        "sha256": "84f17f0fbd1754ce44dccd13e4bd3e2d0f390a53bb92eb07398d66b77678c18f",
+        "meshes": 209,
+        "source_vertices": 42624,
+        "glb_vertices": 95287,
+        "triangles": 72034,
+        "source_to_glb_max_mm": 0.0008735,
+        "glb_to_source_max_mm": 0.0008735,
+        "peak_object": "II | Postal house | brick arches | ivory.003"
+      },
+      "blender_reimport": {
+        "error_mm": 0.04871,
+        "meshes": 209,
+        "faces": 72034,
+        "tri_dif": 0
+      }
+    },
+    "lucent-ocean": {
+      "id": "lucent-ocean",
+      "title": "鲸歌海洋馆",
+      "zone": "indoor-quarter",
+      "kind": "building",
+      "anchor_blender_m": [
+        -165.0,
+        -112.0,
+        0.0
+      ],
+      "before_triangles": 108527,
+      "before_roofs": 2,
+      "member_objects": 45,
+      "triangles": 131133,
+      "roof_objects": 2,
+      "geometry": 41,
+      "world_bounds_blender_m": [
+        [
+          -208.3089,
+          -153.11,
+          0.0
+        ],
+        [
+          -121.1789,
+          -74.921,
+          38.4682
+        ]
+      ],
+      "fingerprint": "2c843bfe03d01cb1a0465a315484ce8cf1c8e761c4ddc4cff59a9eb703cd48ae",
+      "keyframes_sha256": "cdb68d73f18ba02d9a42ab7b5dec1d0c4c5ca1e6b37d204f4b1d5f749d5ca20d",
+      "door": {
+        "entry": [
+          -165.0,
+          -146.0,
+          0.17
+        ],
+        "depth": 5.0,
+        "width": 2.4,
+        "tests": 9,
+        "failed": []
+      },
+      "stairs": null,
+      "walk_samples": null,
+      "roof_hit_then_open": 9,
+      "glb": {
+        "file": "lucent-ocean.glb",
+        "bytes": 9941020,
+        "local_root_max_error_m": 0.0,
+        "pose_signature": {
+          "named_nodes_sha256": "5e69481c452816d14dd104f67f5541e7e5f02d5d8b774cfc1597ff98857bda4d",
+          "signed_extrema_m": [
+            [
+              -243.2226,
+              -173.46537,
+              8.88448,
+              -220.95355,
+              -154.30745,
+              17.32105
+            ],
+            [
+              202.14398,
+              138.66371,
+              -10.78808,
+              154.61489,
+              109.54928,
+              -21.55391
+            ],
+            [
+              88.6951,
+              40.41615,
+              -4.40472,
+              80.61406,
+              50.68379,
+              -10.16821
+            ],
+            [
+              -76.76255,
+              -58.43671,
+              6.81701,
+              -53.08212,
+              -23.23399,
+              11.24429
+            ],
+            [
+              354.86679,
+              280.44796,
+              -3.80805,
+              303.36939,
+              241.65593,
+              -10.60433
+            ],
+            [
+              22.4598,
+              -6.12028,
+              3.39097,
+              40.91878,
+              -22.27723,
+              6.28548
+            ]
+          ]
+        },
+        "motion": {
+          "clips": 1,
+          "channels": 22,
+          "keyed_nodes": 17,
+          "time_range_s": [
+            0.0,
+            20.0
+          ],
+          "validated_motion": true,
+          "mesh_witnesses": 12,
+          "moving_witnesses": 12,
+          "samples": 144,
+          "max_support_delta_m": 0.000504,
+          "worst_at": [
+            "Shoal | reef drifters W06",
+            61
+          ],
+          "missing_witnesses": [],
+          "issues": []
+        },
+        "textures": {
+          "materials": 9,
+          "embedded_images": 27,
+          "unique_images": 27,
+          "complete_pbr_sets": [
+            "brass",
+            "copper",
+            "cream",
+            "darkwood",
+            "ivory",
+            "lightwood",
+            "limestone",
+            "stone",
+            "wood"
+          ],
+          "incomplete_pbr_sets": [],
+          "png_dimensions": [
+            [
+              160,
+              160
+            ]
+          ],
+          "textured_primitives": 57,
+          "review_objects": []
+        },
+        "color_drift": [],
+        "sha256": "756ae0f2ad4f743f5aa1d5a50273e2abc9a455025a9b3cd1e8727917a6f14d60",
+        "mesh_nodes": 41,
+        "triangles": 131133,
+        "materials": 50,
+        "roof_mesh_nodes": 2,
+        "world_min": [
+          -208.309,
+          -153.11,
+          0.0
+        ],
+        "world_max": [
+          -121.179,
+          -74.921,
+          38.468
+        ],
+        "max_bounds_delta_m": 0.0002
+      },
+      "mesh_comparison": {
+        "sha256": "756ae0f2ad4f743f5aa1d5a50273e2abc9a455025a9b3cd1e8727917a6f14d60",
+        "meshes": 41,
+        "source_vertices": 82383,
+        "glb_vertices": 263193,
+        "triangles": 131133,
+        "source_to_glb_max_mm": 0.0005406,
+        "glb_to_source_max_mm": 0.0005406,
+        "peak_object": "Shoal | blue manta, seven gill ridges and trailing tail"
+      },
+      "blender_reimport": {
+        "error_mm": 0.02075,
+        "meshes": 41,
+        "faces": 131133,
+        "tri_dif": 0
+      }
+    }
+  },
+  "limits": "本次为三维美术资产和定点采样复核，不认证道路全域、动态全帧无碰撞、结构、消防、机械或现实运营。"
+}

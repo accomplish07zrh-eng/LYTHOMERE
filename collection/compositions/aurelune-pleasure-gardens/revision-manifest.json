@@ -1,0 +1,169 @@
+{
+  "base_sha256": "a6e953ad64bf5107249923cd206df1cd089f920c175afdfb9eca049aa51b1ab9",
+  "modules": {
+    "revision_variants_misty_street": "fbaff20bb782731b12c814eefc08095796c04b80caef17e35e1c87f03238d629",
+    "revision_variants_central": "4ee89175e5b6b71ee84407308dae5fc4969ece0bbdac6d249a0ecb09e15fc8ec",
+    "revision_variants_fantasy": "b0599bc1dc31b00c0d37e5967fdf4d395c53a4479df7937f1d7f460eeef8b7ce",
+    "revision_variants_interiors": "2415a20ced6fd4efae026492aa170ac0985e5beaaa28a6066dfc11b1033dc055",
+    "revision_variants_thrills": "4df610729797170eb2c941d7e72fdf659ec8773873c67e22f825e0d9d0b12bbb",
+    "revision_variants_water": "2847671fdd64451276b1bba21a20d34d7be5d64bce74fe328d11dcd56fca73ef"
+  },
+  "changed_collections": [
+    {
+      "id": "almond-kitchen",
+      "before_objects": 64,
+      "after_objects": 65
+    },
+    {
+      "id": "alpine-court",
+      "before_objects": 212,
+      "after_objects": 153
+    },
+    {
+      "id": "cloud-costume-studio",
+      "before_objects": 6,
+      "after_objects": 7
+    },
+    {
+      "id": "cloud-foundry",
+      "before_objects": 157,
+      "after_objects": 161
+    },
+    {
+      "id": "cloud-ink-station",
+      "before_objects": 6,
+      "after_objects": 7
+    },
+    {
+      "id": "cloud-orison",
+      "before_objects": 239,
+      "after_objects": 227
+    },
+    {
+      "id": "cloud-rime",
+      "before_objects": 121,
+      "after_objects": 116
+    },
+    {
+      "id": "cloud-spectrum",
+      "before_objects": 141,
+      "after_objects": 160
+    },
+    {
+      "id": "cloud-swallow",
+      "before_objects": 79,
+      "after_objects": 90
+    },
+    {
+      "id": "cloud-wood-toys",
+      "before_objects": 6,
+      "after_objects": 7
+    },
+    {
+      "id": "flor-essence",
+      "before_objects": 104,
+      "after_objects": 105
+    },
+    {
+      "id": "flor-morpho",
+      "before_objects": 216,
+      "after_objects": 213
+    },
+    {
+      "id": "flor-post",
+      "before_objects": 101,
+      "after_objects": 99
+    },
+    {
+      "id": "lucent-arcade",
+      "before_objects": 41,
+      "after_objects": 41
+    },
+    {
+      "id": "lucent-curio",
+      "before_objects": 19,
+      "after_objects": 20
+    },
+    {
+      "id": "lucent-ocean",
+      "before_objects": 44,
+      "after_objects": 45
+    },
+    {
+      "id": "lucent-opera",
+      "before_objects": 80,
+      "after_objects": 79
+    },
+    {
+      "id": "mist-oven",
+      "before_objects": 44,
+      "after_objects": 69
+    },
+    {
+      "id": "mist-paper",
+      "before_objects": 46,
+      "after_objects": 151
+    },
+    {
+      "id": "mist-rail",
+      "before_objects": 44,
+      "after_objects": 85
+    },
+    {
+      "id": "mist-tea",
+      "before_objects": 46,
+      "after_objects": 168
+    },
+    {
+      "id": "ridge-aid",
+      "before_objects": 76,
+      "after_objects": 78
+    },
+    {
+      "id": "rosewater-patisserie",
+      "before_objects": 35,
+      "after_objects": 41
+    },
+    {
+      "id": "social-teahouse",
+      "before_objects": 34,
+      "after_objects": 33
+    },
+    {
+      "id": "tide-glass-bistro",
+      "before_objects": 1376,
+      "after_objects": 1349
+    },
+    {
+      "id": "tide-sorbet-arcade",
+      "before_objects": 378,
+      "after_objects": 330
+    },
+    {
+      "id": "travellers-curios",
+      "before_objects": 64,
+      "after_objects": 65
+    },
+    {
+      "id": "west-welcome-house",
+      "before_objects": 46,
+      "after_objects": 54
+    },
+    {
+      "id": "wisp-diorama",
+      "before_objects": 126,
+      "after_objects": 110
+    },
+    {
+      "id": "wisp-kiln",
+      "before_objects": 120,
+      "after_objects": 120
+    },
+    {
+      "id": "wisp-post",
+      "before_objects": 211,
+      "after_objects": 217
+    }
+  ],
+  "note": "Additive/structural architectural revision; not yet full baseline-equivalent audit."
+}

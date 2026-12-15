@@ -1,0 +1,3042 @@
+[
+  {
+    "id": "almanac-orbit",
+    "file": "assets/almanac-orbit.glb",
+    "objects": 127,
+    "animated": true,
+    "bytes": 2115196,
+    "elapsed_seconds": 4.114
+  },
+  {
+    "id": "almond-kitchen",
+    "file": "assets/almond-kitchen.glb",
+    "objects": 64,
+    "animated": false,
+    "bytes": 1533780,
+    "elapsed_seconds": 1.86,
+    "preexport_reused": true
+  },
+  {
+    "id": "alpine-court",
+    "file": "assets/alpine-court.glb",
+    "objects": 212,
+    "animated": false,
+    "bytes": 3205104,
+    "elapsed_seconds": 2.525,
+    "preexport_reused": true
+  },
+  {
+    "id": "apricot-loggia",
+    "file": "assets/apricot-loggia.glb",
+    "objects": 198,
+    "animated": false,
+    "bytes": 2841108,
+    "elapsed_seconds": 1.997,
+    "preexport_reused": true
+  },
+  {
+    "id": "armillary-fountain",
+    "file": "assets/armillary-fountain.glb",
+    "objects": 19,
+    "animated": false,
+    "bytes": 2352084,
+    "elapsed_seconds": 2.674
+  },
+  {
+    "id": "aurelune-adaptive-garden-groves",
+    "file": "assets/aurelune-adaptive-garden-groves.glb",
+    "objects": 6680,
+    "animated": false,
+    "bytes": 2105012,
+    "elapsed_seconds": 4.029
+  },
+  {
+    "id": "aurelune-canal",
+    "file": "assets/aurelune-canal.glb",
+    "objects": 58,
+    "animated": false,
+    "bytes": 350292,
+    "elapsed_seconds": 1.046
+  },
+  {
+    "id": "aurelune-celestial-wheel",
+    "file": "assets/aurelune-celestial-wheel.glb",
+    "objects": 466,
+    "animated": true,
+    "bytes": 5951216,
+    "elapsed_seconds": 7.523
+  },
+  {
+    "id": "aurelune-connective-promenades",
+    "file": "assets/aurelune-connective-promenades.glb",
+    "objects": 238,
+    "animated": false,
+    "bytes": 3127160,
+    "elapsed_seconds": 2.457
+  },
+  {
+    "id": "aurelune-distant-hills",
+    "file": "assets/aurelune-distant-hills.glb",
+    "objects": 1745,
+    "animated": false,
+    "bytes": 1711472,
+    "elapsed_seconds": 2.903
+  },
+  {
+    "id": "aurelune-east-rail-station",
+    "file": "assets/aurelune-east-rail-station.glb",
+    "objects": 150,
+    "animated": false,
+    "bytes": 2589520,
+    "elapsed_seconds": 2.845
+  },
+  {
+    "id": "aurelune-elevated-railway",
+    "file": "assets/aurelune-elevated-railway.glb",
+    "objects": 1396,
+    "animated": false,
+    "bytes": 10517268,
+    "elapsed_seconds": 3.102
+  },
+  {
+    "id": "aurelune-gardens-and-street-furniture",
+    "file": "assets/aurelune-gardens-and-street-furniture.glb",
+    "objects": 631,
+    "animated": false,
+    "bytes": 1136756,
+    "elapsed_seconds": 1.218
+  },
+  {
+    "id": "aurelune-ground",
+    "file": "assets/aurelune-ground.glb",
+    "objects": 3,
+    "animated": false,
+    "bytes": 405124,
+    "elapsed_seconds": 2.247
+  },
+  {
+    "id": "aurelune-guest-services-kiosk",
+    "file": "assets/aurelune-guest-services-kiosk.glb",
+    "objects": 210,
+    "animated": false,
+    "bytes": 1616428,
+    "elapsed_seconds": 1.873
+  },
+  {
+    "id": "aurelune-lantern-music-court",
+    "file": "assets/aurelune-lantern-music-court.glb",
+    "objects": 110,
+    "animated": false,
+    "bytes": 903964,
+    "elapsed_seconds": 1.573
+  },
+  {
+    "id": "aurelune-meridian-guests",
+    "file": "assets/aurelune-meridian-guests.glb",
+    "objects": 431,
+    "animated": false,
+    "bytes": 837728,
+    "elapsed_seconds": 3.029
+  },
+  {
+    "id": "aurelune-north-rail-station",
+    "file": "assets/aurelune-north-rail-station.glb",
+    "objects": 150,
+    "animated": false,
+    "bytes": 2602792,
+    "elapsed_seconds": 2.066
+  },
+  {
+    "id": "aurelune-north-shore-garden",
+    "file": "assets/aurelune-north-shore-garden.glb",
+    "objects": 447,
+    "animated": false,
+    "bytes": 998708,
+    "elapsed_seconds": 2.075
+  },
+  {
+    "id": "aurelune-north-waiting-garden",
+    "file": "assets/aurelune-north-waiting-garden.glb",
+    "objects": 29,
+    "animated": false,
+    "bytes": 1717252,
+    "elapsed_seconds": 1.653
+  },
+  {
+    "id": "aurelune-open-chess-garden",
+    "file": "assets/aurelune-open-chess-garden.glb",
+    "objects": 145,
+    "animated": false,
+    "bytes": 975080,
+    "elapsed_seconds": 3.038
+  },
+  {
+    "id": "aurelune-pastry-market",
+    "file": "assets/aurelune-pastry-market.glb",
+    "objects": 534,
+    "animated": false,
+    "bytes": 2123812,
+    "elapsed_seconds": 2.567
+  },
+  {
+    "id": "aurelune-perimeter-woodland",
+    "file": "assets/aurelune-perimeter-woodland.glb",
+    "objects": 604,
+    "animated": false,
+    "bytes": 602724,
+    "elapsed_seconds": 1.177
+  },
+  {
+    "id": "aurelune-postcard-workshop",
+    "file": "assets/aurelune-postcard-workshop.glb",
+    "objects": 102,
+    "animated": false,
+    "bytes": 852092,
+    "elapsed_seconds": 1.666
+  },
+  {
+    "id": "aurelune-quiet-family-court",
+    "file": "assets/aurelune-quiet-family-court.glb",
+    "objects": 52,
+    "animated": false,
+    "bytes": 733424,
+    "elapsed_seconds": 1.037
+  },
+  {
+    "id": "aurelune-scenic-train",
+    "file": "assets/aurelune-scenic-train.glb",
+    "objects": 153,
+    "animated": true,
+    "bytes": 1653856,
+    "elapsed_seconds": 2.724
+  },
+  {
+    "id": "aurelune-south-shore-garden",
+    "file": "assets/aurelune-south-shore-garden.glb",
+    "objects": 452,
+    "animated": false,
+    "bytes": 995088,
+    "elapsed_seconds": 1.629
+  },
+  {
+    "id": "aurelune-visitor-silhouettes",
+    "file": "assets/aurelune-visitor-silhouettes.glb",
+    "objects": 1233,
+    "animated": false,
+    "bytes": 1511232,
+    "elapsed_seconds": 2.063
+  },
+  {
+    "id": "aurelune-water-garden-01",
+    "file": "assets/aurelune-water-garden-01.glb",
+    "objects": 15,
+    "animated": false,
+    "bytes": 371752,
+    "elapsed_seconds": 1.043
+  },
+  {
+    "id": "aurelune-water-garden-02",
+    "file": "assets/aurelune-water-garden-02.glb",
+    "objects": 30,
+    "animated": false,
+    "bytes": 414636,
+    "elapsed_seconds": 0.97
+  },
+  {
+    "id": "aurelune-water-garden-03",
+    "file": "assets/aurelune-water-garden-03.glb",
+    "objects": 15,
+    "animated": false,
+    "bytes": 371856,
+    "elapsed_seconds": 0.947
+  },
+  {
+    "id": "aurelune-water-garden-04",
+    "file": "assets/aurelune-water-garden-04.glb",
+    "objects": 15,
+    "animated": false,
+    "bytes": 371824,
+    "elapsed_seconds": 0.992
+  },
+  {
+    "id": "aurelune-water-garden-05",
+    "file": "assets/aurelune-water-garden-05.glb",
+    "objects": 30,
+    "animated": false,
+    "bytes": 414620,
+    "elapsed_seconds": 1.355
+  },
+  {
+    "id": "aurelune-water-garden-06",
+    "file": "assets/aurelune-water-garden-06.glb",
+    "objects": 15,
+    "animated": false,
+    "bytes": 371852,
+    "elapsed_seconds": 0.888
+  },
+  {
+    "id": "aurelune-water-garden-07",
+    "file": "assets/aurelune-water-garden-07.glb",
+    "objects": 15,
+    "animated": false,
+    "bytes": 370940,
+    "elapsed_seconds": 0.893
+  },
+  {
+    "id": "aurelune-water-garden-08",
+    "file": "assets/aurelune-water-garden-08.glb",
+    "objects": 30,
+    "animated": false,
+    "bytes": 413760,
+    "elapsed_seconds": 1.062
+  },
+  {
+    "id": "aurelune-water-garden-09",
+    "file": "assets/aurelune-water-garden-09.glb",
+    "objects": 15,
+    "animated": false,
+    "bytes": 371752,
+    "elapsed_seconds": 0.931
+  },
+  {
+    "id": "aurelune-water-garden-10",
+    "file": "assets/aurelune-water-garden-10.glb",
+    "objects": 15,
+    "animated": false,
+    "bytes": 371536,
+    "elapsed_seconds": 1.067
+  },
+  {
+    "id": "aurelune-water-garden-11",
+    "file": "assets/aurelune-water-garden-11.glb",
+    "objects": 30,
+    "animated": false,
+    "bytes": 414424,
+    "elapsed_seconds": 0.867
+  },
+  {
+    "id": "aurelune-water-garden-12",
+    "file": "assets/aurelune-water-garden-12.glb",
+    "objects": 15,
+    "animated": false,
+    "bytes": 371776,
+    "elapsed_seconds": 0.928
+  },
+  {
+    "id": "aurelune-water-garden-13",
+    "file": "assets/aurelune-water-garden-13.glb",
+    "objects": 15,
+    "animated": false,
+    "bytes": 371828,
+    "elapsed_seconds": 1.106
+  },
+  {
+    "id": "aurelune-water-garden-14",
+    "file": "assets/aurelune-water-garden-14.glb",
+    "objects": 30,
+    "animated": false,
+    "bytes": 414616,
+    "elapsed_seconds": 0.896
+  },
+  {
+    "id": "aurelune-water-garden-15",
+    "file": "assets/aurelune-water-garden-15.glb",
+    "objects": 15,
+    "animated": false,
+    "bytes": 371876,
+    "elapsed_seconds": 0.833
+  },
+  {
+    "id": "aurelune-water-garden-16",
+    "file": "assets/aurelune-water-garden-16.glb",
+    "objects": 15,
+    "animated": false,
+    "bytes": 371740,
+    "elapsed_seconds": 0.951
+  },
+  {
+    "id": "aurelune-water-garden-17",
+    "file": "assets/aurelune-water-garden-17.glb",
+    "objects": 30,
+    "animated": false,
+    "bytes": 414544,
+    "elapsed_seconds": 1.111
+  },
+  {
+    "id": "aurelune-water-garden-18",
+    "file": "assets/aurelune-water-garden-18.glb",
+    "objects": 15,
+    "animated": false,
+    "bytes": 371752,
+    "elapsed_seconds": 0.89
+  },
+  {
+    "id": "aurelune-water-garden-19",
+    "file": "assets/aurelune-water-garden-19.glb",
+    "objects": 15,
+    "animated": false,
+    "bytes": 371752,
+    "elapsed_seconds": 0.865
+  },
+  {
+    "id": "aurelune-water-garden-20",
+    "file": "assets/aurelune-water-garden-20.glb",
+    "objects": 30,
+    "animated": false,
+    "bytes": 414644,
+    "elapsed_seconds": 0.843
+  },
+  {
+    "id": "aurelune-water-garden-21",
+    "file": "assets/aurelune-water-garden-21.glb",
+    "objects": 15,
+    "animated": false,
+    "bytes": 371748,
+    "elapsed_seconds": 0.965
+  },
+  {
+    "id": "aurelune-water-garden-22",
+    "file": "assets/aurelune-water-garden-22.glb",
+    "objects": 15,
+    "animated": false,
+    "bytes": 371696,
+    "elapsed_seconds": 1.061
+  },
+  {
+    "id": "aurelune-water-garden-23",
+    "file": "assets/aurelune-water-garden-23.glb",
+    "objects": 30,
+    "animated": false,
+    "bytes": 414400,
+    "elapsed_seconds": 1.047
+  },
+  {
+    "id": "aurelune-water-garden-24",
+    "file": "assets/aurelune-water-garden-24.glb",
+    "objects": 15,
+    "animated": false,
+    "bytes": 371828,
+    "elapsed_seconds": 0.878
+  },
+  {
+    "id": "aurelune-water-garden-25",
+    "file": "assets/aurelune-water-garden-25.glb",
+    "objects": 15,
+    "animated": false,
+    "bytes": 371856,
+    "elapsed_seconds": 0.917
+  },
+  {
+    "id": "aurelune-water-garden-26",
+    "file": "assets/aurelune-water-garden-26.glb",
+    "objects": 30,
+    "animated": false,
+    "bytes": 414656,
+    "elapsed_seconds": 0.967
+  },
+  {
+    "id": "aurelune-water-garden-27",
+    "file": "assets/aurelune-water-garden-27.glb",
+    "objects": 15,
+    "animated": false,
+    "bytes": 371776,
+    "elapsed_seconds": 0.9
+  },
+  {
+    "id": "aurelune-water-garden-28",
+    "file": "assets/aurelune-water-garden-28.glb",
+    "objects": 15,
+    "animated": false,
+    "bytes": 371788,
+    "elapsed_seconds": 0.842
+  },
+  {
+    "id": "aurelune-water-garden-29",
+    "file": "assets/aurelune-water-garden-29.glb",
+    "objects": 30,
+    "animated": false,
+    "bytes": 414600,
+    "elapsed_seconds": 1.184
+  },
+  {
+    "id": "aurelune-water-garden-30",
+    "file": "assets/aurelune-water-garden-30.glb",
+    "objects": 15,
+    "animated": false,
+    "bytes": 371828,
+    "elapsed_seconds": 0.85
+  },
+  {
+    "id": "aurelune-west-canal",
+    "file": "assets/aurelune-west-canal.glb",
+    "objects": 45,
+    "animated": false,
+    "bytes": 422068,
+    "elapsed_seconds": 0.93
+  },
+  {
+    "id": "azalea-china",
+    "file": "assets/azalea-china.glb",
+    "objects": 41,
+    "animated": true,
+    "bytes": 2656672,
+    "elapsed_seconds": 2.075,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-bell-kiosk",
+    "file": "assets/cloud-bell-kiosk.glb",
+    "objects": 3,
+    "animated": false,
+    "bytes": 699676,
+    "elapsed_seconds": 1.03,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-canopy",
+    "file": "assets/cloud-canopy.glb",
+    "objects": 50,
+    "animated": false,
+    "bytes": 8254432,
+    "elapsed_seconds": 1.498,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-carillon",
+    "file": "assets/cloud-carillon.glb",
+    "objects": 117,
+    "animated": true,
+    "bytes": 2792464,
+    "elapsed_seconds": 3.512,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-costume-studio",
+    "file": "assets/cloud-costume-studio.glb",
+    "objects": 5,
+    "animated": false,
+    "bytes": 1645792,
+    "elapsed_seconds": 1.804,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-echo-court",
+    "file": "assets/cloud-echo-court.glb",
+    "objects": 10,
+    "animated": false,
+    "bytes": 2124688,
+    "elapsed_seconds": 1.813,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-foundry",
+    "file": "assets/cloud-foundry.glb",
+    "objects": 157,
+    "animated": true,
+    "bytes": 3433944,
+    "elapsed_seconds": 4.841,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-heron-gate",
+    "file": "assets/cloud-heron-gate.glb",
+    "objects": 3,
+    "animated": false,
+    "bytes": 2287540,
+    "elapsed_seconds": 0.945,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-highline",
+    "file": "assets/cloud-highline.glb",
+    "objects": 304,
+    "animated": true,
+    "bytes": 4132720,
+    "elapsed_seconds": 6.57,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-ink-station",
+    "file": "assets/cloud-ink-station.glb",
+    "objects": 5,
+    "animated": false,
+    "bytes": 2303444,
+    "elapsed_seconds": 1.119,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-island-adaptive-groves",
+    "file": "assets/cloud-island-adaptive-groves.glb",
+    "objects": 1847,
+    "animated": false,
+    "bytes": 911648,
+    "elapsed_seconds": 1.306
+  },
+  {
+    "id": "cloud-island-central-bridge",
+    "file": "assets/cloud-island-central-bridge.glb",
+    "objects": 227,
+    "animated": false,
+    "bytes": 841332,
+    "elapsed_seconds": 1.034
+  },
+  {
+    "id": "cloud-island-ground",
+    "file": "assets/cloud-island-ground.glb",
+    "objects": 3,
+    "animated": false,
+    "bytes": 335292,
+    "elapsed_seconds": 0.837
+  },
+  {
+    "id": "cloud-island-guests",
+    "file": "assets/cloud-island-guests.glb",
+    "objects": 370,
+    "animated": false,
+    "bytes": 780984,
+    "elapsed_seconds": 1.342
+  },
+  {
+    "id": "cloud-island-north-bridge",
+    "file": "assets/cloud-island-north-bridge.glb",
+    "objects": 235,
+    "animated": false,
+    "bytes": 979104,
+    "elapsed_seconds": 1.207
+  },
+  {
+    "id": "cloud-island-public-paths",
+    "file": "assets/cloud-island-public-paths.glb",
+    "objects": 29,
+    "animated": false,
+    "bytes": 187016,
+    "elapsed_seconds": 0.979
+  },
+  {
+    "id": "cloud-island-rest-north",
+    "file": "assets/cloud-island-rest-north.glb",
+    "objects": 57,
+    "animated": false,
+    "bytes": 861700,
+    "elapsed_seconds": 1.229
+  },
+  {
+    "id": "cloud-island-rest-south",
+    "file": "assets/cloud-island-rest-south.glb",
+    "objects": 55,
+    "animated": false,
+    "bytes": 755904,
+    "elapsed_seconds": 1.267
+  },
+  {
+    "id": "cloud-island-south-bridge",
+    "file": "assets/cloud-island-south-bridge.glb",
+    "objects": 230,
+    "animated": false,
+    "bytes": 932800,
+    "elapsed_seconds": 1.268
+  },
+  {
+    "id": "cloud-island-waterfront-park",
+    "file": "assets/cloud-island-waterfront-park.glb",
+    "objects": 685,
+    "animated": false,
+    "bytes": 1297696,
+    "elapsed_seconds": 1.583
+  },
+  {
+    "id": "cloud-lantern-trails",
+    "file": "assets/cloud-lantern-trails.glb",
+    "objects": 10,
+    "animated": false,
+    "bytes": 7165344,
+    "elapsed_seconds": 1.385,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-makers-hall",
+    "file": "assets/cloud-makers-hall.glb",
+    "objects": 23,
+    "animated": false,
+    "bytes": 5922656,
+    "elapsed_seconds": 2.567,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-mini-armillary",
+    "file": "assets/cloud-mini-armillary.glb",
+    "objects": 8,
+    "animated": false,
+    "bytes": 598944,
+    "elapsed_seconds": 1.379,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-mini-balsa-sail",
+    "file": "assets/cloud-mini-balsa-sail.glb",
+    "objects": 9,
+    "animated": false,
+    "bytes": 480936,
+    "elapsed_seconds": 0.974,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-mini-bench-dial",
+    "file": "assets/cloud-mini-bench-dial.glb",
+    "objects": 11,
+    "animated": false,
+    "bytes": 556752,
+    "elapsed_seconds": 1.067,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-mini-bench-vice",
+    "file": "assets/cloud-mini-bench-vice.glb",
+    "objects": 12,
+    "animated": false,
+    "bytes": 218680,
+    "elapsed_seconds": 1.347,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-mini-brass-telescope",
+    "file": "assets/cloud-mini-brass-telescope.glb",
+    "objects": 11,
+    "animated": false,
+    "bytes": 367292,
+    "elapsed_seconds": 1.762,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-mini-brass-vernier",
+    "file": "assets/cloud-mini-brass-vernier.glb",
+    "objects": 9,
+    "animated": false,
+    "bytes": 261544,
+    "elapsed_seconds": 1.022,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-mini-cabin-pins",
+    "file": "assets/cloud-mini-cabin-pins.glb",
+    "objects": 9,
+    "animated": false,
+    "bytes": 289352,
+    "elapsed_seconds": 0.87,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-mini-clay-pot",
+    "file": "assets/cloud-mini-clay-pot.glb",
+    "objects": 7,
+    "animated": false,
+    "bytes": 410900,
+    "elapsed_seconds": 1.593,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-mini-cloak-key",
+    "file": "assets/cloud-mini-cloak-key.glb",
+    "objects": 9,
+    "animated": false,
+    "bytes": 269556,
+    "elapsed_seconds": 0.984,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-mini-colour-wheel",
+    "file": "assets/cloud-mini-colour-wheel.glb",
+    "objects": 13,
+    "animated": false,
+    "bytes": 520396,
+    "elapsed_seconds": 1.753,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-mini-date-stamp",
+    "file": "assets/cloud-mini-date-stamp.glb",
+    "objects": 7,
+    "animated": false,
+    "bytes": 325744,
+    "elapsed_seconds": 1.714,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-mini-desk-cradle",
+    "file": "assets/cloud-mini-desk-cradle.glb",
+    "objects": 7,
+    "animated": false,
+    "bytes": 432552,
+    "elapsed_seconds": 1.081,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-mini-desk-radio",
+    "file": "assets/cloud-mini-desk-radio.glb",
+    "objects": 11,
+    "animated": false,
+    "bytes": 118172,
+    "elapsed_seconds": 1.807,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-mini-drafting-sheet",
+    "file": "assets/cloud-mini-drafting-sheet.glb",
+    "objects": 15,
+    "animated": false,
+    "bytes": 499088,
+    "elapsed_seconds": 1.227,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-mini-dye-palette",
+    "file": "assets/cloud-mini-dye-palette.glb",
+    "objects": 15,
+    "animated": false,
+    "bytes": 453152,
+    "elapsed_seconds": 1.525,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-mini-escapement",
+    "file": "assets/cloud-mini-escapement.glb",
+    "objects": 15,
+    "animated": false,
+    "bytes": 383632,
+    "elapsed_seconds": 0.976,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-mini-finish-flag",
+    "file": "assets/cloud-mini-finish-flag.glb",
+    "objects": 7,
+    "animated": false,
+    "bytes": 385568,
+    "elapsed_seconds": 0.999,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-mini-folding-rule",
+    "file": "assets/cloud-mini-folding-rule.glb",
+    "objects": 3,
+    "animated": false,
+    "bytes": 221120,
+    "elapsed_seconds": 1.618,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-mini-gaiwan",
+    "file": "assets/cloud-mini-gaiwan.glb",
+    "objects": 5,
+    "animated": false,
+    "bytes": 281344,
+    "elapsed_seconds": 0.846,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-mini-grid-timer",
+    "file": "assets/cloud-mini-grid-timer.glb",
+    "objects": 9,
+    "animated": false,
+    "bytes": 365696,
+    "elapsed_seconds": 1.124,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-mini-hire-helmet",
+    "file": "assets/cloud-mini-hire-helmet.glb",
+    "objects": 9,
+    "animated": false,
+    "bytes": 274656,
+    "elapsed_seconds": 1.646,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-mini-laced-skates",
+    "file": "assets/cloud-mini-laced-skates.glb",
+    "objects": 18,
+    "animated": false,
+    "bytes": 653520,
+    "elapsed_seconds": 0.947,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-mini-lost-case",
+    "file": "assets/cloud-mini-lost-case.glb",
+    "objects": 15,
+    "animated": false,
+    "bytes": 478140,
+    "elapsed_seconds": 1.545,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-mini-oilcan",
+    "file": "assets/cloud-mini-oilcan.glb",
+    "objects": 8,
+    "animated": false,
+    "bytes": 554304,
+    "elapsed_seconds": 1.608,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-mini-parasol",
+    "file": "assets/cloud-mini-parasol.glb",
+    "objects": 8,
+    "animated": false,
+    "bytes": 398048,
+    "elapsed_seconds": 0.876,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-mini-silk-brushes",
+    "file": "assets/cloud-mini-silk-brushes.glb",
+    "objects": 11,
+    "animated": false,
+    "bytes": 459208,
+    "elapsed_seconds": 2.153,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-mini-silk-reel",
+    "file": "assets/cloud-mini-silk-reel.glb",
+    "objects": 10,
+    "animated": false,
+    "bytes": 498184,
+    "elapsed_seconds": 1.0,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-mini-skate-brush",
+    "file": "assets/cloud-mini-skate-brush.glb",
+    "objects": 5,
+    "animated": false,
+    "bytes": 315744,
+    "elapsed_seconds": 1.885,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-mini-socket-rack",
+    "file": "assets/cloud-mini-socket-rack.glb",
+    "objects": 9,
+    "animated": false,
+    "bytes": 351228,
+    "elapsed_seconds": 0.778,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-mini-swallow-kite",
+    "file": "assets/cloud-mini-swallow-kite.glb",
+    "objects": 13,
+    "animated": false,
+    "bytes": 424972,
+    "elapsed_seconds": 1.675,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-mini-tea-basket",
+    "file": "assets/cloud-mini-tea-basket.glb",
+    "objects": 6,
+    "animated": false,
+    "bytes": 345428,
+    "elapsed_seconds": 1.125,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-mini-tea-box",
+    "file": "assets/cloud-mini-tea-box.glb",
+    "objects": 8,
+    "animated": false,
+    "bytes": 412620,
+    "elapsed_seconds": 1.221,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-mini-team-headset",
+    "file": "assets/cloud-mini-team-headset.glb",
+    "objects": 9,
+    "animated": false,
+    "bytes": 159272,
+    "elapsed_seconds": 1.618,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-mini-ticket-press",
+    "file": "assets/cloud-mini-ticket-press.glb",
+    "objects": 13,
+    "animated": false,
+    "bytes": 372468,
+    "elapsed_seconds": 1.109,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-north-allee",
+    "file": "assets/cloud-north-allee.glb",
+    "objects": 189,
+    "animated": false,
+    "bytes": 17574736,
+    "elapsed_seconds": 2.662,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-orchard-teahouse",
+    "file": "assets/cloud-orchard-teahouse.glb",
+    "objects": 35,
+    "animated": false,
+    "bytes": 3843064,
+    "elapsed_seconds": 1.258
+  },
+  {
+    "id": "cloud-orison",
+    "file": "assets/cloud-orison.glb",
+    "objects": 239,
+    "animated": true,
+    "bytes": 5230328,
+    "elapsed_seconds": 4.76,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-osmanthus-maze",
+    "file": "assets/cloud-osmanthus-maze.glb",
+    "objects": 33,
+    "animated": false,
+    "bytes": 1947880,
+    "elapsed_seconds": 1.677,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-pine-run",
+    "file": "assets/cloud-pine-run.glb",
+    "objects": 57,
+    "animated": true,
+    "bytes": 9393856,
+    "elapsed_seconds": 3.418,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-poem-kitchen",
+    "file": "assets/cloud-poem-kitchen.glb",
+    "objects": 30,
+    "animated": false,
+    "bytes": 5206052,
+    "elapsed_seconds": 2.227,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-prop-bamboo-steamer",
+    "file": "assets/cloud-prop-bamboo-steamer.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 236340,
+    "elapsed_seconds": 1.052,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-prop-carving-tray",
+    "file": "assets/cloud-prop-carving-tray.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 197976,
+    "elapsed_seconds": 1.562,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-prop-cloud-robe",
+    "file": "assets/cloud-prop-cloud-robe.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 296128,
+    "elapsed_seconds": 1.044,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-prop-fox-mask",
+    "file": "assets/cloud-prop-fox-mask.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 37832,
+    "elapsed_seconds": 0.912,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-prop-hand-plane",
+    "file": "assets/cloud-prop-hand-plane.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 186440,
+    "elapsed_seconds": 1.357,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-prop-inkstone",
+    "file": "assets/cloud-prop-inkstone.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 133648,
+    "elapsed_seconds": 1.404,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-prop-jade-seal",
+    "file": "assets/cloud-prop-jade-seal.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 32516,
+    "elapsed_seconds": 0.866,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-prop-marionette",
+    "file": "assets/cloud-prop-marionette.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 145776,
+    "elapsed_seconds": 1.015,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-prop-plum-pin",
+    "file": "assets/cloud-prop-plum-pin.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 149720,
+    "elapsed_seconds": 1.661,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-prop-river-scroll",
+    "file": "assets/cloud-prop-river-scroll.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 33092,
+    "elapsed_seconds": 1.215,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-prop-rocker",
+    "file": "assets/cloud-prop-rocker.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 323284,
+    "elapsed_seconds": 0.918,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-prop-seven-bells",
+    "file": "assets/cloud-prop-seven-bells.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 154500,
+    "elapsed_seconds": 1.046,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-prop-silk-fan",
+    "file": "assets/cloud-prop-silk-fan.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 152712,
+    "elapsed_seconds": 0.804,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-prop-six-lock",
+    "file": "assets/cloud-prop-six-lock.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 110076,
+    "elapsed_seconds": 1.294,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-prop-tea-tray",
+    "file": "assets/cloud-prop-tea-tray.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 165148,
+    "elapsed_seconds": 1.506,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-prop-whirligig",
+    "file": "assets/cloud-prop-whirligig.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 109052,
+    "elapsed_seconds": 0.84,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-prop-woodblock",
+    "file": "assets/cloud-prop-woodblock.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 129964,
+    "elapsed_seconds": 0.837,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-ribbon",
+    "file": "assets/cloud-ribbon.glb",
+    "objects": 244,
+    "animated": true,
+    "bytes": 5294140,
+    "elapsed_seconds": 5.047,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-rime",
+    "file": "assets/cloud-rime.glb",
+    "objects": 121,
+    "animated": false,
+    "bytes": 5649480,
+    "elapsed_seconds": 1.483,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-sailwing",
+    "file": "assets/cloud-sailwing.glb",
+    "objects": 208,
+    "animated": true,
+    "bytes": 3590572,
+    "elapsed_seconds": 4.036,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-shadow-theatre",
+    "file": "assets/cloud-shadow-theatre.glb",
+    "objects": 22,
+    "animated": true,
+    "bytes": 4154264,
+    "elapsed_seconds": 1.729,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-silk-amphitheatre",
+    "file": "assets/cloud-silk-amphitheatre.glb",
+    "objects": 36,
+    "animated": false,
+    "bytes": 1684740,
+    "elapsed_seconds": 1.185,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-skippers",
+    "file": "assets/cloud-skippers.glb",
+    "objects": 155,
+    "animated": true,
+    "bytes": 3761984,
+    "elapsed_seconds": 3.374,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-sky-harp",
+    "file": "assets/cloud-sky-harp.glb",
+    "objects": 11,
+    "animated": true,
+    "bytes": 1106416,
+    "elapsed_seconds": 1.362,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-sky-scroll",
+    "file": "assets/cloud-sky-scroll.glb",
+    "objects": 72,
+    "animated": true,
+    "bytes": 3949088,
+    "elapsed_seconds": 2.725,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-southern-lanes",
+    "file": "assets/cloud-southern-lanes.glb",
+    "objects": 404,
+    "animated": false,
+    "bytes": 18124892,
+    "elapsed_seconds": 3.182,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-spectrum",
+    "file": "assets/cloud-spectrum.glb",
+    "objects": 141,
+    "animated": true,
+    "bytes": 4972500,
+    "elapsed_seconds": 3.361,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-steam-kiosk",
+    "file": "assets/cloud-steam-kiosk.glb",
+    "objects": 3,
+    "animated": false,
+    "bytes": 859916,
+    "elapsed_seconds": 0.823,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-swallow",
+    "file": "assets/cloud-swallow.glb",
+    "objects": 79,
+    "animated": false,
+    "bytes": 3213336,
+    "elapsed_seconds": 1.459,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-teahouse",
+    "file": "assets/cloud-teahouse.glb",
+    "objects": 63,
+    "animated": false,
+    "bytes": 4060544,
+    "elapsed_seconds": 1.328,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-tidepost",
+    "file": "assets/cloud-tidepost.glb",
+    "objects": 59,
+    "animated": false,
+    "bytes": 2541220,
+    "elapsed_seconds": 1.199,
+    "preexport_reused": true
+  },
+  {
+    "id": "cloud-wood-toys",
+    "file": "assets/cloud-wood-toys.glb",
+    "objects": 5,
+    "animated": false,
+    "bytes": 1420532,
+    "elapsed_seconds": 1.236,
+    "preexport_reused": true
+  },
+  {
+    "id": "daybreak-ticket-courts",
+    "file": "assets/daybreak-ticket-courts.glb",
+    "objects": 64,
+    "animated": false,
+    "bytes": 983056,
+    "elapsed_seconds": 1.145
+  },
+  {
+    "id": "daynight-parterres",
+    "file": "assets/daynight-parterres.glb",
+    "objects": 893,
+    "animated": false,
+    "bytes": 4646664,
+    "elapsed_seconds": 1.486
+  },
+  {
+    "id": "fable-viaduct",
+    "file": "assets/fable-viaduct.glb",
+    "objects": 76,
+    "animated": false,
+    "bytes": 1567356,
+    "elapsed_seconds": 1.626,
+    "preexport_reused": true
+  },
+  {
+    "id": "flor-apiary",
+    "file": "assets/flor-apiary.glb",
+    "objects": 134,
+    "animated": true,
+    "bytes": 4857284,
+    "elapsed_seconds": 2.883,
+    "preexport_reused": true
+  },
+  {
+    "id": "flor-bosquets",
+    "file": "assets/flor-bosquets.glb",
+    "objects": 37,
+    "animated": false,
+    "bytes": 13595116,
+    "elapsed_seconds": 1.319,
+    "preexport_reused": true
+  },
+  {
+    "id": "flor-crescent",
+    "file": "assets/flor-crescent.glb",
+    "objects": 39,
+    "animated": true,
+    "bytes": 3549588,
+    "elapsed_seconds": 2.025,
+    "preexport_reused": true
+  },
+  {
+    "id": "flor-essence",
+    "file": "assets/flor-essence.glb",
+    "objects": 100,
+    "animated": false,
+    "bytes": 9130084,
+    "elapsed_seconds": 1.755,
+    "preexport_reused": true
+  },
+  {
+    "id": "flor-garden-lanes",
+    "file": "assets/flor-garden-lanes.glb",
+    "objects": 546,
+    "animated": false,
+    "bytes": 3209364,
+    "elapsed_seconds": 2.258,
+    "preexport_reused": true
+  },
+  {
+    "id": "flor-lotus-moor",
+    "file": "assets/flor-lotus-moor.glb",
+    "objects": 9,
+    "animated": false,
+    "bytes": 3146996,
+    "elapsed_seconds": 1.251,
+    "preexport_reused": true
+  },
+  {
+    "id": "flor-morpho",
+    "file": "assets/flor-morpho.glb",
+    "objects": 214,
+    "animated": true,
+    "bytes": 9447760,
+    "elapsed_seconds": 4.415,
+    "preexport_reused": true
+  },
+  {
+    "id": "flor-pip-hills",
+    "file": "assets/flor-pip-hills.glb",
+    "objects": 88,
+    "animated": true,
+    "bytes": 2284660,
+    "elapsed_seconds": 3.473,
+    "preexport_reused": true
+  },
+  {
+    "id": "flor-post",
+    "file": "assets/flor-post.glb",
+    "objects": 98,
+    "animated": true,
+    "bytes": 4123940,
+    "elapsed_seconds": 3.115,
+    "preexport_reused": true
+  },
+  {
+    "id": "flor-prop-adjustable-lamp",
+    "file": "assets/flor-prop-adjustable-lamp.glb",
+    "objects": 2,
+    "animated": false,
+    "bytes": 365040,
+    "elapsed_seconds": 1.169,
+    "preexport_reused": true
+  },
+  {
+    "id": "flor-prop-balance",
+    "file": "assets/flor-prop-balance.glb",
+    "objects": 2,
+    "animated": false,
+    "bytes": 234416,
+    "elapsed_seconds": 1.005,
+    "preexport_reused": true
+  },
+  {
+    "id": "flor-prop-bee-brush",
+    "file": "assets/flor-prop-bee-brush.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 249220,
+    "elapsed_seconds": 0.866,
+    "preexport_reused": true
+  },
+  {
+    "id": "flor-prop-birdscope",
+    "file": "assets/flor-prop-birdscope.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 304440,
+    "elapsed_seconds": 0.898,
+    "preexport_reused": true
+  },
+  {
+    "id": "flor-prop-blotters",
+    "file": "assets/flor-prop-blotters.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 126960,
+    "elapsed_seconds": 1.113,
+    "preexport_reused": true
+  },
+  {
+    "id": "flor-prop-blower",
+    "file": "assets/flor-prop-blower.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 255704,
+    "elapsed_seconds": 1.07,
+    "preexport_reused": true
+  },
+  {
+    "id": "flor-prop-brass-weights",
+    "file": "assets/flor-prop-brass-weights.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 201000,
+    "elapsed_seconds": 1.072,
+    "preexport_reused": true
+  },
+  {
+    "id": "flor-prop-charging-post",
+    "file": "assets/flor-prop-charging-post.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 210584,
+    "elapsed_seconds": 0.882,
+    "preexport_reused": true
+  },
+  {
+    "id": "flor-prop-comb-frame",
+    "file": "assets/flor-prop-comb-frame.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 684332,
+    "elapsed_seconds": 1.591,
+    "preexport_reused": true
+  },
+  {
+    "id": "flor-prop-flower-press",
+    "file": "assets/flor-prop-flower-press.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 378252,
+    "elapsed_seconds": 1.076,
+    "preexport_reused": true
+  },
+  {
+    "id": "flor-prop-golf-caddy",
+    "file": "assets/flor-prop-golf-caddy.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 478112,
+    "elapsed_seconds": 1.149,
+    "preexport_reused": true
+  },
+  {
+    "id": "flor-prop-letters",
+    "file": "assets/flor-prop-letters.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 407052,
+    "elapsed_seconds": 1.34,
+    "preexport_reused": true
+  },
+  {
+    "id": "flor-prop-loupe",
+    "file": "assets/flor-prop-loupe.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 287064,
+    "elapsed_seconds": 0.946,
+    "preexport_reused": true
+  },
+  {
+    "id": "flor-prop-mail-cycle",
+    "file": "assets/flor-prop-mail-cycle.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 967108,
+    "elapsed_seconds": 1.404,
+    "preexport_reused": true
+  },
+  {
+    "id": "flor-prop-marshal-bell",
+    "file": "assets/flor-prop-marshal-bell.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 191120,
+    "elapsed_seconds": 0.926,
+    "preexport_reused": true
+  },
+  {
+    "id": "flor-prop-pipette",
+    "file": "assets/flor-prop-pipette.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 112892,
+    "elapsed_seconds": 0.963,
+    "preexport_reused": true
+  },
+  {
+    "id": "flor-prop-postbox",
+    "file": "assets/flor-prop-postbox.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 180188,
+    "elapsed_seconds": 0.794,
+    "preexport_reused": true
+  },
+  {
+    "id": "flor-prop-putters",
+    "file": "assets/flor-prop-putters.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 267444,
+    "elapsed_seconds": 1.199,
+    "preexport_reused": true
+  },
+  {
+    "id": "flor-prop-rose-caddy",
+    "file": "assets/flor-prop-rose-caddy.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 184368,
+    "elapsed_seconds": 1.0,
+    "preexport_reused": true
+  },
+  {
+    "id": "flor-prop-rose-stems",
+    "file": "assets/flor-prop-rose-stems.glb",
+    "objects": 4,
+    "animated": false,
+    "bytes": 359752,
+    "elapsed_seconds": 0.806,
+    "preexport_reused": true
+  },
+  {
+    "id": "flor-prop-sack",
+    "file": "assets/flor-prop-sack.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 266068,
+    "elapsed_seconds": 1.453,
+    "preexport_reused": true
+  },
+  {
+    "id": "flor-prop-scent-bottle",
+    "file": "assets/flor-prop-scent-bottle.glb",
+    "objects": 2,
+    "animated": false,
+    "bytes": 372700,
+    "elapsed_seconds": 1.148,
+    "preexport_reused": true
+  },
+  {
+    "id": "flor-prop-scent-notes",
+    "file": "assets/flor-prop-scent-notes.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 20152,
+    "elapsed_seconds": 0.961,
+    "preexport_reused": true
+  },
+  {
+    "id": "flor-prop-scorecard",
+    "file": "assets/flor-prop-scorecard.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 255800,
+    "elapsed_seconds": 1.459,
+    "preexport_reused": true
+  },
+  {
+    "id": "flor-prop-sealing-set",
+    "file": "assets/flor-prop-sealing-set.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 112848,
+    "elapsed_seconds": 1.058,
+    "preexport_reused": true
+  },
+  {
+    "id": "flor-prop-seat-sample",
+    "file": "assets/flor-prop-seat-sample.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 92896,
+    "elapsed_seconds": 1.082,
+    "preexport_reused": true
+  },
+  {
+    "id": "flor-prop-sugar-plate",
+    "file": "assets/flor-prop-sugar-plate.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 217328,
+    "elapsed_seconds": 1.242,
+    "preexport_reused": true
+  },
+  {
+    "id": "flor-prop-veil",
+    "file": "assets/flor-prop-veil.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 272676,
+    "elapsed_seconds": 1.199,
+    "preexport_reused": true
+  },
+  {
+    "id": "flor-prop-vials",
+    "file": "assets/flor-prop-vials.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 476680,
+    "elapsed_seconds": 1.037,
+    "preexport_reused": true
+  },
+  {
+    "id": "flor-prop-water-break",
+    "file": "assets/flor-prop-water-break.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 385184,
+    "elapsed_seconds": 1.23,
+    "preexport_reused": true
+  },
+  {
+    "id": "flor-prop-wax-pillar",
+    "file": "assets/flor-prop-wax-pillar.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 221364,
+    "elapsed_seconds": 1.404,
+    "preexport_reused": true
+  },
+  {
+    "id": "flor-prop-windsock",
+    "file": "assets/flor-prop-windsock.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 312956,
+    "elapsed_seconds": 1.412,
+    "preexport_reused": true
+  },
+  {
+    "id": "flor-putt",
+    "file": "assets/flor-putt.glb",
+    "objects": 70,
+    "animated": true,
+    "bytes": 3115272,
+    "elapsed_seconds": 2.729,
+    "preexport_reused": true
+  },
+  {
+    "id": "flor-roadster",
+    "file": "assets/flor-roadster.glb",
+    "objects": 154,
+    "animated": true,
+    "bytes": 9748752,
+    "elapsed_seconds": 5.201,
+    "preexport_reused": true
+  },
+  {
+    "id": "flor-silk-sky",
+    "file": "assets/flor-silk-sky.glb",
+    "objects": 191,
+    "animated": true,
+    "bytes": 5088752,
+    "elapsed_seconds": 4.665,
+    "preexport_reused": true
+  },
+  {
+    "id": "heavens-dome",
+    "file": "assets/heavens-dome.glb",
+    "objects": 38,
+    "animated": false,
+    "bytes": 2237744,
+    "elapsed_seconds": 1.358,
+    "preexport_reused": true
+  },
+  {
+    "id": "lucent-arcade",
+    "file": "assets/lucent-arcade.glb",
+    "objects": 41,
+    "animated": false,
+    "bytes": 4851580,
+    "elapsed_seconds": 1.271
+  },
+  {
+    "id": "lucent-bakery",
+    "file": "assets/lucent-bakery.glb",
+    "objects": 19,
+    "animated": false,
+    "bytes": 3123760,
+    "elapsed_seconds": 1.158
+  },
+  {
+    "id": "lucent-colonnade",
+    "file": "assets/lucent-colonnade.glb",
+    "objects": 666,
+    "animated": false,
+    "bytes": 4101488,
+    "elapsed_seconds": 1.441
+  },
+  {
+    "id": "lucent-curio",
+    "file": "assets/lucent-curio.glb",
+    "objects": 19,
+    "animated": false,
+    "bytes": 2670784,
+    "elapsed_seconds": 1.102
+  },
+  {
+    "id": "lucent-geode",
+    "file": "assets/lucent-geode.glb",
+    "objects": 32,
+    "animated": true,
+    "bytes": 5298196,
+    "elapsed_seconds": 2.062
+  },
+  {
+    "id": "lucent-museum",
+    "file": "assets/lucent-museum.glb",
+    "objects": 72,
+    "animated": true,
+    "bytes": 5854572,
+    "elapsed_seconds": 2.524
+  },
+  {
+    "id": "lucent-ocean",
+    "file": "assets/lucent-ocean.glb",
+    "objects": 41,
+    "animated": true,
+    "bytes": 8554008,
+    "elapsed_seconds": 2.137
+  },
+  {
+    "id": "lucent-opera",
+    "file": "assets/lucent-opera.glb",
+    "objects": 78,
+    "animated": true,
+    "bytes": 11676544,
+    "elapsed_seconds": 2.39
+  },
+  {
+    "id": "lucent-orrery",
+    "file": "assets/lucent-orrery.glb",
+    "objects": 56,
+    "animated": true,
+    "bytes": 8098224,
+    "elapsed_seconds": 2.225
+  },
+  {
+    "id": "lucent-palm",
+    "file": "assets/lucent-palm.glb",
+    "objects": 80,
+    "animated": true,
+    "bytes": 7787640,
+    "elapsed_seconds": 2.29
+  },
+  {
+    "id": "lucent-service",
+    "file": "assets/lucent-service.glb",
+    "objects": 47,
+    "animated": false,
+    "bytes": 2294908,
+    "elapsed_seconds": 1.278
+  },
+  {
+    "id": "meridian-gate",
+    "file": "assets/meridian-gate.glb",
+    "objects": 36,
+    "animated": false,
+    "bytes": 3190912,
+    "elapsed_seconds": 1.207
+  },
+  {
+    "id": "meridian-public-walk",
+    "file": "assets/meridian-public-walk.glb",
+    "objects": 32,
+    "animated": false,
+    "bytes": 1185276,
+    "elapsed_seconds": 2.707
+  },
+  {
+    "id": "mini-berry-tart",
+    "file": "assets/mini-berry-tart.glb",
+    "objects": 3,
+    "animated": false,
+    "bytes": 222208,
+    "elapsed_seconds": 1.18,
+    "preexport_reused": true
+  },
+  {
+    "id": "mini-blossom-vase",
+    "file": "assets/mini-blossom-vase.glb",
+    "objects": 2,
+    "animated": false,
+    "bytes": 129024,
+    "elapsed_seconds": 0.839,
+    "preexport_reused": true
+  },
+  {
+    "id": "mini-boardcase",
+    "file": "assets/mini-boardcase.glb",
+    "objects": 2,
+    "animated": false,
+    "bytes": 77888,
+    "elapsed_seconds": 0.87,
+    "preexport_reused": true
+  },
+  {
+    "id": "mini-cafe-latte",
+    "file": "assets/mini-cafe-latte.glb",
+    "objects": 2,
+    "animated": false,
+    "bytes": 125248,
+    "elapsed_seconds": 1.126,
+    "preexport_reused": true
+  },
+  {
+    "id": "mini-celadon-pot",
+    "file": "assets/mini-celadon-pot.glb",
+    "objects": 2,
+    "animated": false,
+    "bytes": 298748,
+    "elapsed_seconds": 0.851,
+    "preexport_reused": true
+  },
+  {
+    "id": "mini-citrus",
+    "file": "assets/mini-citrus.glb",
+    "objects": 2,
+    "animated": false,
+    "bytes": 111704,
+    "elapsed_seconds": 0.836,
+    "preexport_reused": true
+  },
+  {
+    "id": "mini-dirigible",
+    "file": "assets/mini-dirigible.glb",
+    "objects": 3,
+    "animated": false,
+    "bytes": 204248,
+    "elapsed_seconds": 0.747,
+    "preexport_reused": true
+  },
+  {
+    "id": "mini-film-reel",
+    "file": "assets/mini-film-reel.glb",
+    "objects": 2,
+    "animated": false,
+    "bytes": 90980,
+    "elapsed_seconds": 0.9,
+    "preexport_reused": true
+  },
+  {
+    "id": "mini-folio",
+    "file": "assets/mini-folio.glb",
+    "objects": 2,
+    "animated": false,
+    "bytes": 71000,
+    "elapsed_seconds": 0.88,
+    "preexport_reused": true
+  },
+  {
+    "id": "mini-ink-seal",
+    "file": "assets/mini-ink-seal.glb",
+    "objects": 2,
+    "animated": false,
+    "bytes": 40048,
+    "elapsed_seconds": 0.944,
+    "preexport_reused": true
+  },
+  {
+    "id": "mini-lamp-aerium",
+    "file": "assets/mini-lamp-aerium.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 41044,
+    "elapsed_seconds": 1.039,
+    "preexport_reused": true
+  },
+  {
+    "id": "mini-lamp-library",
+    "file": "assets/mini-lamp-library.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 40840,
+    "elapsed_seconds": 1.165,
+    "preexport_reused": true
+  },
+  {
+    "id": "mini-lamp-marine",
+    "file": "assets/mini-lamp-marine.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 40840,
+    "elapsed_seconds": 1.006,
+    "preexport_reused": true
+  },
+  {
+    "id": "mini-lamp-orrery",
+    "file": "assets/mini-lamp-orrery.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 40824,
+    "elapsed_seconds": 1.118,
+    "preexport_reused": true
+  },
+  {
+    "id": "mini-moon-lamp",
+    "file": "assets/mini-moon-lamp.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 83748,
+    "elapsed_seconds": 0.975,
+    "preexport_reused": true
+  },
+  {
+    "id": "mini-napkin",
+    "file": "assets/mini-napkin.glb",
+    "objects": 2,
+    "animated": false,
+    "bytes": 32256,
+    "elapsed_seconds": 1.199,
+    "preexport_reused": true
+  },
+  {
+    "id": "mini-nautilus",
+    "file": "assets/mini-nautilus.glb",
+    "objects": 2,
+    "animated": false,
+    "bytes": 205208,
+    "elapsed_seconds": 0.987,
+    "preexport_reused": true
+  },
+  {
+    "id": "mini-paper-stars",
+    "file": "assets/mini-paper-stars.glb",
+    "objects": 6,
+    "animated": false,
+    "bytes": 104748,
+    "elapsed_seconds": 1.148,
+    "preexport_reused": true
+  },
+  {
+    "id": "mini-petal-markers",
+    "file": "assets/mini-petal-markers.glb",
+    "objects": 5,
+    "animated": false,
+    "bytes": 60012,
+    "elapsed_seconds": 0.806,
+    "preexport_reused": true
+  },
+  {
+    "id": "mini-playing-cards",
+    "file": "assets/mini-playing-cards.glb",
+    "objects": 4,
+    "animated": false,
+    "bytes": 36556,
+    "elapsed_seconds": 0.879,
+    "preexport_reused": true
+  },
+  {
+    "id": "mini-pocket-compass",
+    "file": "assets/mini-pocket-compass.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 95308,
+    "elapsed_seconds": 0.86,
+    "preexport_reused": true
+  },
+  {
+    "id": "mini-pocket-xiangqi",
+    "file": "assets/mini-pocket-xiangqi.glb",
+    "objects": 33,
+    "animated": false,
+    "bytes": 470296,
+    "elapsed_seconds": 1.135,
+    "preexport_reused": true
+  },
+  {
+    "id": "mini-quill",
+    "file": "assets/mini-quill.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 25380,
+    "elapsed_seconds": 1.127,
+    "preexport_reused": true
+  },
+  {
+    "id": "mini-railway-toy",
+    "file": "assets/mini-railway-toy.glb",
+    "objects": 3,
+    "animated": false,
+    "bytes": 148848,
+    "elapsed_seconds": 0.974,
+    "preexport_reused": true
+  },
+  {
+    "id": "mini-sandglass",
+    "file": "assets/mini-sandglass.glb",
+    "objects": 1,
+    "animated": false,
+    "bytes": 66124,
+    "elapsed_seconds": 1.078,
+    "preexport_reused": true
+  },
+  {
+    "id": "mini-star-atlas",
+    "file": "assets/mini-star-atlas.glb",
+    "objects": 2,
+    "animated": false,
+    "bytes": 134700,
+    "elapsed_seconds": 0.786,
+    "preexport_reused": true
+  },
+  {
+    "id": "mini-tea-caddies",
+    "file": "assets/mini-tea-caddies.glb",
+    "objects": 4,
+    "animated": false,
+    "bytes": 117176,
+    "elapsed_seconds": 0.885,
+    "preexport_reused": true
+  },
+  {
+    "id": "mini-tea-flight",
+    "file": "assets/mini-tea-flight.glb",
+    "objects": 4,
+    "animated": false,
+    "bytes": 133272,
+    "elapsed_seconds": 0.785,
+    "preexport_reused": true
+  },
+  {
+    "id": "mini-tide-globe",
+    "file": "assets/mini-tide-globe.glb",
+    "objects": 5,
+    "animated": false,
+    "bytes": 250380,
+    "elapsed_seconds": 1.046,
+    "preexport_reused": true
+  },
+  {
+    "id": "mini-viewfinder",
+    "file": "assets/mini-viewfinder.glb",
+    "objects": 2,
+    "animated": false,
+    "bytes": 132380,
+    "elapsed_seconds": 0.916,
+    "preexport_reused": true
+  },
+  {
+    "id": "mist-island-adaptive-groves",
+    "file": "assets/mist-island-adaptive-groves.glb",
+    "objects": 3229,
+    "animated": false,
+    "bytes": 1254456,
+    "elapsed_seconds": 3.505
+  },
+  {
+    "id": "mist-island-central-bridge",
+    "file": "assets/mist-island-central-bridge.glb",
+    "objects": 214,
+    "animated": false,
+    "bytes": 805176,
+    "elapsed_seconds": 1.083
+  },
+  {
+    "id": "mist-island-floral-compass",
+    "file": "assets/mist-island-floral-compass.glb",
+    "objects": 54,
+    "animated": false,
+    "bytes": 789636,
+    "elapsed_seconds": 1.095
+  },
+  {
+    "id": "mist-island-ground",
+    "file": "assets/mist-island-ground.glb",
+    "objects": 3,
+    "animated": false,
+    "bytes": 328612,
+    "elapsed_seconds": 2.102
+  },
+  {
+    "id": "mist-island-guests",
+    "file": "assets/mist-island-guests.glb",
+    "objects": 334,
+    "animated": false,
+    "bytes": 760384,
+    "elapsed_seconds": 2.362
+  },
+  {
+    "id": "mist-island-north-bridge",
+    "file": "assets/mist-island-north-bridge.glb",
+    "objects": 196,
+    "animated": false,
+    "bytes": 830616,
+    "elapsed_seconds": 1.903
+  },
+  {
+    "id": "mist-island-postal-court",
+    "file": "assets/mist-island-postal-court.glb",
+    "objects": 234,
+    "animated": false,
+    "bytes": 1654004,
+    "elapsed_seconds": 2.349
+  },
+  {
+    "id": "mist-island-public-paths",
+    "file": "assets/mist-island-public-paths.glb",
+    "objects": 29,
+    "animated": false,
+    "bytes": 187040,
+    "elapsed_seconds": 1.136
+  },
+  {
+    "id": "mist-island-south-bridge",
+    "file": "assets/mist-island-south-bridge.glb",
+    "objects": 172,
+    "animated": false,
+    "bytes": 793076,
+    "elapsed_seconds": 1.553
+  },
+  {
+    "id": "mist-island-waterfront",
+    "file": "assets/mist-island-waterfront.glb",
+    "objects": 675,
+    "animated": false,
+    "bytes": 1236512,
+    "elapsed_seconds": 2.092
+  },
+  {
+    "id": "mist-oven",
+    "file": "assets/mist-oven.glb",
+    "objects": 43,
+    "animated": false,
+    "bytes": 1463588,
+    "elapsed_seconds": 1.402
+  },
+  {
+    "id": "mist-paper",
+    "file": "assets/mist-paper.glb",
+    "objects": 45,
+    "animated": false,
+    "bytes": 1578068,
+    "elapsed_seconds": 1.886
+  },
+  {
+    "id": "mist-rail",
+    "file": "assets/mist-rail.glb",
+    "objects": 43,
+    "animated": false,
+    "bytes": 1486400,
+    "elapsed_seconds": 1.4
+  },
+  {
+    "id": "mist-street",
+    "file": "assets/mist-street.glb",
+    "objects": 82,
+    "animated": false,
+    "bytes": 1555544,
+    "elapsed_seconds": 1.32
+  },
+  {
+    "id": "mist-tea",
+    "file": "assets/mist-tea.glb",
+    "objects": 45,
+    "animated": false,
+    "bytes": 1994756,
+    "elapsed_seconds": 1.216
+  },
+  {
+    "id": "north-vault-concourse",
+    "file": "assets/north-vault-concourse.glb",
+    "objects": 68,
+    "animated": false,
+    "bytes": 2493676,
+    "elapsed_seconds": 1.414
+  },
+  {
+    "id": "opal-bandshell",
+    "file": "assets/opal-bandshell.glb",
+    "objects": 99,
+    "animated": false,
+    "bytes": 2994824,
+    "elapsed_seconds": 1.252,
+    "preexport_reused": true
+  },
+  {
+    "id": "oriole-express",
+    "file": "assets/oriole-express.glb",
+    "objects": 161,
+    "animated": true,
+    "bytes": 3438220,
+    "elapsed_seconds": 3.028,
+    "preexport_reused": true
+  },
+  {
+    "id": "parables-garden",
+    "file": "assets/parables-garden.glb",
+    "objects": 91,
+    "animated": false,
+    "bytes": 1899908,
+    "elapsed_seconds": 1.435,
+    "preexport_reused": true
+  },
+  {
+    "id": "park-prop-desk-wheel",
+    "file": "assets/park-prop-desk-wheel.glb",
+    "objects": 41,
+    "animated": false,
+    "bytes": 544060,
+    "elapsed_seconds": 1.356,
+    "preexport_reused": true
+  },
+  {
+    "id": "park-prop-direction-post",
+    "file": "assets/park-prop-direction-post.glb",
+    "objects": 12,
+    "animated": false,
+    "bytes": 502516,
+    "elapsed_seconds": 1.38,
+    "preexport_reused": true
+  },
+  {
+    "id": "park-prop-folded-map",
+    "file": "assets/park-prop-folded-map.glb",
+    "objects": 20,
+    "animated": false,
+    "bytes": 280212,
+    "elapsed_seconds": 0.93,
+    "preexport_reused": true
+  },
+  {
+    "id": "park-prop-gift-box",
+    "file": "assets/park-prop-gift-box.glb",
+    "objects": 9,
+    "animated": false,
+    "bytes": 272124,
+    "elapsed_seconds": 0.907,
+    "preexport_reused": true
+  },
+  {
+    "id": "park-prop-guest-stroller",
+    "file": "assets/park-prop-guest-stroller.glb",
+    "objects": 25,
+    "animated": false,
+    "bytes": 277064,
+    "elapsed_seconds": 1.238,
+    "preexport_reused": true
+  },
+  {
+    "id": "park-prop-instant-camera",
+    "file": "assets/park-prop-instant-camera.glb",
+    "objects": 10,
+    "animated": false,
+    "bytes": 208444,
+    "elapsed_seconds": 1.07,
+    "preexport_reused": true
+  },
+  {
+    "id": "park-prop-moon-charm",
+    "file": "assets/park-prop-moon-charm.glb",
+    "objects": 8,
+    "animated": false,
+    "bytes": 227656,
+    "elapsed_seconds": 1.125,
+    "preexport_reused": true
+  },
+  {
+    "id": "park-prop-park-passport",
+    "file": "assets/park-prop-park-passport.glb",
+    "objects": 49,
+    "animated": false,
+    "bytes": 320888,
+    "elapsed_seconds": 1.221,
+    "preexport_reused": true
+  },
+  {
+    "id": "park-prop-pinwheel-toy",
+    "file": "assets/park-prop-pinwheel-toy.glb",
+    "objects": 6,
+    "animated": false,
+    "bytes": 261120,
+    "elapsed_seconds": 1.101,
+    "preexport_reused": true
+  },
+  {
+    "id": "park-prop-pocket-compass",
+    "file": "assets/park-prop-pocket-compass.glb",
+    "objects": 38,
+    "animated": false,
+    "bytes": 305892,
+    "elapsed_seconds": 1.221,
+    "preexport_reused": true
+  },
+  {
+    "id": "park-prop-postcard-rack",
+    "file": "assets/park-prop-postcard-rack.glb",
+    "objects": 36,
+    "animated": false,
+    "bytes": 550816,
+    "elapsed_seconds": 1.176,
+    "preexport_reused": true
+  },
+  {
+    "id": "park-prop-refill-bottle",
+    "file": "assets/park-prop-refill-bottle.glb",
+    "objects": 8,
+    "animated": false,
+    "bytes": 368536,
+    "elapsed_seconds": 1.863,
+    "preexport_reused": true
+  },
+  {
+    "id": "park-prop-refill-fountain",
+    "file": "assets/park-prop-refill-fountain.glb",
+    "objects": 8,
+    "animated": false,
+    "bytes": 392944,
+    "elapsed_seconds": 1.089,
+    "preexport_reused": true
+  },
+  {
+    "id": "park-prop-souvenir-lantern",
+    "file": "assets/park-prop-souvenir-lantern.glb",
+    "objects": 20,
+    "animated": false,
+    "bytes": 189116,
+    "elapsed_seconds": 0.983,
+    "preexport_reused": true
+  },
+  {
+    "id": "park-prop-souvenir-trolley",
+    "file": "assets/park-prop-souvenir-trolley.glb",
+    "objects": 15,
+    "animated": false,
+    "bytes": 473896,
+    "elapsed_seconds": 1.286,
+    "preexport_reused": true
+  },
+  {
+    "id": "park-prop-ticket-punch",
+    "file": "assets/park-prop-ticket-punch.glb",
+    "objects": 31,
+    "animated": false,
+    "bytes": 384584,
+    "elapsed_seconds": 1.857,
+    "preexport_reused": true
+  },
+  {
+    "id": "promenade-dawn-zoetrope",
+    "file": "assets/promenade-dawn-zoetrope.glb",
+    "objects": 186,
+    "animated": true,
+    "bytes": 1189960,
+    "elapsed_seconds": 3.808
+  },
+  {
+    "id": "promenade-honey-lift",
+    "file": "assets/promenade-honey-lift.glb",
+    "objects": 196,
+    "animated": true,
+    "bytes": 1223456,
+    "elapsed_seconds": 3.984
+  },
+  {
+    "id": "promenade-leaf-laboratory",
+    "file": "assets/promenade-leaf-laboratory.glb",
+    "objects": 309,
+    "animated": false,
+    "bytes": 1099228,
+    "elapsed_seconds": 1.576
+  },
+  {
+    "id": "promenade-myrtle-maze",
+    "file": "assets/promenade-myrtle-maze.glb",
+    "objects": 250,
+    "animated": false,
+    "bytes": 1069172,
+    "elapsed_seconds": 1.252
+  },
+  {
+    "id": "promenade-pebble-derby",
+    "file": "assets/promenade-pebble-derby.glb",
+    "objects": 237,
+    "animated": false,
+    "bytes": 1444192,
+    "elapsed_seconds": 2.407
+  },
+  {
+    "id": "promenade-rope-orchard",
+    "file": "assets/promenade-rope-orchard.glb",
+    "objects": 152,
+    "animated": false,
+    "bytes": 873748,
+    "elapsed_seconds": 1.349
+  },
+  {
+    "id": "promenade-tide-organ",
+    "file": "assets/promenade-tide-organ.glb",
+    "objects": 151,
+    "animated": true,
+    "bytes": 1258864,
+    "elapsed_seconds": 3.877
+  },
+  {
+    "id": "promenade-whale-rockers",
+    "file": "assets/promenade-whale-rockers.glb",
+    "objects": 236,
+    "animated": true,
+    "bytes": 972540,
+    "elapsed_seconds": 4.06
+  },
+  {
+    "id": "ridge-aid",
+    "file": "assets/ridge-aid.glb",
+    "objects": 76,
+    "animated": false,
+    "bytes": 1203084,
+    "elapsed_seconds": 1.145
+  },
+  {
+    "id": "ridge-astrolabe",
+    "file": "assets/ridge-astrolabe.glb",
+    "objects": 176,
+    "animated": true,
+    "bytes": 3339896,
+    "elapsed_seconds": 4.355
+  },
+  {
+    "id": "ridge-boulevards",
+    "file": "assets/ridge-boulevards.glb",
+    "objects": 1522,
+    "animated": false,
+    "bytes": 3211896,
+    "elapsed_seconds": 3.071
+  },
+  {
+    "id": "ridge-jade-falls",
+    "file": "assets/ridge-jade-falls.glb",
+    "objects": 196,
+    "animated": false,
+    "bytes": 2147016,
+    "elapsed_seconds": 2.743
+  },
+  {
+    "id": "ridge-kites",
+    "file": "assets/ridge-kites.glb",
+    "objects": 104,
+    "animated": true,
+    "bytes": 2888772,
+    "elapsed_seconds": 4.814
+  },
+  {
+    "id": "ridge-mistral",
+    "file": "assets/ridge-mistral.glb",
+    "objects": 71,
+    "animated": false,
+    "bytes": 2158964,
+    "elapsed_seconds": 1.425
+  },
+  {
+    "id": "ridge-needle",
+    "file": "assets/ridge-needle.glb",
+    "objects": 91,
+    "animated": true,
+    "bytes": 3940664,
+    "elapsed_seconds": 3.649
+  },
+  {
+    "id": "ridge-relay",
+    "file": "assets/ridge-relay.glb",
+    "objects": 265,
+    "animated": true,
+    "bytes": 2610316,
+    "elapsed_seconds": 6.549
+  },
+  {
+    "id": "ridge-skyloom",
+    "file": "assets/ridge-skyloom.glb",
+    "objects": 48,
+    "animated": true,
+    "bytes": 7956900,
+    "elapsed_seconds": 2.986
+  },
+  {
+    "id": "ridge-sundial",
+    "file": "assets/ridge-sundial.glb",
+    "objects": 88,
+    "animated": true,
+    "bytes": 2615456,
+    "elapsed_seconds": 3.123
+  },
+  {
+    "id": "ridge-switchyard",
+    "file": "assets/ridge-switchyard.glb",
+    "objects": 173,
+    "animated": false,
+    "bytes": 5117152,
+    "elapsed_seconds": 1.434
+  },
+  {
+    "id": "ridge-windrose",
+    "file": "assets/ridge-windrose.glb",
+    "objects": 41,
+    "animated": false,
+    "bytes": 2940376,
+    "elapsed_seconds": 1.16
+  },
+  {
+    "id": "rosewater-patisserie",
+    "file": "assets/rosewater-patisserie.glb",
+    "objects": 35,
+    "animated": false,
+    "bytes": 2129468,
+    "elapsed_seconds": 2.246
+  },
+  {
+    "id": "seven-cloud-pagoda",
+    "file": "assets/seven-cloud-pagoda.glb",
+    "objects": 127,
+    "animated": false,
+    "bytes": 5025988,
+    "elapsed_seconds": 2.548,
+    "preexport_reused": true
+  },
+  {
+    "id": "social-cardroom",
+    "file": "assets/social-cardroom.glb",
+    "objects": 44,
+    "animated": false,
+    "bytes": 6269596,
+    "elapsed_seconds": 2.32,
+    "preexport_reused": true
+  },
+  {
+    "id": "social-mooncourt",
+    "file": "assets/social-mooncourt.glb",
+    "objects": 26,
+    "animated": true,
+    "bytes": 5254620,
+    "elapsed_seconds": 3.24,
+    "preexport_reused": true
+  },
+  {
+    "id": "social-teahouse",
+    "file": "assets/social-teahouse.glb",
+    "objects": 32,
+    "animated": false,
+    "bytes": 7267768,
+    "elapsed_seconds": 2.233,
+    "preexport_reused": true
+  },
+  {
+    "id": "solstice-palace",
+    "file": "assets/solstice-palace.glb",
+    "objects": 472,
+    "animated": false,
+    "bytes": 15337012,
+    "elapsed_seconds": 4.914,
+    "preexport_reused": true
+  },
+  {
+    "id": "starling-pedestrian-bridge",
+    "file": "assets/starling-pedestrian-bridge.glb",
+    "objects": 23,
+    "animated": false,
+    "bytes": 2905508,
+    "elapsed_seconds": 2.151
+  },
+  {
+    "id": "starwind-arch",
+    "file": "assets/starwind-arch.glb",
+    "objects": 40,
+    "animated": false,
+    "bytes": 1540776,
+    "elapsed_seconds": 2.488,
+    "preexport_reused": true
+  },
+  {
+    "id": "swan-skiff-landings",
+    "file": "assets/swan-skiff-landings.glb",
+    "objects": 118,
+    "animated": true,
+    "bytes": 1658404,
+    "elapsed_seconds": 3.934
+  },
+  {
+    "id": "tide-cloud-flume",
+    "file": "assets/tide-cloud-flume.glb",
+    "objects": 1036,
+    "animated": true,
+    "bytes": 3619824,
+    "elapsed_seconds": 14.585
+  },
+  {
+    "id": "tide-galleon",
+    "file": "assets/tide-galleon.glb",
+    "objects": 519,
+    "animated": true,
+    "bytes": 2079968,
+    "elapsed_seconds": 7.651
+  },
+  {
+    "id": "tide-glass-bistro",
+    "file": "assets/tide-glass-bistro.glb",
+    "objects": 1374,
+    "animated": false,
+    "bytes": 2855944,
+    "elapsed_seconds": 3.161
+  },
+  {
+    "id": "tide-harbor-walk",
+    "file": "assets/tide-harbor-walk.glb",
+    "objects": 835,
+    "animated": false,
+    "bytes": 2239788,
+    "elapsed_seconds": 1.887
+  },
+  {
+    "id": "tide-mirror-lagoon",
+    "file": "assets/tide-mirror-lagoon.glb",
+    "objects": 408,
+    "animated": true,
+    "bytes": 2134492,
+    "elapsed_seconds": 6.015
+  },
+  {
+    "id": "tide-moon-beacon",
+    "file": "assets/tide-moon-beacon.glb",
+    "objects": 374,
+    "animated": true,
+    "bytes": 1470352,
+    "elapsed_seconds": 4.195
+  },
+  {
+    "id": "tide-pearl-bridge",
+    "file": "assets/tide-pearl-bridge.glb",
+    "objects": 272,
+    "animated": false,
+    "bytes": 1017772,
+    "elapsed_seconds": 1.334
+  },
+  {
+    "id": "tide-pool-house",
+    "file": "assets/tide-pool-house.glb",
+    "objects": 479,
+    "animated": false,
+    "bytes": 1231688,
+    "elapsed_seconds": 1.63
+  },
+  {
+    "id": "tide-reef-rapids",
+    "file": "assets/tide-reef-rapids.glb",
+    "objects": 520,
+    "animated": true,
+    "bytes": 3688896,
+    "elapsed_seconds": 6.646
+  },
+  {
+    "id": "tide-regatta",
+    "file": "assets/tide-regatta.glb",
+    "objects": 566,
+    "animated": true,
+    "bytes": 1636288,
+    "elapsed_seconds": 6.672
+  },
+  {
+    "id": "tide-shell-fountain",
+    "file": "assets/tide-shell-fountain.glb",
+    "objects": 108,
+    "animated": true,
+    "bytes": 1310576,
+    "elapsed_seconds": 2.673
+  },
+  {
+    "id": "tide-sorbet-arcade",
+    "file": "assets/tide-sorbet-arcade.glb",
+    "objects": 378,
+    "animated": false,
+    "bytes": 1541804,
+    "elapsed_seconds": 1.654
+  },
+  {
+    "id": "tide-spiral-slides",
+    "file": "assets/tide-spiral-slides.glb",
+    "objects": 723,
+    "animated": false,
+    "bytes": 2960800,
+    "elapsed_seconds": 1.744
+  },
+  {
+    "id": "tide-wind-rose",
+    "file": "assets/tide-wind-rose.glb",
+    "objects": 333,
+    "animated": true,
+    "bytes": 1690640,
+    "elapsed_seconds": 5.38
+  },
+  {
+    "id": "travellers-curios",
+    "file": "assets/travellers-curios.glb",
+    "objects": 64,
+    "animated": false,
+    "bytes": 1369180,
+    "elapsed_seconds": 2.462,
+    "preexport_reused": true
+  },
+  {
+    "id": "valley-mill",
+    "file": "assets/valley-mill.glb",
+    "objects": 13,
+    "animated": true,
+    "bytes": 1023856,
+    "elapsed_seconds": 1.6,
+    "preexport_reused": true
+  },
+  {
+    "id": "west-welcome-house",
+    "file": "assets/west-welcome-house.glb",
+    "objects": 46,
+    "animated": false,
+    "bytes": 1959956,
+    "elapsed_seconds": 1.326
+  },
+  {
+    "id": "willow-glass-lagoon",
+    "file": "assets/willow-glass-lagoon.glb",
+    "objects": 58,
+    "animated": false,
+    "bytes": 2533276,
+    "elapsed_seconds": 1.238
+  },
+  {
+    "id": "winged-courser",
+    "file": "assets/winged-courser.glb",
+    "objects": 85,
+    "animated": true,
+    "bytes": 4783652,
+    "elapsed_seconds": 5.352,
+    "preexport_reused": true
+  },
+  {
+    "id": "wisp-arcade",
+    "file": "assets/wisp-arcade.glb",
+    "objects": 195,
+    "animated": false,
+    "bytes": 4957736,
+    "elapsed_seconds": 3.394,
+    "preexport_reused": true
+  },
+  {
+    "id": "wisp-cloud-lift",
+    "file": "assets/wisp-cloud-lift.glb",
+    "objects": 59,
+    "animated": true,
+    "bytes": 4624976,
+    "elapsed_seconds": 3.67,
+    "preexport_reused": true
+  },
+  {
+    "id": "wisp-diorama",
+    "file": "assets/wisp-diorama.glb",
+    "objects": 119,
+    "animated": true,
+    "bytes": 4498856,
+    "elapsed_seconds": 3.562,
+    "preexport_reused": true
+  },
+  {
+    "id": "wisp-heron",
+    "file": "assets/wisp-heron.glb",
+    "objects": 51,
+    "animated": true,
+    "bytes": 2291364,
+    "elapsed_seconds": 3.615,
+    "preexport_reused": true
+  },
+  {
+    "id": "wisp-kiln",
+    "file": "assets/wisp-kiln.glb",
+    "objects": 114,
+    "animated": false,
+    "bytes": 5615924,
+    "elapsed_seconds": 2.367,
+    "preexport_reused": true
+  },
+  {
+    "id": "wisp-mirrors",
+    "file": "assets/wisp-mirrors.glb",
+    "objects": 52,
+    "animated": false,
+    "bytes": 3378324,
+    "elapsed_seconds": 1.791,
+    "preexport_reused": true
+  },
+  {
+    "id": "wisp-post",
+    "file": "assets/wisp-post.glb",
+    "objects": 205,
+    "animated": true,
+    "bytes": 3664892,
+    "elapsed_seconds": 4.291,
+    "preexport_reused": true
+  },
+  {
+    "id": "wisp-prop-blowpipe",
+    "file": "assets/wisp-prop-blowpipe.glb",
+    "objects": 6,
+    "animated": false,
+    "bytes": 181128,
+    "elapsed_seconds": 1.494,
+    "preexport_reused": true
+  },
+  {
+    "id": "wisp-prop-cup-rack",
+    "file": "assets/wisp-prop-cup-rack.glb",
+    "objects": 5,
+    "animated": false,
+    "bytes": 573220,
+    "elapsed_seconds": 0.856,
+    "preexport_reused": true
+  },
+  {
+    "id": "wisp-prop-cycle-helmets",
+    "file": "assets/wisp-prop-cycle-helmets.glb",
+    "objects": 8,
+    "animated": false,
+    "bytes": 469056,
+    "elapsed_seconds": 2.349,
+    "preexport_reused": true
+  },
+  {
+    "id": "wisp-prop-cycle-service",
+    "file": "assets/wisp-prop-cycle-service.glb",
+    "objects": 9,
+    "animated": false,
+    "bytes": 391168,
+    "elapsed_seconds": 1.323,
+    "preexport_reused": true
+  },
+  {
+    "id": "wisp-prop-flacons",
+    "file": "assets/wisp-prop-flacons.glb",
+    "objects": 5,
+    "animated": false,
+    "bytes": 100712,
+    "elapsed_seconds": 0.775,
+    "preexport_reused": true
+  },
+  {
+    "id": "wisp-prop-frit",
+    "file": "assets/wisp-prop-frit.glb",
+    "objects": 6,
+    "animated": false,
+    "bytes": 257100,
+    "elapsed_seconds": 2.086,
+    "preexport_reused": true
+  },
+  {
+    "id": "wisp-prop-headland",
+    "file": "assets/wisp-prop-headland.glb",
+    "objects": 15,
+    "animated": false,
+    "bytes": 867980,
+    "elapsed_seconds": 1.971,
+    "preexport_reused": true
+  },
+  {
+    "id": "wisp-prop-pincers",
+    "file": "assets/wisp-prop-pincers.glb",
+    "objects": 5,
+    "animated": false,
+    "bytes": 186264,
+    "elapsed_seconds": 1.161,
+    "preexport_reused": true
+  },
+  {
+    "id": "wisp-prop-post-parcels",
+    "file": "assets/wisp-prop-post-parcels.glb",
+    "objects": 3,
+    "animated": false,
+    "bytes": 193880,
+    "elapsed_seconds": 1.595,
+    "preexport_reused": true
+  },
+  {
+    "id": "wisp-prop-post-scale",
+    "file": "assets/wisp-prop-post-scale.glb",
+    "objects": 7,
+    "animated": false,
+    "bytes": 357144,
+    "elapsed_seconds": 0.821,
+    "preexport_reused": true
+  },
+  {
+    "id": "wisp-prop-post-seal",
+    "file": "assets/wisp-prop-post-seal.glb",
+    "objects": 6,
+    "animated": false,
+    "bytes": 267992,
+    "elapsed_seconds": 0.939,
+    "preexport_reused": true
+  },
+  {
+    "id": "wisp-prop-prism-ticket",
+    "file": "assets/wisp-prop-prism-ticket.glb",
+    "objects": 7,
+    "animated": false,
+    "bytes": 188760,
+    "elapsed_seconds": 1.662,
+    "preexport_reused": true
+  },
+  {
+    "id": "wisp-prop-samovar",
+    "file": "assets/wisp-prop-samovar.glb",
+    "objects": 9,
+    "animated": false,
+    "bytes": 613584,
+    "elapsed_seconds": 0.874,
+    "preexport_reused": true
+  },
+  {
+    "id": "wisp-prop-snowline",
+    "file": "assets/wisp-prop-snowline.glb",
+    "objects": 13,
+    "animated": false,
+    "bytes": 772252,
+    "elapsed_seconds": 1.64,
+    "preexport_reused": true
+  },
+  {
+    "id": "wisp-prop-street-box",
+    "file": "assets/wisp-prop-street-box.glb",
+    "objects": 4,
+    "animated": false,
+    "bytes": 179552,
+    "elapsed_seconds": 0.88,
+    "preexport_reused": true
+  },
+  {
+    "id": "wisp-sky-cycles",
+    "file": "assets/wisp-sky-cycles.glb",
+    "objects": 247,
+    "animated": true,
+    "bytes": 6501292,
+    "elapsed_seconds": 5.065,
+    "preexport_reused": true
+  },
+  {
+    "id": "wisp-trails",
+    "file": "assets/wisp-trails.glb",
+    "objects": 29,
+    "animated": false,
+    "bytes": 6017988,
+    "elapsed_seconds": 1.985,
+    "preexport_reused": true
+  },
+  {
+    "id": "wisp-willow-marsh",
+    "file": "assets/wisp-willow-marsh.glb",
+    "objects": 16,
+    "animated": false,
+    "bytes": 1360140,
+    "elapsed_seconds": 1.374,
+    "preexport_reused": true
+  },
+  {
+    "id": "wonder-promenade",
+    "file": "assets/wonder-promenade.glb",
+    "objects": 755,
+    "animated": false,
+    "bytes": 2010528,
+    "elapsed_seconds": 2.211,
+    "preexport_reused": true
+  }
+]

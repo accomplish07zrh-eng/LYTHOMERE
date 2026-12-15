@@ -1,0 +1,53 @@
+{
+  "id": "aurelune-pleasure-gardens",
+  "title": "浮光乐园 · Aurelune | V2 建筑差异化",
+  "summary": "完整三岛原创主题园数字场景，353独立分件，31组建筑重塑；实际Blender母版与GLB、复验和源码。",
+  "files": {
+    "master": "archive-parts.json",
+    "index": "asset-index.json",
+    "revision": "revision-manifest.json",
+    "v2_audit": "v2-audit.md",
+    "source": "source/build_park.py",
+    "apply_revision": "source/apply_architecture_revision.py",
+    "pack_central-spine": "archive-parts.json",
+    "pack_wonder-gardens": "archive-parts.json",
+    "pack_park-infrastructure": "archive-parts.json",
+    "pack_east-island-infrastructure": "archive-parts.json",
+    "pack_presentation": "packs/presentation.zip",
+    "pack_promenade-public-realm": "packs/promenade-public-realm.zip",
+    "pack_west-island-infrastructure": "archive-parts.json",
+    "pack_island-south": "archive-parts.json",
+    "pack_island-north": "archive-parts.json",
+    "pack_west-south": "archive-parts.json",
+    "pack_indoor-quarter": "archive-parts.json",
+    "pack_interior-props": "packs/interior-props.zip",
+    "pack_outdoor-props": "packs/outdoor-props.zip",
+    "pack_promenade-attractions": "packs/promenade-attractions.zip",
+    "pack_thrill-ridge": "archive-parts.json",
+    "pack_social-quarter": "archive-parts.json",
+    "pack_water-harbor": "archive-parts.json",
+    "pack_west-north": "archive-parts.json",
+    "archive_parts": "archive-parts.json",
+    "reassembly_script": "reassemble.py",
+    "previews": "archive-parts.json",
+    "source_textures": "source/textures.zip"
+  },
+  "units": "meters",
+  "asset_count": 353,
+  "changed_assets": 31,
+  "preview": "preview.jpg",
+  "tags": [
+    "lythomere",
+    "amusement-park",
+    "architecture",
+    "interiors",
+    "landscape",
+    "blender",
+    "gltf",
+    "modular",
+    "original-work"
+  ],
+  "rights": {
+    "status": "unspecified"
+  }
+}

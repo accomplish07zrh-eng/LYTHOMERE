@@ -94,6 +94,18 @@ Light, weather, sky, particles and environmental motion.
 
 [Preview](collection/characters/whale-maid/preview/turnaround.jpg) · [Manifest](collection/characters/whale-maid/asset.json)
 
+## Compositions · 场景
+
+Independent arrangements, spaces and studies.
+
+### [浮光乐园 · Aurelune \| V2 建筑差异化](collection/compositions/aurelune-pleasure-gardens)
+
+完整三岛原创主题园数字场景，353独立分件，31组建筑重塑；实际Blender母版与GLB、复验和源码。
+
+*lythomere · amusement-park · architecture · interiors · landscape · blender · gltf · modular · original-work*
+
+[Preview](collection/compositions/aurelune-pleasure-gardens/preview.jpg) · [Manifest](collection/compositions/aurelune-pleasure-gardens/asset.json)
+
 ## Infrastructure · 基础设施
 
 Connections, circulation and civic structures.

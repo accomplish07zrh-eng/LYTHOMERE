@@ -1,0 +1,225 @@
+{
+  "schema": "lythomere.park-qa-roundtrip.1",
+  "blender": "4.3.2",
+  "master_sha256": "a6e953ad64bf5107249923cd206df1cd089f920c175afdfb9eca049aa51b1ab9",
+  "canonical_qa_sha256": "89bbce06958935a5ab5c051f9a0d041be605ebc992772e4ac3475942d987815a",
+  "assembly_utility_sha256": "f9d17f70ae9dc4078c82cd8016b8437cfc7ba97a4ef05610c2f17b57fe1bf5c2",
+  "measurement": "Blender glTF re-import into 18 disjoint, district-level scenes via the supplied assembly utility and the exact loose GLBs hashed in audit.json. Each file was registered to its intended world anchor. Count imported triangles per asset and sum by district; compare first frame transformed mesh extents against audit.json bounds rounded to nearest 1 mm. For each asset tagged with animation, confirm visible mesh transforms differ from the starting pose at one or more sampled moments among 82, 262, 480. This is not an all-frames test or monolithic, all-district performance benchmark.",
+  "summary": {
+    "count": 353,
+    "triangles": 9438642,
+    "mesh_nodes": 49824,
+    "moving": 58,
+    "max_round_trip_world_bounds_error_mm": 0.5
+  },
+  "by_zone": {
+    "central-spine": {
+      "count": 14,
+      "moving": 3,
+      "max_round_trip_world_bounds_error_mm": 0.49984,
+      "mesh_nodes": 1937,
+      "triangles": 704146
+    },
+    "east-island-infrastructure": {
+      "count": 18,
+      "moving": 0,
+      "max_round_trip_world_bounds_error_mm": 0.4983,
+      "mesh_nodes": 3931,
+      "triangles": 200134
+    },
+    "indoor-quarter": {
+      "count": 11,
+      "moving": 6,
+      "max_round_trip_world_bounds_error_mm": 0.49327,
+      "mesh_nodes": 1145,
+      "triangles": 843007
+    },
+    "interior-props": {
+      "count": 30,
+      "moving": 0,
+      "max_round_trip_world_bounds_error_mm": 0.49997,
+      "mesh_nodes": 102,
+      "triangles": 96892
+    },
+    "island-north": {
+      "count": 48,
+      "moving": 8,
+      "max_round_trip_world_bounds_error_mm": 0.5,
+      "mesh_nodes": 2364,
+      "triangles": 1132938
+    },
+    "island-south": {
+      "count": 34,
+      "moving": 4,
+      "max_round_trip_world_bounds_error_mm": 0.49998,
+      "mesh_nodes": 745,
+      "triangles": 1176583
+    },
+    "outdoor-props": {
+      "count": 16,
+      "moving": 0,
+      "max_round_trip_world_bounds_error_mm": 0.5,
+      "mesh_nodes": 336,
+      "triangles": 29897
+    },
+    "park-infrastructure": {
+      "count": 33,
+      "moving": 1,
+      "max_round_trip_world_bounds_error_mm": 0.5,
+      "mesh_nodes": 11921,
+      "triangles": 865574
+    },
+    "presentation": {
+      "count": 1,
+      "moving": 0,
+      "max_round_trip_world_bounds_error_mm": 0.30981,
+      "mesh_nodes": 1745,
+      "triangles": 75872
+    },
+    "promenade-attractions": {
+      "count": 8,
+      "moving": 4,
+      "max_round_trip_world_bounds_error_mm": 0.41707,
+      "mesh_nodes": 1682,
+      "triangles": 124432
+    },
+    "promenade-public-realm": {
+      "count": 7,
+      "moving": 0,
+      "max_round_trip_world_bounds_error_mm": 0.48613,
+      "mesh_nodes": 2386,
+      "triangles": 106692
+    },
+    "social-quarter": {
+      "count": 3,
+      "moving": 1,
+      "max_round_trip_world_bounds_error_mm": 0.49327,
+      "mesh_nodes": 101,
+      "triangles": 239318
+    },
+    "thrill-ridge": {
+      "count": 12,
+      "moving": 6,
+      "max_round_trip_world_bounds_error_mm": 0.49479,
+      "mesh_nodes": 2821,
+      "triangles": 594380
+    },
+    "water-harbor": {
+      "count": 14,
+      "moving": 8,
+      "max_round_trip_world_bounds_error_mm": 0.49878,
+      "mesh_nodes": 7886,
+      "triangles": 467202
+    },
+    "west-island-infrastructure": {
+      "count": 19,
+      "moving": 0,
+      "max_round_trip_world_bounds_error_mm": 0.48486,
+      "mesh_nodes": 5350,
+      "triangles": 273008
+    },
+    "west-north": {
+      "count": 25,
+      "moving": 5,
+      "max_round_trip_world_bounds_error_mm": 0.49195,
+      "mesh_nodes": 1161,
+      "triangles": 797789
+    },
+    "west-south": {
+      "count": 44,
+      "moving": 8,
+      "max_round_trip_world_bounds_error_mm": 0.5,
+      "mesh_nodes": 1684,
+      "triangles": 923824
+    },
+    "wonder-gardens": {
+      "count": 16,
+      "moving": 4,
+      "max_round_trip_world_bounds_error_mm": 0.5,
+      "mesh_nodes": 2527,
+      "triangles": 786954
+    }
+  },
+  "additional_maze": {
+    "mesh": "promenade-myrtle-maze.glb",
+    "sha256": "05c66a002a16b571c7d59e57b3a74a417c1402ba5a13b86c7acc4810af02e228",
+    "triangle_count": 17700,
+    "cells": 35,
+    "connected": 35,
+    "edges": 34,
+    "shortest_cells": 9,
+    "path_xy": [
+      [
+        0.0,
+        -9.0
+      ],
+      [
+        0.0,
+        -4.545
+      ],
+      [
+        0.0,
+        -1.995
+      ],
+      [
+        0.0,
+        0.555
+      ],
+      [
+        0.0,
+        3.105
+      ],
+      [
+        0.0,
+        5.655
+      ],
+      [
+        2.5,
+        5.655
+      ],
+      [
+        2.5,
+        3.105
+      ],
+      [
+        5.0,
+        3.105
+      ],
+      [
+        5.0,
+        5.655
+      ],
+      [
+        5.0,
+        8.25
+      ]
+    ],
+    "return_xy": [
+      [
+        5,
+        8.25
+      ],
+      [
+        9.9,
+        8.25
+      ],
+      [
+        9.9,
+        -7.45
+      ],
+      [
+        0,
+        -7.45
+      ],
+      [
+        0,
+        -9
+      ]
+    ],
+    "length_to_north_terrace_m": 27.35,
+    "walkback_m": 32.05,
+    "sampled_paving_and_clearance": 591,
+    "blocked": [],
+    "method": "Independent Blender ray queries over imported complete GLB geometry, corridor centre and offsets ±0.48 m at 0.43/1.22/1.93 above pavement; measured floor and 2.0 m head clearance at 0.34 m nominal spacing including both ends. Route enters from the southern opening and returns outside on east."
+  }
+}
